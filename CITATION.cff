@@ -5,5 +5,7 @@ authors:
   - name: "ofraMesseJ"
     website: "https://oframessej.com"
 date-released: "2026-12-15"
+doi: "10.5281/zenodo.25250009"
+url: "https://oframessej.com/monographs/stat3-ternary-protac-discovery-lab.html"
 license: MIT
 repository-code: "https://github.com/ofraMesseJ/STAT3-Degrader-Discovery-Lab"

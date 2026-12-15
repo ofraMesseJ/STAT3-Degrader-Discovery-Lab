@@ -4,7 +4,7 @@
 
 **Immune-Sparing STAT3 SH2 Heterobifunctional Degraders via 3D Ternary-Complex Cooperativity**
 
-*Institutional Author:* `ofraMesseJ` (`https://oframessej.com`)
+*Institutional Author:* `ofraMesseJ` (`https://oframessej.com`) · *Official Zenodo DOI:* [`10.5281/zenodo.25250009`](https://doi.org/10.5281/zenodo.25250009) · *Monograph:* [`stat3-ternary-protac-discovery-lab.html`](https://oframessej.com/monographs/stat3-ternary-protac-discovery-lab.html)
 
 ## Overview
 This repository implements a five-gate computational falsification pipeline for heterobifunctional STAT3 SH2 degraders, grounded in SHA-256-verified human structural, transcriptomic, interactome, and bioactivity datasets (`UniProtKB`, `RCSB PDB`, `AlphaFold DB`, `Open Targets`, `GTEx v10`, `STRING v12`, `ChEMBL`, `PubChem`, `Europe PMC`) and deterministic `GPUBridge` workloads.
