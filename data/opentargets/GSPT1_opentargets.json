@@ -1,0 +1,211 @@
+{
+  "data": {
+    "target": {
+      "id": "ENSG00000103342",
+      "approvedSymbol": "GSPT1",
+      "tractability": [
+        {
+          "label": "Approved Drug",
+          "modality": "SM",
+          "value": false
+        },
+        {
+          "label": "Advanced Clinical",
+          "modality": "SM",
+          "value": false
+        },
+        {
+          "label": "Phase 1 Clinical",
+          "modality": "SM",
+          "value": false
+        },
+        {
+          "label": "Structure with Ligand",
+          "modality": "SM",
+          "value": true
+        },
+        {
+          "label": "High-Quality Ligand",
+          "modality": "SM",
+          "value": true
+        },
+        {
+          "label": "High-Quality Pocket",
+          "modality": "SM",
+          "value": false
+        },
+        {
+          "label": "Med-Quality Pocket",
+          "modality": "SM",
+          "value": false
+        },
+        {
+          "label": "Druggable Family",
+          "modality": "SM",
+          "value": false
+        },
+        {
+          "label": "Approved Drug",
+          "modality": "AB",
+          "value": false
+        },
+        {
+          "label": "Advanced Clinical",
+          "modality": "AB",
+          "value": false
+        },
+        {
+          "label": "Phase 1 Clinical",
+          "modality": "AB",
+          "value": false
+        },
+        {
+          "label": "UniProt loc high conf",
+          "modality": "AB",
+          "value": false
+        },
+        {
+          "label": "GO CC high conf",
+          "modality": "AB",
+          "value": false
+        },
+        {
+          "label": "UniProt loc med conf",
+          "modality": "AB",
+          "value": false
+        },
+        {
+          "label": "UniProt SigP or TMHMM",
+          "modality": "AB",
+          "value": false
+        },
+        {
+          "label": "GO CC med conf",
+          "modality": "AB",
+          "value": false
+        },
+        {
+          "label": "Human Protein Atlas loc",
+          "modality": "AB",
+          "value": false
+        },
+        {
+          "label": "Approved Drug",
+          "modality": "PR",
+          "value": false
+        },
+        {
+          "label": "Advanced Clinical",
+          "modality": "PR",
+          "value": false
+        },
+        {
+          "label": "Phase 1 Clinical",
+          "modality": "PR",
+          "value": false
+        },
+        {
+          "label": "Literature",
+          "modality": "PR",
+          "value": true
+        },
+        {
+          "label": "UniProt Ubiquitination",
+          "modality": "PR",
+          "value": false
+        },
+        {
+          "label": "Database Ubiquitination",
+          "modality": "PR",
+          "value": true
+        },
+        {
+          "label": "Half-life Data",
+          "modality": "PR",
+          "value": true
+        },
+        {
+          "label": "Small Molecule Binder",
+          "modality": "PR",
+          "value": true
+        },
+        {
+          "label": "Approved Drug",
+          "modality": "OC",
+          "value": false
+        },
+        {
+          "label": "Advanced Clinical",
+          "modality": "OC",
+          "value": false
+        },
+        {
+          "label": "Phase 1 Clinical",
+          "modality": "OC",
+          "value": false
+        }
+      ],
+      "safetyLiabilities": [],
+      "associatedDiseases": {
+        "rows": [
+          {
+            "disease": {
+              "id": "MONDO_0005559",
+              "name": "neurodegenerative disease"
+            },
+            "score": 0.4282420408045945
+          },
+          {
+            "disease": {
+              "id": "MONDO_0004994",
+              "name": "cardiomyopathy"
+            },
+            "score": 0.32859325522831845
+          },
+          {
+            "disease": {
+              "id": "HP_0000164",
+              "name": "Abnormality of the dentition"
+            },
+            "score": 0.2746685333305539
+          },
+          {
+            "disease": {
+              "id": "GO_0042697",
+              "name": "menopause"
+            },
+            "score": 0.25088152846123385
+          },
+          {
+            "disease": {
+              "id": "MONDO_0002561",
+              "name": "lysosomal storage disease"
+            },
+            "score": 0.233170425060832
+          },
+          {
+            "disease": {
+              "id": "MONDO_0021068",
+              "name": "ovarian neoplasm"
+            },
+            "score": 0.21891443912027628
+          },
+          {
+            "disease": {
+              "id": "MONDO_0000334",
+              "name": "multinodular goiter"
+            },
+            "score": 0.15994476400921256
+          },
+          {
+            "disease": {
+              "id": "MONDO_0006763",
+              "name": "frozen shoulder"
+            },
+            "score": 0.10304337229786631
+          }
+        ]
+      }
+    }
+  }
+}

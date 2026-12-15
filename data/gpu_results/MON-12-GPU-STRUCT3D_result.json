@@ -1,0 +1,410 @@
+{
+  "job_id": "MON-12-GPU-STRUCT3D",
+  "mon_id": "MON-12",
+  "job_type": "structural_3d",
+  "status": "completed",
+  "input_sha256": "908d9b697a01ce6b5ce603d4624dd52e8ef33bede9c9c3b125368e0862cf93b8",
+  "metrics": {
+    "n_molecules": 49,
+    "n_valid": 49,
+    "mean_mmff94s_kcal_mol": 26.656,
+    "records": [
+      {
+        "smiles": "O=C1CCC(N2C(=O)c3ccc(NCCCCNC(=O)c4ccc(P(=O)(O)O)cc4)cc3C2=O)C(=O)N1",
+        "valid": true,
+        "mw": 528.458,
+        "num_confs": 8,
+        "mmff94s_min_kcal_mol": -159.8209,
+        "conformer_spread_kcal_mol": 11.2917
+      },
+      {
+        "smiles": "O=C1CCC(N2C(=O)c3ccc(NCCCCCCNC(=O)c4ccc(P(=O)(O)O)cc4)cc3C2=O)C(=O)N1",
+        "valid": true,
+        "mw": 556.512,
+        "num_confs": 8,
+        "mmff94s_min_kcal_mol": -162.7052,
+        "conformer_spread_kcal_mol": 26.17
+      },
+      {
+        "smiles": "O=C1CCC(N2C(=O)c3ccc(NCCCCCCCCNC(=O)c4ccc(P(=O)(O)O)cc4)cc3C2=O)C(=O)N1",
+        "valid": true,
+        "mw": 584.566,
+        "num_confs": 8,
+        "mmff94s_min_kcal_mol": -161.1585,
+        "conformer_spread_kcal_mol": 10.8457
+      },
+      {
+        "smiles": "O=C1CCC(N2C(=O)c3ccc(NCCOCCOCCNC(=O)c4ccc(P(=O)(O)O)cc4)cc3C2=O)C(=O)N1",
+        "valid": true,
+        "mw": 588.51,
+        "num_confs": 8,
+        "mmff94s_min_kcal_mol": -96.9244,
+        "conformer_spread_kcal_mol": 11.9286
+      },
+      {
+        "smiles": "O=C1CCC(N2C(=O)c3cccc(N4CCN(C(=O)c5ccc(P(=O)(O)O)cc5)CC4)c3C2=O)C(=O)N1",
+        "valid": true,
+        "mw": 526.442,
+        "num_confs": 8,
+        "mmff94s_min_kcal_mol": -50.8356,
+        "conformer_spread_kcal_mol": 7.1571
+      },
+      {
+        "smiles": "O=C1CCC(N2C(=O)c3cccc(N4CC5(CN(C(=O)c6ccc(P(=O)(O)O)cc6)C5)C4)c3C2=O)C(=O)N1",
+        "valid": true,
+        "mw": 538.453,
+        "num_confs": 8,
+        "mmff94s_min_kcal_mol": -115.2822,
+        "conformer_spread_kcal_mol": 23.2037
+      },
+      {
+        "smiles": "O=C1CCC(N2C(=O)c3cccc(NCCCCCCNC(=O)c4ccc(C(F)F)cc4)c3C2=O)C(=O)N1",
+        "valid": true,
+        "mw": 526.54,
+        "num_confs": 8,
+        "mmff94s_min_kcal_mol": -5.5462,
+        "conformer_spread_kcal_mol": 4.6906
+      },
+      {
+        "smiles": "O=C1CCC(N2Cc3cc(NCCOCCOCCNC(=O)c4ccc(C(F)F)cc4)ccc3C2=O)C(=O)N1",
+        "valid": true,
+        "mw": 544.555,
+        "num_confs": 8,
+        "mmff94s_min_kcal_mol": 72.3395,
+        "conformer_spread_kcal_mol": 10.3793
+      },
+      {
+        "smiles": "O=C1CCC(N2Cc3cc(NCCCCCCCCNC(=O)c4ccc(C(F)F)cc4)ccc3C2=O)C(=O)N1",
+        "valid": true,
+        "mw": 540.611,
+        "num_confs": 8,
+        "mmff94s_min_kcal_mol": 13.119,
+        "conformer_spread_kcal_mol": 4.5516
+      },
+      {
+        "smiles": "O=C1CCC(N2C(=O)c3ccc(N4CCN(C(=O)c5ccc(-c6nn[nH]n6)cc5)CC4)cc3C2=O)C(=O)N1",
+        "valid": true,
+        "mw": 514.502,
+        "num_confs": 8,
+        "mmff94s_min_kcal_mol": 57.747,
+        "conformer_spread_kcal_mol": 3.5876
+      },
+      {
+        "smiles": "O=C1CCC(N2C(=O)c3ccc(N4CC5(CN(C(=O)c6ccc(-c7nn[nH]n7)cc6)C5)C4)cc3C2=O)C(=O)N1",
+        "valid": true,
+        "mw": 526.513,
+        "num_confs": 8,
+        "mmff94s_min_kcal_mol": 8.1307,
+        "conformer_spread_kcal_mol": 2.9653
+      },
+      {
+        "smiles": "O=C1CCC(N2C(=O)c3ccc(N4CCC(C5CCN(C(=O)c6ccc(-c7nn[nH]n7)cc6)CC5)CC4)cc3C2=O)C(=O)N1",
+        "valid": true,
+        "mw": 596.648,
+        "num_confs": 8,
+        "mmff94s_min_kcal_mol": 16.0084,
+        "conformer_spread_kcal_mol": 8.0644
+      },
+      {
+        "smiles": "O=C1CCC(N2Cc3cc(N4CCC(CNC(=O)c5ccc(-c6nn[nH]n6)cc5)CC4)ccc3C2=O)C(=O)N1",
+        "valid": true,
+        "mw": 528.573,
+        "num_confs": 8,
+        "mmff94s_min_kcal_mol": 24.566,
+        "conformer_spread_kcal_mol": 4.1591
+      },
+      {
+        "smiles": "O=C1CCC(N2C(=O)c3cccc(NCCOCCOCCNC(=O)c4ccc(-c5nn[nH]n5)cc4)c3C2=O)C(=O)N1",
+        "valid": true,
+        "mw": 576.57,
+        "num_confs": 8,
+        "mmff94s_min_kcal_mol": 61.0952,
+        "conformer_spread_kcal_mol": 11.7471
+      },
+      {
+        "smiles": "CS(=O)(=O)N(c1ccc(C(=O)N2CC3(CNC3)C2)cc1)c1ccc2c(c1)CN(C1CCC(=O)NC1=O)C2=O",
+        "valid": true,
+        "mw": 537.598,
+        "num_confs": 8,
+        "mmff94s_min_kcal_mol": 28.8274,
+        "conformer_spread_kcal_mol": 3.5397
+      },
+      {
+        "smiles": "CS(=O)(=O)N(c1ccc(C(=O)N2CCC(C3CCNCC3)CC2)cc1)c1cccc2c1C(=O)N(C1CCC(=O)NC1=O)C2=O",
+        "valid": true,
+        "mw": 621.716,
+        "num_confs": 8,
+        "mmff94s_min_kcal_mol": -17.1707,
+        "conformer_spread_kcal_mol": 14.2114
+      },
+      {
+        "smiles": "CS(=O)(=O)N(c1ccc(C(=O)NCCCCCCN)cc1)c1ccc2c(c1)C(=O)N(C1CCC(=O)NC1=O)C2=O",
+        "valid": true,
+        "mw": 569.64,
+        "num_confs": 8,
+        "mmff94s_min_kcal_mol": -48.9769,
+        "conformer_spread_kcal_mol": 7.5246
+      },
+      {
+        "smiles": "CS(=O)(=O)N(c1ccc(C(=O)NCCCCCCCCN)cc1)c1ccc2c(c1)C(=O)N(C1CCC(=O)NC1=O)C2=O",
+        "valid": true,
+        "mw": 597.694,
+        "num_confs": 8,
+        "mmff94s_min_kcal_mol": -48.9271,
+        "conformer_spread_kcal_mol": 8.0279
+      },
+      {
+        "smiles": "Cc1ncsc1-c1ccc(CNC(=O)C2CC(O)CN2C(=O)C(NC(=O)CCN2CCN(C(=O)c3ccc(P(=O)(O)O)cc3)CC2)C(C)(C)C)cc1",
+        "valid": true,
+        "mw": 754.847,
+        "num_confs": 8,
+        "mmff94s_min_kcal_mol": 34.6515,
+        "conformer_spread_kcal_mol": 42.4716
+      },
+      {
+        "smiles": "Cc1ncsc1-c1ccc(CNC(=O)C2CC(O)CN2C(=O)C(NC(=O)C2CCC(CNC(=O)c3ccc(P(=O)(O)O)cc3)CC2)C(C)(C)C)cc1",
+        "valid": true,
+        "mw": 753.859,
+        "num_confs": 8,
+        "mmff94s_min_kcal_mol": -25.7631,
+        "conformer_spread_kcal_mol": 29.741
+      },
+      {
+        "smiles": "Cc1ncsc1-c1ccc(CNC(=O)C2CC(O)CN2C(=O)C(NC(=O)c2ccc(CNC(=O)c3ccc(P(=O)(O)O)cc3)cc2)C(C)(C)C)cc1",
+        "valid": true,
+        "mw": 747.811,
+        "num_confs": 8,
+        "mmff94s_min_kcal_mol": -18.4641,
+        "conformer_spread_kcal_mol": 32.0893
+      },
+      {
+        "smiles": "Cc1ncsc1-c1ccc(CNC(=O)C2CC(O)CN2C(=O)C(NC(=O)CCN2CCN(C(=O)c3ccc(-c4nn[nH]n4)cc3)CC2)C(C)(C)C)cc1",
+        "valid": true,
+        "mw": 742.907,
+        "num_confs": 8,
+        "mmff94s_min_kcal_mol": 170.1548,
+        "conformer_spread_kcal_mol": 29.7083
+      },
+      {
+        "smiles": "Cc1ncsc1-c1ccc(CNC(=O)C2CC(O)CN2C(=O)C(NC(=O)C2CCC(CNC(=O)c3ccc(-c4nn[nH]n4)cc3)CC2)C(C)(C)C)cc1",
+        "valid": true,
+        "mw": 741.919,
+        "num_confs": 8,
+        "mmff94s_min_kcal_mol": 101.6597,
+        "conformer_spread_kcal_mol": 41.0716
+      },
+      {
+        "smiles": "Cc1ncsc1-c1ccc(CNC(=O)C2CC(O)CN2C(=O)C(NC(=O)CCCCCNC(=O)c2ccc(-c3nn[nH]n3)cc2)C(C)(C)C)cc1",
+        "valid": true,
+        "mw": 715.881,
+        "num_confs": 8,
+        "mmff94s_min_kcal_mol": 86.9176,
+        "conformer_spread_kcal_mol": 32.1375
+      },
+      {
+        "smiles": "Cc1ncsc1-c1ccc(CNC(=O)C2CC(O)CN2C(=O)C(NC(=O)CCN2CCN(C(=O)c3ccc(NS(C)(=O)=O)cc3)CC2)C(C)(C)C)cc1",
+        "valid": true,
+        "mw": 767.975,
+        "num_confs": 8,
+        "mmff94s_min_kcal_mol": 92.9137,
+        "conformer_spread_kcal_mol": 17.9491
+      },
+      {
+        "smiles": "Cc1ncsc1-c1ccc(CNC(=O)C2CC(O)CN2C(=O)C(NC(=O)CCN2CCN(C(=O)c3cccc4cccnc34)CC2)C(C)(C)C)cc1",
+        "valid": true,
+        "mw": 725.916,
+        "num_confs": 8,
+        "mmff94s_min_kcal_mol": 161.8985,
+        "conformer_spread_kcal_mol": 43.0163
+      },
+      {
+        "smiles": "Cc1ncsc1-c1ccc(CNC(=O)C2CC(O)CN2C(=O)C(NC(=O)c2ccc(CNC(=O)c3ccc(C(F)F)cc3)cc2)C(C)(C)C)cc1",
+        "valid": true,
+        "mw": 717.839,
+        "num_confs": 8,
+        "mmff94s_min_kcal_mol": 118.0185,
+        "conformer_spread_kcal_mol": 29.0068
+      },
+      {
+        "smiles": "O=C1CCC(N2C(=O)c3ccc(NCCCCNC4=CC(=O)c5ccccc5C4=O)cc3C2=O)C(=O)N1",
+        "valid": true,
+        "mw": 500.511,
+        "num_confs": 8,
+        "mmff94s_min_kcal_mol": 3.4055,
+        "conformer_spread_kcal_mol": 9.0979
+      },
+      {
+        "smiles": "O=C1CCC(N2C(=O)c3ccc(NCCCCCCNC4=CC(=O)c5ccccc5C4=O)cc3C2=O)C(=O)N1",
+        "valid": true,
+        "mw": 528.565,
+        "num_confs": 8,
+        "mmff94s_min_kcal_mol": 12.21,
+        "conformer_spread_kcal_mol": 6.4243
+      },
+      {
+        "smiles": "O=C1CCC(N2C(=O)c3ccc(N4CCN(C5=CC(=O)c6ccccc6C5=O)CC4)cc3C2=O)C(=O)N1",
+        "valid": true,
+        "mw": 498.495,
+        "num_confs": 8,
+        "mmff94s_min_kcal_mol": 108.4566,
+        "conformer_spread_kcal_mol": 5.7276
+      },
+      {
+        "smiles": "O=C1CCC(N2Cc3cc(N4CC5(CN(C6=CC(=O)c7ccccc7C6=O)C5)C4)ccc3C2=O)C(=O)N1",
+        "valid": true,
+        "mw": 496.523,
+        "num_confs": 8,
+        "mmff94s_min_kcal_mol": 59.9655,
+        "conformer_spread_kcal_mol": 7.0732
+      },
+      {
+        "smiles": "O=C1CCC(N2C(=O)c3cccc(N(CC4CCNCC4)C4=CC(=O)c5ccccc5C4=O)c3C2=O)C(=O)N1",
+        "valid": true,
+        "mw": 526.549,
+        "num_confs": 8,
+        "mmff94s_min_kcal_mol": 35.3126,
+        "conformer_spread_kcal_mol": 8.8091
+      },
+      {
+        "smiles": "O=C1CCC(N2C(=O)c3ccc(NCCOCCOCCNC4=CC(=O)c5ccccc5C4=O)cc3C2=O)C(=O)N1",
+        "valid": true,
+        "mw": 560.563,
+        "num_confs": 8,
+        "mmff94s_min_kcal_mol": 82.3907,
+        "conformer_spread_kcal_mol": 5.2138
+      },
+      {
+        "smiles": "Cc1ncsc1-c1ccc(CNC(=O)C2CC(O)CN2C(=O)C(NC(=O)CCN2CCN(C(=O)c3ccc(N)cc3O)CC2)C(C)(C)C)cc1",
+        "valid": true,
+        "mw": 705.882,
+        "num_confs": 8,
+        "mmff94s_min_kcal_mol": 137.3492,
+        "conformer_spread_kcal_mol": 16.8754
+      },
+      {
+        "smiles": "Cc1ncsc1-c1ccc(CNC(=O)C2CC(O)CN2C(=O)C(NC(=O)CCN2CCN(C(=O)c3cc(N)ccc3O)CC2)C(C)(C)C)cc1",
+        "valid": true,
+        "mw": 705.882,
+        "num_confs": 8,
+        "mmff94s_min_kcal_mol": 122.8663,
+        "conformer_spread_kcal_mol": 39.809
+      },
+      {
+        "smiles": "Cc1ncsc1-c1ccc(CNC(=O)C2CC(O)CN2C(=O)C(NC(=O)C2CCC(CNC(=O)c3ccc(N)cc3O)CC2)C(C)(C)C)cc1",
+        "valid": true,
+        "mw": 704.894,
+        "num_confs": 8,
+        "mmff94s_min_kcal_mol": 78.4336,
+        "conformer_spread_kcal_mol": 33.3016
+      },
+      {
+        "smiles": "O=C1CCC(N2C(=O)c3ccc(NCCCCCCCCNC(=O)c4cccc5cccnc45)cc3C2=O)C(=O)N1",
+        "valid": true,
+        "mw": 555.635,
+        "num_confs": 8,
+        "mmff94s_min_kcal_mol": -25.5593,
+        "conformer_spread_kcal_mol": 6.4202
+      },
+      {
+        "smiles": "O=C1CCC(N2C(=O)c3ccc(NCCCCCCCCCCNC(=O)c4cccc5cccnc45)cc3C2=O)C(=O)N1",
+        "valid": true,
+        "mw": 583.689,
+        "num_confs": 8,
+        "mmff94s_min_kcal_mol": -23.3767,
+        "conformer_spread_kcal_mol": 11.1343
+      },
+      {
+        "smiles": "Cc1ncsc1-c1ccc(CNC(=O)C2CC(O)CN2C(=O)C(NC(=O)CCCCCCCCCCCNC(=O)c2cccc3cccnc23)C(C)(C)C)cc1",
+        "valid": true,
+        "mw": 783.052,
+        "num_confs": 8,
+        "mmff94s_min_kcal_mol": 94.9871,
+        "conformer_spread_kcal_mol": 30.1177
+      },
+      {
+        "smiles": "O=C1CCC(N2C(=O)c3ccc(NCCCCCCCCCCNC(=O)c4ccc(C(F)F)cc4)cc3C2=O)C(=O)N1",
+        "valid": true,
+        "mw": 582.648,
+        "num_confs": 8,
+        "mmff94s_min_kcal_mol": -23.5856,
+        "conformer_spread_kcal_mol": 6.3336
+      },
+      {
+        "smiles": "Cc1ncsc1-c1ccc(CNC(=O)C2CC(O)CN2C(=O)C(NC(=O)CCCCCCCCCCCNC(=O)c2ccc(C(F)F)cc2)C(C)(C)C)cc1",
+        "valid": true,
+        "mw": 782.011,
+        "num_confs": 8,
+        "mmff94s_min_kcal_mol": 95.882,
+        "conformer_spread_kcal_mol": 24.4708
+      },
+      {
+        "smiles": "O=C1CCC(N2C(=O)c3ccc(NCCCCCCCCCCNC(=O)c4ccc(-c5nn[nH]n5)cc4)cc3C2=O)C(=O)N1",
+        "valid": true,
+        "mw": 600.68,
+        "num_confs": 8,
+        "mmff94s_min_kcal_mol": -22.6463,
+        "conformer_spread_kcal_mol": 8.2398
+      },
+      {
+        "smiles": "Cc1ncsc1-c1ccc(CNC(=O)C2CC(O)CN2C(=O)C(NC(=O)CCCCCCCCCCCNC(=O)c2ccc(-c3nn[nH]n3)cc2)C(C)(C)C)cc1",
+        "valid": true,
+        "mw": 800.043,
+        "num_confs": 8,
+        "mmff94s_min_kcal_mol": 98.403,
+        "conformer_spread_kcal_mol": 21.7915
+      },
+      {
+        "smiles": "CS(=O)(=O)N(c1ccc(C(=O)NCCCCCCCCCCN)cc1)c1ccc2c(c1)CN(C1CCC(=O)NC1=O)C2=O",
+        "valid": true,
+        "mw": 611.765,
+        "num_confs": 8,
+        "mmff94s_min_kcal_mol": -8.4012,
+        "conformer_spread_kcal_mol": 5.4415
+      },
+      {
+        "smiles": "Cc1ncsc1-c1ccc(CNC(=O)C2CC(O)CN2C(=O)C(NC(=O)CCCCCCCCCCCNC(=O)c2ccc(P(=O)(O)O)cc2)C(C)(C)C)cc1",
+        "valid": true,
+        "mw": 811.983,
+        "num_confs": 8,
+        "mmff94s_min_kcal_mol": -44.0133,
+        "conformer_spread_kcal_mol": 26.5392
+      },
+      {
+        "smiles": "NC(=O)CCC(NC(=O)C1CCC2CCN(C(=O)CCCCCC#Cc3cccc4c3CN(C3CCC(=O)NC3=O)C4=O)CC(NC(=O)c3cc4cc(C(F)(F)P(=O)(O)O)ccc4[nH]3)C(=O)N21)C(=O)NC(c1ccccc1)c1ccccc1",
+        "valid": true,
+        "mw": 1158.166,
+        "num_confs": 2,
+        "mmff94s_min_kcal_mol": 64.4949,
+        "conformer_spread_kcal_mol": 7.0024
+      },
+      {
+        "smiles": "Nc1cccc2c1CN(C1CCC(=O)NC1=O)C2=O",
+        "valid": true,
+        "mw": 259.265,
+        "num_confs": 8,
+        "mmff94s_min_kcal_mol": -17.9764,
+        "conformer_spread_kcal_mol": 1.7454
+      },
+      {
+        "smiles": "CC1(C)CCC(c2ccc(Cl)cc2)=C(CN2CCN(c3ccc(C(=O)NS(=O)(=O)c4ccc(NC(CCN5CCOCC5)CSc5ccccc5)c(S(=O)(=O)C(F)(F)F)c4)cc3)CC2)C1",
+        "valid": true,
+        "mw": 974.634,
+        "num_confs": 8,
+        "mmff94s_min_kcal_mol": 282.2923,
+        "conformer_spread_kcal_mol": 23.8991
+      },
+      {
+        "smiles": "O=[N+]([O-])c1ccc2c(c1)S(=O)(=O)C=C2",
+        "valid": true,
+        "mw": 211.198,
+        "num_confs": 8,
+        "mmff94s_min_kcal_mol": 58.7828,
+        "conformer_spread_kcal_mol": 0.0
+      }
+    ]
+  },
+  "device": "cpu",
+  "completed_utc": "2026-12-15T15:31:58Z",
+  "output_sha256": "62ba52db7669c5a2ce9c046d834ee056c915f471c7303f909fc083f9bc5ab92e",
+  "error": null
+}

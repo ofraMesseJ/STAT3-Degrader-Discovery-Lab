@@ -1,0 +1,27 @@
+{
+  "data": [
+    {
+      "chromosome": "chr16",
+      "dataSource": "HAVANA",
+      "description": "G1 to S phase transition 1 [Source:HGNC Symbol;Acc:HGNC:4621]",
+      "end": 11916082,
+      "entrezGeneId": 2935,
+      "gencodeId": "ENSG00000103342.13",
+      "gencodeVersion": "v39",
+      "geneStatus": "",
+      "geneSymbol": "GSPT1",
+      "geneSymbolUpper": "GSPT1",
+      "geneType": "protein coding",
+      "genomeBuild": "GRCh38/hg38",
+      "start": 11868128,
+      "strand": "-",
+      "tss": 11916082
+    }
+  ],
+  "paging_info": {
+    "numberOfPages": 1,
+    "page": 0,
+    "maxItemsPerPage": 250,
+    "totalNumberOfItems": 1
+  }
+}

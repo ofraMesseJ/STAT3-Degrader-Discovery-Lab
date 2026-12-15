@@ -1,0 +1,224 @@
+{
+  "data": {
+    "target": {
+      "id": "ENSG00000168610",
+      "approvedSymbol": "STAT3",
+      "tractability": [
+        {
+          "label": "Approved Drug",
+          "modality": "SM",
+          "value": false
+        },
+        {
+          "label": "Advanced Clinical",
+          "modality": "SM",
+          "value": false
+        },
+        {
+          "label": "Phase 1 Clinical",
+          "modality": "SM",
+          "value": false
+        },
+        {
+          "label": "Structure with Ligand",
+          "modality": "SM",
+          "value": true
+        },
+        {
+          "label": "High-Quality Ligand",
+          "modality": "SM",
+          "value": true
+        },
+        {
+          "label": "High-Quality Pocket",
+          "modality": "SM",
+          "value": false
+        },
+        {
+          "label": "Med-Quality Pocket",
+          "modality": "SM",
+          "value": false
+        },
+        {
+          "label": "Druggable Family",
+          "modality": "SM",
+          "value": true
+        },
+        {
+          "label": "Approved Drug",
+          "modality": "AB",
+          "value": false
+        },
+        {
+          "label": "Advanced Clinical",
+          "modality": "AB",
+          "value": false
+        },
+        {
+          "label": "Phase 1 Clinical",
+          "modality": "AB",
+          "value": false
+        },
+        {
+          "label": "UniProt loc high conf",
+          "modality": "AB",
+          "value": false
+        },
+        {
+          "label": "GO CC high conf",
+          "modality": "AB",
+          "value": false
+        },
+        {
+          "label": "UniProt loc med conf",
+          "modality": "AB",
+          "value": false
+        },
+        {
+          "label": "UniProt SigP or TMHMM",
+          "modality": "AB",
+          "value": false
+        },
+        {
+          "label": "GO CC med conf",
+          "modality": "AB",
+          "value": true
+        },
+        {
+          "label": "Human Protein Atlas loc",
+          "modality": "AB",
+          "value": false
+        },
+        {
+          "label": "Approved Drug",
+          "modality": "PR",
+          "value": false
+        },
+        {
+          "label": "Advanced Clinical",
+          "modality": "PR",
+          "value": false
+        },
+        {
+          "label": "Phase 1 Clinical",
+          "modality": "PR",
+          "value": false
+        },
+        {
+          "label": "Literature",
+          "modality": "PR",
+          "value": true
+        },
+        {
+          "label": "UniProt Ubiquitination",
+          "modality": "PR",
+          "value": false
+        },
+        {
+          "label": "Database Ubiquitination",
+          "modality": "PR",
+          "value": true
+        },
+        {
+          "label": "Half-life Data",
+          "modality": "PR",
+          "value": true
+        },
+        {
+          "label": "Small Molecule Binder",
+          "modality": "PR",
+          "value": true
+        },
+        {
+          "label": "Approved Drug",
+          "modality": "OC",
+          "value": false
+        },
+        {
+          "label": "Advanced Clinical",
+          "modality": "OC",
+          "value": false
+        },
+        {
+          "label": "Phase 1 Clinical",
+          "modality": "OC",
+          "value": false
+        }
+      ],
+      "safetyLiabilities": [
+        {
+          "event": "regulation of transcription factor activity",
+          "biosamples": [
+            {
+              "tissueLabel": null
+            },
+            {
+              "tissueLabel": null
+            }
+          ],
+          "effects": []
+        }
+      ],
+      "associatedDiseases": {
+        "rows": [
+          {
+            "disease": {
+              "id": "MONDO_0007818",
+              "name": "hyper-IgE recurrent infection syndrome 1, autosomal dominant"
+            },
+            "score": 0.7765791198575451
+          },
+          {
+            "disease": {
+              "id": "MONDO_0007179",
+              "name": "autoimmune disease"
+            },
+            "score": 0.6800064804903448
+          },
+          {
+            "disease": {
+              "id": "MONDO_0018037",
+              "name": "hyper-IgE syndrome"
+            },
+            "score": 0.6745145738109335
+          },
+          {
+            "disease": {
+              "id": "MONDO_0957807",
+              "name": "hyper-IgE syndrome 6, autosomal dominant, with recurrent infections"
+            },
+            "score": 0.6682122755150819
+          },
+          {
+            "disease": {
+              "id": "MONDO_0014414",
+              "name": "STAT3-related early-onset multisystem autoimmune disease"
+            },
+            "score": 0.6672661615261544
+          },
+          {
+            "disease": {
+              "id": "MONDO_0004992",
+              "name": "cancer"
+            },
+            "score": 0.6223381826826565
+          },
+          {
+            "disease": {
+              "id": "EFO_0010647",
+              "name": "STAT3 gain of function"
+            },
+            "score": 0.5541278111628126
+          },
+          {
+            "disease": {
+              "id": "MONDO_0018905",
+              "name": "diffuse large B-cell lymphoma"
+            },
+            "score": 0.49230668263264943
+          }
+        ]
+      }
+    }
+  }
+}

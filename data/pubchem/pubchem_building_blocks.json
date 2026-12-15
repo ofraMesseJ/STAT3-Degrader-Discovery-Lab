@@ -1,0 +1,261 @@
+{
+  "count": 32,
+  "building_blocks": [
+    {
+      "id": "BB-W1",
+      "name": "4-phosphonobenzoic acid",
+      "role": "sh2_phosphonate_mimetic",
+      "cid": 12054,
+      "smiles": "O=C(O)c1ccc(P(=O)(O)O)cc1",
+      "inchikey": "IEQICHVXWFGDAN-UHFFFAOYSA-N"
+    },
+    {
+      "id": "BB-W2",
+      "name": "4-(difluoromethyl)benzoic acid",
+      "role": "sh2_cf2_mimetic",
+      "cid": 20739325,
+      "smiles": "O=C(O)c1ccc(C(F)F)cc1",
+      "inchikey": "AVYXJQFZBUXNHB-UHFFFAOYSA-N"
+    },
+    {
+      "id": "BB-W3",
+      "name": "4-(1H-tetrazol-5-yl)benzoic acid",
+      "role": "sh2_tetrazole_mimetic",
+      "cid": 323168,
+      "smiles": "O=C(O)c1ccc(-c2nn[nH]n2)cc1",
+      "inchikey": "GEKBULKUEADYRB-UHFFFAOYSA-N"
+    },
+    {
+      "id": "BB-W4",
+      "name": "4-(methylsulfonamido)benzoic acid",
+      "role": "sh2_sulfonamide_mimetic",
+      "cid": 250653,
+      "smiles": "CS(=O)(=O)Nc1ccc(C(=O)O)cc1",
+      "inchikey": "SROHFTOYGFCJAF-UHFFFAOYSA-N"
+    },
+    {
+      "id": "BB-W5",
+      "name": "quinoline-8-carboxylic acid",
+      "role": "sh2_quinoline_mimetic",
+      "cid": 66582,
+      "smiles": "O=C(O)c1cccc2cccnc12",
+      "inchikey": "QRDZFPUVLYEQTA-UHFFFAOYSA-N"
+    },
+    {
+      "id": "BB-W6",
+      "name": "4-aminosalicylic acid",
+      "role": "sh2_salicylate_mimetic",
+      "cid": 4649,
+      "smiles": "Nc1ccc(C(=O)O)c(O)c1",
+      "inchikey": "WUBBRNOQWQTFEX-UHFFFAOYSA-N"
+    },
+    {
+      "id": "BB-W7",
+      "name": "5-aminosalicylic acid",
+      "role": "sh2_salicylate_mimetic",
+      "cid": 4075,
+      "smiles": "Nc1ccc(O)c(C(=O)O)c1",
+      "inchikey": "KBOPZPXVLCULAV-UHFFFAOYSA-N"
+    },
+    {
+      "id": "BB-W8",
+      "name": "2-chloro-1,4-naphthoquinone",
+      "role": "sh2_reactive_quinone_alert",
+      "cid": 13891,
+      "smiles": "O=C1C=C(Cl)C(=O)c2ccccc21",
+      "inchikey": "CCTJHVLTAJTPBV-UHFFFAOYSA-N"
+    },
+    {
+      "id": "BB-L1",
+      "name": "piperazine",
+      "role": "rigid_short_linker",
+      "cid": 4837,
+      "smiles": "C1CNCCN1",
+      "inchikey": "GLUUGHFHXGJENI-UHFFFAOYSA-N"
+    },
+    {
+      "id": "BB-L2",
+      "name": "2,6-diazaspiro[3.3]heptane",
+      "role": "rigid_spiro_linker",
+      "cid": 21692404,
+      "smiles": "C1NCC12CNC2",
+      "inchikey": "UDSAJFSYJMHNFI-UHFFFAOYSA-N"
+    },
+    {
+      "id": "BB-L3",
+      "name": "4,4'-bipiperidine",
+      "role": "rigid_extended_linker",
+      "cid": 736050,
+      "smiles": "C1CC(C2CCNCC2)CCN1",
+      "inchikey": "PRNRUOJLUPUJDN-UHFFFAOYSA-N"
+    },
+    {
+      "id": "BB-L4",
+      "name": "4-(aminomethyl)piperidine",
+      "role": "semi_rigid_linker",
+      "cid": 23527,
+      "smiles": "NCC1CCNCC1",
+      "inchikey": "LTEKQAPRXFBRNN-UHFFFAOYSA-N"
+    },
+    {
+      "id": "BB-L5",
+      "name": "3-(piperazin-1-yl)propanoic acid",
+      "role": "polar_rigid_linker",
+      "cid": 1837374,
+      "smiles": "O=C(O)CCN1CCNCC1",
+      "inchikey": "RSEHHYMPNZWTGQ-UHFFFAOYSA-N"
+    },
+    {
+      "id": "BB-L6",
+      "name": "1,4-diaminobutane",
+      "role": "alkyl_c4_linker",
+      "cid": 1045,
+      "smiles": "NCCCCN",
+      "inchikey": "KIDHWZJUCRJVML-UHFFFAOYSA-N"
+    },
+    {
+      "id": "BB-L7",
+      "name": "1,6-diaminohexane",
+      "role": "alkyl_c6_linker",
+      "cid": 1549137,
+      "smiles": "NCCCCCCN",
+      "inchikey": "NAQMVNRVTILPCV-UHFFFAOYSA-P"
+    },
+    {
+      "id": "BB-L8",
+      "name": "1,8-diaminooctane",
+      "role": "alkyl_c8_linker",
+      "cid": 24250,
+      "smiles": "NCCCCCCCCN",
+      "inchikey": "PWGJDPKCLMLPJW-UHFFFAOYSA-N"
+    },
+    {
+      "id": "BB-L9",
+      "name": "1,10-diaminodecane",
+      "role": "alkyl_c10_hydrophobic_linker",
+      "cid": 1317,
+      "smiles": "NCCCCCCCCCCN",
+      "inchikey": "YQLZOAVZWJBZSY-UHFFFAOYSA-N"
+    },
+    {
+      "id": "BB-L10",
+      "name": "2-[2-(2-aminoethoxy)ethoxy]ethanamine",
+      "role": "peg2_flexible_linker",
+      "cid": 70248,
+      "smiles": "NCCOCCOCCN",
+      "inchikey": "IWBOPFCKHIJFMS-UHFFFAOYSA-N"
+    },
+    {
+      "id": "BB-L11",
+      "name": "tranexamic acid",
+      "role": "rigid_cyclohexyl_aminoacid_linker",
+      "cid": 5526,
+      "smiles": "NCC1CCC(C(=O)O)CC1",
+      "inchikey": "GYDJEQRTZSCIOI-UHFFFAOYSA-N"
+    },
+    {
+      "id": "BB-L12",
+      "name": "6-aminohexanoic acid",
+      "role": "alkyl_c5_aminoacid_linker",
+      "cid": 564,
+      "smiles": "NCCCCCC(=O)O",
+      "inchikey": "SLXKOJJOQWFEFD-UHFFFAOYSA-N"
+    },
+    {
+      "id": "BB-L13",
+      "name": "4-(aminomethyl)benzoic acid",
+      "role": "rigid_aryl_aminoacid_linker",
+      "cid": 65526,
+      "smiles": "NCc1ccc(C(=O)O)cc1",
+      "inchikey": "QCTBMLYLENLHLA-UHFFFAOYSA-N"
+    },
+    {
+      "id": "BB-L14",
+      "name": "12-aminododecanoic acid",
+      "role": "alkyl_c11_hydrophobic_aminoacid_linker",
+      "cid": 69661,
+      "smiles": "NCCCCCCCCCCCC(=O)O",
+      "inchikey": "PBLZLIFKVPJDCO-UHFFFAOYSA-N"
+    },
+    {
+      "id": "BB-E1",
+      "name": "pomalidomide",
+      "role": "crbn_c4_amine",
+      "cid": 134780,
+      "smiles": "Nc1cccc2c1C(=O)N(C1CCC(=O)NC1=O)C2=O",
+      "inchikey": "UVSMNLNDYGZFPF-UHFFFAOYSA-N"
+    },
+    {
+      "id": "BB-E2",
+      "name": "lenalidomide",
+      "role": "crbn_isoindolinone_c4_amine",
+      "cid": 216326,
+      "smiles": "Nc1cccc2c1CN(C1CCC(=O)NC1=O)C2=O",
+      "inchikey": "GOTYRUGSSMKFNF-UHFFFAOYSA-N"
+    },
+    {
+      "id": "BB-E3",
+      "name": "2-(2,6-dioxopiperidin-3-yl)-5-fluoroisoindoline-1,3-dione",
+      "role": "crbn_c5_fluoro_snar",
+      "cid": 70876201,
+      "smiles": "O=C1CCC(N2C(=O)c3ccc(F)cc3C2=O)C(=O)N1",
+      "inchikey": "MPQLCQKBYRSPNA-UHFFFAOYSA-N"
+    },
+    {
+      "id": "BB-E4",
+      "name": "2-(2,6-dioxopiperidin-3-yl)-4-fluoroisoindoline-1,3-dione",
+      "role": "crbn_c4_fluoro_snar",
+      "cid": 11859051,
+      "smiles": "O=C1CCC(N2C(=O)c3cccc(F)c3C2=O)C(=O)N1",
+      "inchikey": "CRAUTELYXAAAPW-UHFFFAOYSA-N"
+    },
+    {
+      "id": "BB-E5",
+      "name": "3-(5-bromo-1-oxoisoindolin-2-yl)piperidine-2,6-dione",
+      "role": "crbn_c5_aryl_exit",
+      "cid": 69049011,
+      "smiles": "O=C1CCC(N2Cc3cc(Br)ccc3C2=O)C(=O)N1",
+      "inchikey": "CMRQAKJTXKOGSF-UHFFFAOYSA-N"
+    },
+    {
+      "id": "BB-E6",
+      "name": "(2S,4R)-1-((S)-2-amino-3,3-dimethylbutanoyl)-4-hydroxy-N-(4-(4-methylthiazol-5-yl)benzyl)pyrrolidine-2-carboxamide",
+      "role": "vhl_vh032_amine_e3_ligand",
+      "cid": 89702519,
+      "smiles": "Cc1ncsc1-c1ccc(CNC(=O)C2CC(O)CN2C(=O)C(N)C(C)(C)C)cc1",
+      "inchikey": "ZLOXMSNKPDWMEF-ZIFCJYIRSA-N"
+    },
+    {
+      "id": "CTRL-SD36",
+      "name": "SD-36",
+      "role": "stat3_crbn_protac_benchmark",
+      "cid": 139600321,
+      "smiles": "NC(=O)CCC(NC(=O)C1CCC2CCN(C(=O)CCCCCC#Cc3cccc4c3CN(C3CCC(=O)NC3=O)C4=O)CC(NC(=O)c3cc4cc(C(F)(F)P(=O)(O)O)ccc4[nH]3)C(=O)N21)C(=O)NC(c1ccccc1)c1ccccc1",
+      "inchikey": "JKCSCHXVWPSGBG-OPKPGBGESA-N"
+    },
+    {
+      "id": "CTRL-LEN",
+      "name": "lenalidomide",
+      "role": "crbn_gspt1_ikzf1_neosubstrate_control",
+      "cid": 216326,
+      "smiles": "Nc1cccc2c1CN(C1CCC(=O)NC1=O)C2=O",
+      "inchikey": "GOTYRUGSSMKFNF-UHFFFAOYSA-N"
+    },
+    {
+      "id": "CTRL-ABT263",
+      "name": "navitoclax",
+      "role": "platelet_bclxl_toxicity_control",
+      "cid": 24978538,
+      "smiles": "CC1(C)CCC(c2ccc(Cl)cc2)=C(CN2CCN(c3ccc(C(=O)NS(=O)(=O)c4ccc(NC(CCN5CCOCC5)CSc5ccccc5)c(S(=O)(=O)C(F)(F)F)c4)cc3)CC2)C1",
+      "inchikey": "JLYAXFNOILIKPP-KXQOOQHDSA-N"
+    },
+    {
+      "id": "CTRL-STATTIC",
+      "name": "stattic",
+      "role": "reactive_sh2_warhead_control",
+      "cid": 2779853,
+      "smiles": "O=[N+]([O-])c1ccc2c(c1)S(=O)(=O)C=C2",
+      "inchikey": "ZRRGOUHITGRLBA-UHFFFAOYSA-N"
+    }
+  ]
+}

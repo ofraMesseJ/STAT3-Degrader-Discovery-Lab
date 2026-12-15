@@ -1,0 +1,27 @@
+{
+  "data": [
+    {
+      "chromosome": "chr17",
+      "dataSource": "HAVANA",
+      "description": "signal transducer and activator of transcription 3 [Source:HGNC Symbol;Acc:HGNC:11364]",
+      "end": 42388540,
+      "entrezGeneId": 6774,
+      "gencodeId": "ENSG00000168610.16",
+      "gencodeVersion": "v39",
+      "geneStatus": "",
+      "geneSymbol": "STAT3",
+      "geneSymbolUpper": "STAT3",
+      "geneType": "protein coding",
+      "genomeBuild": "GRCh38/hg38",
+      "start": 42313324,
+      "strand": "-",
+      "tss": 42388540
+    }
+  ],
+  "paging_info": {
+    "numberOfPages": 1,
+    "page": 0,
+    "maxItemsPerPage": 250,
+    "totalNumberOfItems": 1
+  }
+}

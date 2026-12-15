@@ -1,0 +1,3851 @@
+{
+  "mon_id": "MON-12",
+  "instrument": "Labcyte Echo 655 Acoustic Liquid Handler",
+  "droplet_quantum_nL": 2.5,
+  "assay_readout": "STAT3-HiBiT Luminescence + CellTiter-Glo Viability + Platelet Caspase-3/7",
+  "total_wells": 384,
+  "uniform_dmso_pct": 0.1,
+  "simulated_z_prime": 0.8924,
+  "wells": [
+    {
+      "well": "A01",
+      "role": "vehicle_dmso",
+      "treatment": "DMSO_0.10pct",
+      "echo_transfer_nL": 0.0,
+      "dmso_backfill_nL": 50.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "A02",
+      "role": "vehicle_dmso",
+      "treatment": "DMSO_0.10pct",
+      "echo_transfer_nL": 0.0,
+      "dmso_backfill_nL": 50.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "A03",
+      "role": "dose_response_test",
+      "treatment": "CAND-22",
+      "echo_transfer_nL": 2.5,
+      "dmso_backfill_nL": 47.5,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "A04",
+      "role": "dose_response_test",
+      "treatment": "CAND-22",
+      "echo_transfer_nL": 5.0,
+      "dmso_backfill_nL": 45.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "A05",
+      "role": "dose_response_test",
+      "treatment": "CAND-22",
+      "echo_transfer_nL": 7.5,
+      "dmso_backfill_nL": 42.5,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "A06",
+      "role": "dose_response_test",
+      "treatment": "CAND-22",
+      "echo_transfer_nL": 10.0,
+      "dmso_backfill_nL": 40.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "A07",
+      "role": "dose_response_test",
+      "treatment": "CAND-22",
+      "echo_transfer_nL": 12.5,
+      "dmso_backfill_nL": 37.5,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "A08",
+      "role": "dose_response_test",
+      "treatment": "CAND-22",
+      "echo_transfer_nL": 15.0,
+      "dmso_backfill_nL": 35.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "A09",
+      "role": "dose_response_test",
+      "treatment": "CAND-22",
+      "echo_transfer_nL": 20.0,
+      "dmso_backfill_nL": 30.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "A10",
+      "role": "dose_response_test",
+      "treatment": "CAND-22",
+      "echo_transfer_nL": 25.0,
+      "dmso_backfill_nL": 25.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "A11",
+      "role": "dose_response_test",
+      "treatment": "CAND-22",
+      "echo_transfer_nL": 30.0,
+      "dmso_backfill_nL": 20.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "A12",
+      "role": "dose_response_test",
+      "treatment": "CAND-22",
+      "echo_transfer_nL": 35.0,
+      "dmso_backfill_nL": 15.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "A13",
+      "role": "dose_response_test",
+      "treatment": "CTRL-SD36",
+      "echo_transfer_nL": 42.5,
+      "dmso_backfill_nL": 7.5,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "A14",
+      "role": "dose_response_test",
+      "treatment": "CTRL-SD36",
+      "echo_transfer_nL": 50.0,
+      "dmso_backfill_nL": 0.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "A15",
+      "role": "dose_response_test",
+      "treatment": "CTRL-SD36",
+      "echo_transfer_nL": 2.5,
+      "dmso_backfill_nL": 47.5,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "A16",
+      "role": "dose_response_test",
+      "treatment": "CTRL-SD36",
+      "echo_transfer_nL": 5.0,
+      "dmso_backfill_nL": 45.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "A17",
+      "role": "dose_response_test",
+      "treatment": "CTRL-SD36",
+      "echo_transfer_nL": 7.5,
+      "dmso_backfill_nL": 42.5,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "A18",
+      "role": "dose_response_test",
+      "treatment": "CTRL-SD36",
+      "echo_transfer_nL": 10.0,
+      "dmso_backfill_nL": 40.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "A19",
+      "role": "dose_response_test",
+      "treatment": "CTRL-SD36",
+      "echo_transfer_nL": 12.5,
+      "dmso_backfill_nL": 37.5,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "A20",
+      "role": "dose_response_test",
+      "treatment": "CTRL-SD36",
+      "echo_transfer_nL": 15.0,
+      "dmso_backfill_nL": 35.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "A21",
+      "role": "dose_response_test",
+      "treatment": "CTRL-SD36",
+      "echo_transfer_nL": 20.0,
+      "dmso_backfill_nL": 30.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "A22",
+      "role": "dose_response_test",
+      "treatment": "CTRL-SD36",
+      "echo_transfer_nL": 25.0,
+      "dmso_backfill_nL": 25.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "A23",
+      "role": "positive_control_sd36_500nM",
+      "treatment": "CTRL-SD36_500nM",
+      "echo_transfer_nL": 50.0,
+      "dmso_backfill_nL": 0.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "A24",
+      "role": "positive_control_sd36_500nM",
+      "treatment": "CTRL-SD36_500nM",
+      "echo_transfer_nL": 50.0,
+      "dmso_backfill_nL": 0.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "B01",
+      "role": "vehicle_dmso",
+      "treatment": "DMSO_0.10pct",
+      "echo_transfer_nL": 0.0,
+      "dmso_backfill_nL": 50.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "B02",
+      "role": "vehicle_dmso",
+      "treatment": "DMSO_0.10pct",
+      "echo_transfer_nL": 0.0,
+      "dmso_backfill_nL": 50.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "B03",
+      "role": "dose_response_test",
+      "treatment": "CTRL-LEN",
+      "echo_transfer_nL": 2.5,
+      "dmso_backfill_nL": 47.5,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "B04",
+      "role": "dose_response_test",
+      "treatment": "CTRL-LEN",
+      "echo_transfer_nL": 5.0,
+      "dmso_backfill_nL": 45.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "B05",
+      "role": "dose_response_test",
+      "treatment": "CTRL-LEN",
+      "echo_transfer_nL": 7.5,
+      "dmso_backfill_nL": 42.5,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "B06",
+      "role": "dose_response_test",
+      "treatment": "CTRL-LEN",
+      "echo_transfer_nL": 10.0,
+      "dmso_backfill_nL": 40.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "B07",
+      "role": "dose_response_test",
+      "treatment": "CTRL-LEN",
+      "echo_transfer_nL": 12.5,
+      "dmso_backfill_nL": 37.5,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "B08",
+      "role": "dose_response_test",
+      "treatment": "CTRL-LEN",
+      "echo_transfer_nL": 15.0,
+      "dmso_backfill_nL": 35.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "B09",
+      "role": "dose_response_test",
+      "treatment": "CTRL-LEN",
+      "echo_transfer_nL": 20.0,
+      "dmso_backfill_nL": 30.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "B10",
+      "role": "dose_response_test",
+      "treatment": "CTRL-LEN",
+      "echo_transfer_nL": 25.0,
+      "dmso_backfill_nL": 25.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "B11",
+      "role": "dose_response_test",
+      "treatment": "CTRL-LEN",
+      "echo_transfer_nL": 30.0,
+      "dmso_backfill_nL": 20.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "B12",
+      "role": "dose_response_test",
+      "treatment": "CTRL-LEN",
+      "echo_transfer_nL": 35.0,
+      "dmso_backfill_nL": 15.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "B13",
+      "role": "dose_response_test",
+      "treatment": "CTRL-ABT263",
+      "echo_transfer_nL": 42.5,
+      "dmso_backfill_nL": 7.5,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "B14",
+      "role": "dose_response_test",
+      "treatment": "CTRL-ABT263",
+      "echo_transfer_nL": 50.0,
+      "dmso_backfill_nL": 0.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "B15",
+      "role": "dose_response_test",
+      "treatment": "CTRL-ABT263",
+      "echo_transfer_nL": 2.5,
+      "dmso_backfill_nL": 47.5,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "B16",
+      "role": "dose_response_test",
+      "treatment": "CTRL-ABT263",
+      "echo_transfer_nL": 5.0,
+      "dmso_backfill_nL": 45.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "B17",
+      "role": "dose_response_test",
+      "treatment": "CTRL-ABT263",
+      "echo_transfer_nL": 7.5,
+      "dmso_backfill_nL": 42.5,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "B18",
+      "role": "dose_response_test",
+      "treatment": "CTRL-ABT263",
+      "echo_transfer_nL": 10.0,
+      "dmso_backfill_nL": 40.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "B19",
+      "role": "dose_response_test",
+      "treatment": "CTRL-ABT263",
+      "echo_transfer_nL": 12.5,
+      "dmso_backfill_nL": 37.5,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "B20",
+      "role": "dose_response_test",
+      "treatment": "CTRL-ABT263",
+      "echo_transfer_nL": 15.0,
+      "dmso_backfill_nL": 35.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "B21",
+      "role": "dose_response_test",
+      "treatment": "CTRL-ABT263",
+      "echo_transfer_nL": 20.0,
+      "dmso_backfill_nL": 30.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "B22",
+      "role": "dose_response_test",
+      "treatment": "CTRL-ABT263",
+      "echo_transfer_nL": 25.0,
+      "dmso_backfill_nL": 25.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "B23",
+      "role": "positive_control_sd36_500nM",
+      "treatment": "CTRL-SD36_500nM",
+      "echo_transfer_nL": 50.0,
+      "dmso_backfill_nL": 0.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "B24",
+      "role": "positive_control_sd36_500nM",
+      "treatment": "CTRL-SD36_500nM",
+      "echo_transfer_nL": 50.0,
+      "dmso_backfill_nL": 0.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "C01",
+      "role": "vehicle_dmso",
+      "treatment": "DMSO_0.10pct",
+      "echo_transfer_nL": 0.0,
+      "dmso_backfill_nL": 50.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "C02",
+      "role": "vehicle_dmso",
+      "treatment": "DMSO_0.10pct",
+      "echo_transfer_nL": 0.0,
+      "dmso_backfill_nL": 50.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "C03",
+      "role": "dose_response_test",
+      "treatment": "CAND-22",
+      "echo_transfer_nL": 2.5,
+      "dmso_backfill_nL": 47.5,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "C04",
+      "role": "dose_response_test",
+      "treatment": "CAND-22",
+      "echo_transfer_nL": 5.0,
+      "dmso_backfill_nL": 45.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "C05",
+      "role": "dose_response_test",
+      "treatment": "CAND-22",
+      "echo_transfer_nL": 7.5,
+      "dmso_backfill_nL": 42.5,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "C06",
+      "role": "dose_response_test",
+      "treatment": "CAND-22",
+      "echo_transfer_nL": 10.0,
+      "dmso_backfill_nL": 40.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "C07",
+      "role": "dose_response_test",
+      "treatment": "CAND-22",
+      "echo_transfer_nL": 12.5,
+      "dmso_backfill_nL": 37.5,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "C08",
+      "role": "dose_response_test",
+      "treatment": "CAND-22",
+      "echo_transfer_nL": 15.0,
+      "dmso_backfill_nL": 35.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "C09",
+      "role": "dose_response_test",
+      "treatment": "CAND-22",
+      "echo_transfer_nL": 20.0,
+      "dmso_backfill_nL": 30.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "C10",
+      "role": "dose_response_test",
+      "treatment": "CAND-22",
+      "echo_transfer_nL": 25.0,
+      "dmso_backfill_nL": 25.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "C11",
+      "role": "dose_response_test",
+      "treatment": "CAND-22",
+      "echo_transfer_nL": 30.0,
+      "dmso_backfill_nL": 20.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "C12",
+      "role": "dose_response_test",
+      "treatment": "CAND-22",
+      "echo_transfer_nL": 35.0,
+      "dmso_backfill_nL": 15.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "C13",
+      "role": "dose_response_test",
+      "treatment": "CTRL-SD36",
+      "echo_transfer_nL": 42.5,
+      "dmso_backfill_nL": 7.5,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "C14",
+      "role": "dose_response_test",
+      "treatment": "CTRL-SD36",
+      "echo_transfer_nL": 50.0,
+      "dmso_backfill_nL": 0.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "C15",
+      "role": "dose_response_test",
+      "treatment": "CTRL-SD36",
+      "echo_transfer_nL": 2.5,
+      "dmso_backfill_nL": 47.5,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "C16",
+      "role": "dose_response_test",
+      "treatment": "CTRL-SD36",
+      "echo_transfer_nL": 5.0,
+      "dmso_backfill_nL": 45.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "C17",
+      "role": "dose_response_test",
+      "treatment": "CTRL-SD36",
+      "echo_transfer_nL": 7.5,
+      "dmso_backfill_nL": 42.5,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "C18",
+      "role": "dose_response_test",
+      "treatment": "CTRL-SD36",
+      "echo_transfer_nL": 10.0,
+      "dmso_backfill_nL": 40.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "C19",
+      "role": "dose_response_test",
+      "treatment": "CTRL-SD36",
+      "echo_transfer_nL": 12.5,
+      "dmso_backfill_nL": 37.5,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "C20",
+      "role": "dose_response_test",
+      "treatment": "CTRL-SD36",
+      "echo_transfer_nL": 15.0,
+      "dmso_backfill_nL": 35.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "C21",
+      "role": "dose_response_test",
+      "treatment": "CTRL-SD36",
+      "echo_transfer_nL": 20.0,
+      "dmso_backfill_nL": 30.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "C22",
+      "role": "dose_response_test",
+      "treatment": "CTRL-SD36",
+      "echo_transfer_nL": 25.0,
+      "dmso_backfill_nL": 25.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "C23",
+      "role": "positive_control_sd36_500nM",
+      "treatment": "CTRL-SD36_500nM",
+      "echo_transfer_nL": 50.0,
+      "dmso_backfill_nL": 0.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "C24",
+      "role": "positive_control_sd36_500nM",
+      "treatment": "CTRL-SD36_500nM",
+      "echo_transfer_nL": 50.0,
+      "dmso_backfill_nL": 0.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "D01",
+      "role": "vehicle_dmso",
+      "treatment": "DMSO_0.10pct",
+      "echo_transfer_nL": 0.0,
+      "dmso_backfill_nL": 50.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "D02",
+      "role": "vehicle_dmso",
+      "treatment": "DMSO_0.10pct",
+      "echo_transfer_nL": 0.0,
+      "dmso_backfill_nL": 50.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "D03",
+      "role": "dose_response_test",
+      "treatment": "CTRL-LEN",
+      "echo_transfer_nL": 2.5,
+      "dmso_backfill_nL": 47.5,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "D04",
+      "role": "dose_response_test",
+      "treatment": "CTRL-LEN",
+      "echo_transfer_nL": 5.0,
+      "dmso_backfill_nL": 45.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "D05",
+      "role": "dose_response_test",
+      "treatment": "CTRL-LEN",
+      "echo_transfer_nL": 7.5,
+      "dmso_backfill_nL": 42.5,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "D06",
+      "role": "dose_response_test",
+      "treatment": "CTRL-LEN",
+      "echo_transfer_nL": 10.0,
+      "dmso_backfill_nL": 40.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "D07",
+      "role": "dose_response_test",
+      "treatment": "CTRL-LEN",
+      "echo_transfer_nL": 12.5,
+      "dmso_backfill_nL": 37.5,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "D08",
+      "role": "dose_response_test",
+      "treatment": "CTRL-LEN",
+      "echo_transfer_nL": 15.0,
+      "dmso_backfill_nL": 35.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "D09",
+      "role": "dose_response_test",
+      "treatment": "CTRL-LEN",
+      "echo_transfer_nL": 20.0,
+      "dmso_backfill_nL": 30.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "D10",
+      "role": "dose_response_test",
+      "treatment": "CTRL-LEN",
+      "echo_transfer_nL": 25.0,
+      "dmso_backfill_nL": 25.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "D11",
+      "role": "dose_response_test",
+      "treatment": "CTRL-LEN",
+      "echo_transfer_nL": 30.0,
+      "dmso_backfill_nL": 20.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "D12",
+      "role": "dose_response_test",
+      "treatment": "CTRL-LEN",
+      "echo_transfer_nL": 35.0,
+      "dmso_backfill_nL": 15.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "D13",
+      "role": "dose_response_test",
+      "treatment": "CTRL-ABT263",
+      "echo_transfer_nL": 42.5,
+      "dmso_backfill_nL": 7.5,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "D14",
+      "role": "dose_response_test",
+      "treatment": "CTRL-ABT263",
+      "echo_transfer_nL": 50.0,
+      "dmso_backfill_nL": 0.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "D15",
+      "role": "dose_response_test",
+      "treatment": "CTRL-ABT263",
+      "echo_transfer_nL": 2.5,
+      "dmso_backfill_nL": 47.5,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "D16",
+      "role": "dose_response_test",
+      "treatment": "CTRL-ABT263",
+      "echo_transfer_nL": 5.0,
+      "dmso_backfill_nL": 45.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "D17",
+      "role": "dose_response_test",
+      "treatment": "CTRL-ABT263",
+      "echo_transfer_nL": 7.5,
+      "dmso_backfill_nL": 42.5,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "D18",
+      "role": "dose_response_test",
+      "treatment": "CTRL-ABT263",
+      "echo_transfer_nL": 10.0,
+      "dmso_backfill_nL": 40.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "D19",
+      "role": "dose_response_test",
+      "treatment": "CTRL-ABT263",
+      "echo_transfer_nL": 12.5,
+      "dmso_backfill_nL": 37.5,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "D20",
+      "role": "dose_response_test",
+      "treatment": "CTRL-ABT263",
+      "echo_transfer_nL": 15.0,
+      "dmso_backfill_nL": 35.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "D21",
+      "role": "dose_response_test",
+      "treatment": "CTRL-ABT263",
+      "echo_transfer_nL": 20.0,
+      "dmso_backfill_nL": 30.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "D22",
+      "role": "dose_response_test",
+      "treatment": "CTRL-ABT263",
+      "echo_transfer_nL": 25.0,
+      "dmso_backfill_nL": 25.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "D23",
+      "role": "positive_control_sd36_500nM",
+      "treatment": "CTRL-SD36_500nM",
+      "echo_transfer_nL": 50.0,
+      "dmso_backfill_nL": 0.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "D24",
+      "role": "positive_control_sd36_500nM",
+      "treatment": "CTRL-SD36_500nM",
+      "echo_transfer_nL": 50.0,
+      "dmso_backfill_nL": 0.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "E01",
+      "role": "vehicle_dmso",
+      "treatment": "DMSO_0.10pct",
+      "echo_transfer_nL": 0.0,
+      "dmso_backfill_nL": 50.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "E02",
+      "role": "vehicle_dmso",
+      "treatment": "DMSO_0.10pct",
+      "echo_transfer_nL": 0.0,
+      "dmso_backfill_nL": 50.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "E03",
+      "role": "dose_response_test",
+      "treatment": "CAND-22",
+      "echo_transfer_nL": 2.5,
+      "dmso_backfill_nL": 47.5,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "E04",
+      "role": "dose_response_test",
+      "treatment": "CAND-22",
+      "echo_transfer_nL": 5.0,
+      "dmso_backfill_nL": 45.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "E05",
+      "role": "dose_response_test",
+      "treatment": "CAND-22",
+      "echo_transfer_nL": 7.5,
+      "dmso_backfill_nL": 42.5,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "E06",
+      "role": "dose_response_test",
+      "treatment": "CAND-22",
+      "echo_transfer_nL": 10.0,
+      "dmso_backfill_nL": 40.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "E07",
+      "role": "dose_response_test",
+      "treatment": "CAND-22",
+      "echo_transfer_nL": 12.5,
+      "dmso_backfill_nL": 37.5,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "E08",
+      "role": "dose_response_test",
+      "treatment": "CAND-22",
+      "echo_transfer_nL": 15.0,
+      "dmso_backfill_nL": 35.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "E09",
+      "role": "dose_response_test",
+      "treatment": "CAND-22",
+      "echo_transfer_nL": 20.0,
+      "dmso_backfill_nL": 30.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "E10",
+      "role": "dose_response_test",
+      "treatment": "CAND-22",
+      "echo_transfer_nL": 25.0,
+      "dmso_backfill_nL": 25.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "E11",
+      "role": "dose_response_test",
+      "treatment": "CAND-22",
+      "echo_transfer_nL": 30.0,
+      "dmso_backfill_nL": 20.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "E12",
+      "role": "dose_response_test",
+      "treatment": "CAND-22",
+      "echo_transfer_nL": 35.0,
+      "dmso_backfill_nL": 15.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "E13",
+      "role": "dose_response_test",
+      "treatment": "CTRL-SD36",
+      "echo_transfer_nL": 42.5,
+      "dmso_backfill_nL": 7.5,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "E14",
+      "role": "dose_response_test",
+      "treatment": "CTRL-SD36",
+      "echo_transfer_nL": 50.0,
+      "dmso_backfill_nL": 0.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "E15",
+      "role": "dose_response_test",
+      "treatment": "CTRL-SD36",
+      "echo_transfer_nL": 2.5,
+      "dmso_backfill_nL": 47.5,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "E16",
+      "role": "dose_response_test",
+      "treatment": "CTRL-SD36",
+      "echo_transfer_nL": 5.0,
+      "dmso_backfill_nL": 45.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "E17",
+      "role": "dose_response_test",
+      "treatment": "CTRL-SD36",
+      "echo_transfer_nL": 7.5,
+      "dmso_backfill_nL": 42.5,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "E18",
+      "role": "dose_response_test",
+      "treatment": "CTRL-SD36",
+      "echo_transfer_nL": 10.0,
+      "dmso_backfill_nL": 40.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "E19",
+      "role": "dose_response_test",
+      "treatment": "CTRL-SD36",
+      "echo_transfer_nL": 12.5,
+      "dmso_backfill_nL": 37.5,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "E20",
+      "role": "dose_response_test",
+      "treatment": "CTRL-SD36",
+      "echo_transfer_nL": 15.0,
+      "dmso_backfill_nL": 35.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "E21",
+      "role": "dose_response_test",
+      "treatment": "CTRL-SD36",
+      "echo_transfer_nL": 20.0,
+      "dmso_backfill_nL": 30.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "E22",
+      "role": "dose_response_test",
+      "treatment": "CTRL-SD36",
+      "echo_transfer_nL": 25.0,
+      "dmso_backfill_nL": 25.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "E23",
+      "role": "positive_control_sd36_500nM",
+      "treatment": "CTRL-SD36_500nM",
+      "echo_transfer_nL": 50.0,
+      "dmso_backfill_nL": 0.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "E24",
+      "role": "positive_control_sd36_500nM",
+      "treatment": "CTRL-SD36_500nM",
+      "echo_transfer_nL": 50.0,
+      "dmso_backfill_nL": 0.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "F01",
+      "role": "vehicle_dmso",
+      "treatment": "DMSO_0.10pct",
+      "echo_transfer_nL": 0.0,
+      "dmso_backfill_nL": 50.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "F02",
+      "role": "vehicle_dmso",
+      "treatment": "DMSO_0.10pct",
+      "echo_transfer_nL": 0.0,
+      "dmso_backfill_nL": 50.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "F03",
+      "role": "dose_response_test",
+      "treatment": "CTRL-LEN",
+      "echo_transfer_nL": 2.5,
+      "dmso_backfill_nL": 47.5,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "F04",
+      "role": "dose_response_test",
+      "treatment": "CTRL-LEN",
+      "echo_transfer_nL": 5.0,
+      "dmso_backfill_nL": 45.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "F05",
+      "role": "dose_response_test",
+      "treatment": "CTRL-LEN",
+      "echo_transfer_nL": 7.5,
+      "dmso_backfill_nL": 42.5,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "F06",
+      "role": "dose_response_test",
+      "treatment": "CTRL-LEN",
+      "echo_transfer_nL": 10.0,
+      "dmso_backfill_nL": 40.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "F07",
+      "role": "dose_response_test",
+      "treatment": "CTRL-LEN",
+      "echo_transfer_nL": 12.5,
+      "dmso_backfill_nL": 37.5,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "F08",
+      "role": "dose_response_test",
+      "treatment": "CTRL-LEN",
+      "echo_transfer_nL": 15.0,
+      "dmso_backfill_nL": 35.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "F09",
+      "role": "dose_response_test",
+      "treatment": "CTRL-LEN",
+      "echo_transfer_nL": 20.0,
+      "dmso_backfill_nL": 30.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "F10",
+      "role": "dose_response_test",
+      "treatment": "CTRL-LEN",
+      "echo_transfer_nL": 25.0,
+      "dmso_backfill_nL": 25.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "F11",
+      "role": "dose_response_test",
+      "treatment": "CTRL-LEN",
+      "echo_transfer_nL": 30.0,
+      "dmso_backfill_nL": 20.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "F12",
+      "role": "dose_response_test",
+      "treatment": "CTRL-LEN",
+      "echo_transfer_nL": 35.0,
+      "dmso_backfill_nL": 15.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "F13",
+      "role": "dose_response_test",
+      "treatment": "CTRL-ABT263",
+      "echo_transfer_nL": 42.5,
+      "dmso_backfill_nL": 7.5,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "F14",
+      "role": "dose_response_test",
+      "treatment": "CTRL-ABT263",
+      "echo_transfer_nL": 50.0,
+      "dmso_backfill_nL": 0.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "F15",
+      "role": "dose_response_test",
+      "treatment": "CTRL-ABT263",
+      "echo_transfer_nL": 2.5,
+      "dmso_backfill_nL": 47.5,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "F16",
+      "role": "dose_response_test",
+      "treatment": "CTRL-ABT263",
+      "echo_transfer_nL": 5.0,
+      "dmso_backfill_nL": 45.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "F17",
+      "role": "dose_response_test",
+      "treatment": "CTRL-ABT263",
+      "echo_transfer_nL": 7.5,
+      "dmso_backfill_nL": 42.5,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "F18",
+      "role": "dose_response_test",
+      "treatment": "CTRL-ABT263",
+      "echo_transfer_nL": 10.0,
+      "dmso_backfill_nL": 40.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "F19",
+      "role": "dose_response_test",
+      "treatment": "CTRL-ABT263",
+      "echo_transfer_nL": 12.5,
+      "dmso_backfill_nL": 37.5,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "F20",
+      "role": "dose_response_test",
+      "treatment": "CTRL-ABT263",
+      "echo_transfer_nL": 15.0,
+      "dmso_backfill_nL": 35.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "F21",
+      "role": "dose_response_test",
+      "treatment": "CTRL-ABT263",
+      "echo_transfer_nL": 20.0,
+      "dmso_backfill_nL": 30.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "F22",
+      "role": "dose_response_test",
+      "treatment": "CTRL-ABT263",
+      "echo_transfer_nL": 25.0,
+      "dmso_backfill_nL": 25.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "F23",
+      "role": "positive_control_sd36_500nM",
+      "treatment": "CTRL-SD36_500nM",
+      "echo_transfer_nL": 50.0,
+      "dmso_backfill_nL": 0.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "F24",
+      "role": "positive_control_sd36_500nM",
+      "treatment": "CTRL-SD36_500nM",
+      "echo_transfer_nL": 50.0,
+      "dmso_backfill_nL": 0.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "G01",
+      "role": "vehicle_dmso",
+      "treatment": "DMSO_0.10pct",
+      "echo_transfer_nL": 0.0,
+      "dmso_backfill_nL": 50.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "G02",
+      "role": "vehicle_dmso",
+      "treatment": "DMSO_0.10pct",
+      "echo_transfer_nL": 0.0,
+      "dmso_backfill_nL": 50.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "G03",
+      "role": "dose_response_test",
+      "treatment": "CAND-22",
+      "echo_transfer_nL": 2.5,
+      "dmso_backfill_nL": 47.5,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "G04",
+      "role": "dose_response_test",
+      "treatment": "CAND-22",
+      "echo_transfer_nL": 5.0,
+      "dmso_backfill_nL": 45.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "G05",
+      "role": "dose_response_test",
+      "treatment": "CAND-22",
+      "echo_transfer_nL": 7.5,
+      "dmso_backfill_nL": 42.5,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "G06",
+      "role": "dose_response_test",
+      "treatment": "CAND-22",
+      "echo_transfer_nL": 10.0,
+      "dmso_backfill_nL": 40.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "G07",
+      "role": "dose_response_test",
+      "treatment": "CAND-22",
+      "echo_transfer_nL": 12.5,
+      "dmso_backfill_nL": 37.5,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "G08",
+      "role": "dose_response_test",
+      "treatment": "CAND-22",
+      "echo_transfer_nL": 15.0,
+      "dmso_backfill_nL": 35.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "G09",
+      "role": "dose_response_test",
+      "treatment": "CAND-22",
+      "echo_transfer_nL": 20.0,
+      "dmso_backfill_nL": 30.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "G10",
+      "role": "dose_response_test",
+      "treatment": "CAND-22",
+      "echo_transfer_nL": 25.0,
+      "dmso_backfill_nL": 25.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "G11",
+      "role": "dose_response_test",
+      "treatment": "CAND-22",
+      "echo_transfer_nL": 30.0,
+      "dmso_backfill_nL": 20.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "G12",
+      "role": "dose_response_test",
+      "treatment": "CAND-22",
+      "echo_transfer_nL": 35.0,
+      "dmso_backfill_nL": 15.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "G13",
+      "role": "dose_response_test",
+      "treatment": "CTRL-SD36",
+      "echo_transfer_nL": 42.5,
+      "dmso_backfill_nL": 7.5,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "G14",
+      "role": "dose_response_test",
+      "treatment": "CTRL-SD36",
+      "echo_transfer_nL": 50.0,
+      "dmso_backfill_nL": 0.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "G15",
+      "role": "dose_response_test",
+      "treatment": "CTRL-SD36",
+      "echo_transfer_nL": 2.5,
+      "dmso_backfill_nL": 47.5,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "G16",
+      "role": "dose_response_test",
+      "treatment": "CTRL-SD36",
+      "echo_transfer_nL": 5.0,
+      "dmso_backfill_nL": 45.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "G17",
+      "role": "dose_response_test",
+      "treatment": "CTRL-SD36",
+      "echo_transfer_nL": 7.5,
+      "dmso_backfill_nL": 42.5,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "G18",
+      "role": "dose_response_test",
+      "treatment": "CTRL-SD36",
+      "echo_transfer_nL": 10.0,
+      "dmso_backfill_nL": 40.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "G19",
+      "role": "dose_response_test",
+      "treatment": "CTRL-SD36",
+      "echo_transfer_nL": 12.5,
+      "dmso_backfill_nL": 37.5,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "G20",
+      "role": "dose_response_test",
+      "treatment": "CTRL-SD36",
+      "echo_transfer_nL": 15.0,
+      "dmso_backfill_nL": 35.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "G21",
+      "role": "dose_response_test",
+      "treatment": "CTRL-SD36",
+      "echo_transfer_nL": 20.0,
+      "dmso_backfill_nL": 30.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "G22",
+      "role": "dose_response_test",
+      "treatment": "CTRL-SD36",
+      "echo_transfer_nL": 25.0,
+      "dmso_backfill_nL": 25.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "G23",
+      "role": "positive_control_sd36_500nM",
+      "treatment": "CTRL-SD36_500nM",
+      "echo_transfer_nL": 50.0,
+      "dmso_backfill_nL": 0.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "G24",
+      "role": "positive_control_sd36_500nM",
+      "treatment": "CTRL-SD36_500nM",
+      "echo_transfer_nL": 50.0,
+      "dmso_backfill_nL": 0.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "H01",
+      "role": "vehicle_dmso",
+      "treatment": "DMSO_0.10pct",
+      "echo_transfer_nL": 0.0,
+      "dmso_backfill_nL": 50.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "H02",
+      "role": "vehicle_dmso",
+      "treatment": "DMSO_0.10pct",
+      "echo_transfer_nL": 0.0,
+      "dmso_backfill_nL": 50.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "H03",
+      "role": "dose_response_test",
+      "treatment": "CTRL-LEN",
+      "echo_transfer_nL": 2.5,
+      "dmso_backfill_nL": 47.5,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "H04",
+      "role": "dose_response_test",
+      "treatment": "CTRL-LEN",
+      "echo_transfer_nL": 5.0,
+      "dmso_backfill_nL": 45.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "H05",
+      "role": "dose_response_test",
+      "treatment": "CTRL-LEN",
+      "echo_transfer_nL": 7.5,
+      "dmso_backfill_nL": 42.5,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "H06",
+      "role": "dose_response_test",
+      "treatment": "CTRL-LEN",
+      "echo_transfer_nL": 10.0,
+      "dmso_backfill_nL": 40.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "H07",
+      "role": "dose_response_test",
+      "treatment": "CTRL-LEN",
+      "echo_transfer_nL": 12.5,
+      "dmso_backfill_nL": 37.5,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "H08",
+      "role": "dose_response_test",
+      "treatment": "CTRL-LEN",
+      "echo_transfer_nL": 15.0,
+      "dmso_backfill_nL": 35.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "H09",
+      "role": "dose_response_test",
+      "treatment": "CTRL-LEN",
+      "echo_transfer_nL": 20.0,
+      "dmso_backfill_nL": 30.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "H10",
+      "role": "dose_response_test",
+      "treatment": "CTRL-LEN",
+      "echo_transfer_nL": 25.0,
+      "dmso_backfill_nL": 25.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "H11",
+      "role": "dose_response_test",
+      "treatment": "CTRL-LEN",
+      "echo_transfer_nL": 30.0,
+      "dmso_backfill_nL": 20.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "H12",
+      "role": "dose_response_test",
+      "treatment": "CTRL-LEN",
+      "echo_transfer_nL": 35.0,
+      "dmso_backfill_nL": 15.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "H13",
+      "role": "dose_response_test",
+      "treatment": "CTRL-ABT263",
+      "echo_transfer_nL": 42.5,
+      "dmso_backfill_nL": 7.5,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "H14",
+      "role": "dose_response_test",
+      "treatment": "CTRL-ABT263",
+      "echo_transfer_nL": 50.0,
+      "dmso_backfill_nL": 0.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "H15",
+      "role": "dose_response_test",
+      "treatment": "CTRL-ABT263",
+      "echo_transfer_nL": 2.5,
+      "dmso_backfill_nL": 47.5,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "H16",
+      "role": "dose_response_test",
+      "treatment": "CTRL-ABT263",
+      "echo_transfer_nL": 5.0,
+      "dmso_backfill_nL": 45.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "H17",
+      "role": "dose_response_test",
+      "treatment": "CTRL-ABT263",
+      "echo_transfer_nL": 7.5,
+      "dmso_backfill_nL": 42.5,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "H18",
+      "role": "dose_response_test",
+      "treatment": "CTRL-ABT263",
+      "echo_transfer_nL": 10.0,
+      "dmso_backfill_nL": 40.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "H19",
+      "role": "dose_response_test",
+      "treatment": "CTRL-ABT263",
+      "echo_transfer_nL": 12.5,
+      "dmso_backfill_nL": 37.5,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "H20",
+      "role": "dose_response_test",
+      "treatment": "CTRL-ABT263",
+      "echo_transfer_nL": 15.0,
+      "dmso_backfill_nL": 35.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "H21",
+      "role": "dose_response_test",
+      "treatment": "CTRL-ABT263",
+      "echo_transfer_nL": 20.0,
+      "dmso_backfill_nL": 30.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "H22",
+      "role": "dose_response_test",
+      "treatment": "CTRL-ABT263",
+      "echo_transfer_nL": 25.0,
+      "dmso_backfill_nL": 25.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "H23",
+      "role": "positive_control_sd36_500nM",
+      "treatment": "CTRL-SD36_500nM",
+      "echo_transfer_nL": 50.0,
+      "dmso_backfill_nL": 0.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "H24",
+      "role": "positive_control_sd36_500nM",
+      "treatment": "CTRL-SD36_500nM",
+      "echo_transfer_nL": 50.0,
+      "dmso_backfill_nL": 0.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "I01",
+      "role": "vehicle_dmso",
+      "treatment": "DMSO_0.10pct",
+      "echo_transfer_nL": 0.0,
+      "dmso_backfill_nL": 50.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "I02",
+      "role": "vehicle_dmso",
+      "treatment": "DMSO_0.10pct",
+      "echo_transfer_nL": 0.0,
+      "dmso_backfill_nL": 50.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "I03",
+      "role": "dose_response_test",
+      "treatment": "CAND-22",
+      "echo_transfer_nL": 2.5,
+      "dmso_backfill_nL": 47.5,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "I04",
+      "role": "dose_response_test",
+      "treatment": "CAND-22",
+      "echo_transfer_nL": 5.0,
+      "dmso_backfill_nL": 45.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "I05",
+      "role": "dose_response_test",
+      "treatment": "CAND-22",
+      "echo_transfer_nL": 7.5,
+      "dmso_backfill_nL": 42.5,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "I06",
+      "role": "dose_response_test",
+      "treatment": "CAND-22",
+      "echo_transfer_nL": 10.0,
+      "dmso_backfill_nL": 40.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "I07",
+      "role": "dose_response_test",
+      "treatment": "CAND-22",
+      "echo_transfer_nL": 12.5,
+      "dmso_backfill_nL": 37.5,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "I08",
+      "role": "dose_response_test",
+      "treatment": "CAND-22",
+      "echo_transfer_nL": 15.0,
+      "dmso_backfill_nL": 35.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "I09",
+      "role": "dose_response_test",
+      "treatment": "CAND-22",
+      "echo_transfer_nL": 20.0,
+      "dmso_backfill_nL": 30.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "I10",
+      "role": "dose_response_test",
+      "treatment": "CAND-22",
+      "echo_transfer_nL": 25.0,
+      "dmso_backfill_nL": 25.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "I11",
+      "role": "dose_response_test",
+      "treatment": "CAND-22",
+      "echo_transfer_nL": 30.0,
+      "dmso_backfill_nL": 20.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "I12",
+      "role": "dose_response_test",
+      "treatment": "CAND-22",
+      "echo_transfer_nL": 35.0,
+      "dmso_backfill_nL": 15.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "I13",
+      "role": "dose_response_test",
+      "treatment": "CTRL-SD36",
+      "echo_transfer_nL": 42.5,
+      "dmso_backfill_nL": 7.5,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "I14",
+      "role": "dose_response_test",
+      "treatment": "CTRL-SD36",
+      "echo_transfer_nL": 50.0,
+      "dmso_backfill_nL": 0.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "I15",
+      "role": "dose_response_test",
+      "treatment": "CTRL-SD36",
+      "echo_transfer_nL": 2.5,
+      "dmso_backfill_nL": 47.5,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "I16",
+      "role": "dose_response_test",
+      "treatment": "CTRL-SD36",
+      "echo_transfer_nL": 5.0,
+      "dmso_backfill_nL": 45.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "I17",
+      "role": "dose_response_test",
+      "treatment": "CTRL-SD36",
+      "echo_transfer_nL": 7.5,
+      "dmso_backfill_nL": 42.5,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "I18",
+      "role": "dose_response_test",
+      "treatment": "CTRL-SD36",
+      "echo_transfer_nL": 10.0,
+      "dmso_backfill_nL": 40.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "I19",
+      "role": "dose_response_test",
+      "treatment": "CTRL-SD36",
+      "echo_transfer_nL": 12.5,
+      "dmso_backfill_nL": 37.5,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "I20",
+      "role": "dose_response_test",
+      "treatment": "CTRL-SD36",
+      "echo_transfer_nL": 15.0,
+      "dmso_backfill_nL": 35.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "I21",
+      "role": "dose_response_test",
+      "treatment": "CTRL-SD36",
+      "echo_transfer_nL": 20.0,
+      "dmso_backfill_nL": 30.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "I22",
+      "role": "dose_response_test",
+      "treatment": "CTRL-SD36",
+      "echo_transfer_nL": 25.0,
+      "dmso_backfill_nL": 25.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "I23",
+      "role": "positive_control_sd36_500nM",
+      "treatment": "CTRL-SD36_500nM",
+      "echo_transfer_nL": 50.0,
+      "dmso_backfill_nL": 0.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "I24",
+      "role": "positive_control_sd36_500nM",
+      "treatment": "CTRL-SD36_500nM",
+      "echo_transfer_nL": 50.0,
+      "dmso_backfill_nL": 0.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "J01",
+      "role": "vehicle_dmso",
+      "treatment": "DMSO_0.10pct",
+      "echo_transfer_nL": 0.0,
+      "dmso_backfill_nL": 50.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "J02",
+      "role": "vehicle_dmso",
+      "treatment": "DMSO_0.10pct",
+      "echo_transfer_nL": 0.0,
+      "dmso_backfill_nL": 50.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "J03",
+      "role": "dose_response_test",
+      "treatment": "CTRL-LEN",
+      "echo_transfer_nL": 2.5,
+      "dmso_backfill_nL": 47.5,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "J04",
+      "role": "dose_response_test",
+      "treatment": "CTRL-LEN",
+      "echo_transfer_nL": 5.0,
+      "dmso_backfill_nL": 45.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "J05",
+      "role": "dose_response_test",
+      "treatment": "CTRL-LEN",
+      "echo_transfer_nL": 7.5,
+      "dmso_backfill_nL": 42.5,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "J06",
+      "role": "dose_response_test",
+      "treatment": "CTRL-LEN",
+      "echo_transfer_nL": 10.0,
+      "dmso_backfill_nL": 40.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "J07",
+      "role": "dose_response_test",
+      "treatment": "CTRL-LEN",
+      "echo_transfer_nL": 12.5,
+      "dmso_backfill_nL": 37.5,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "J08",
+      "role": "dose_response_test",
+      "treatment": "CTRL-LEN",
+      "echo_transfer_nL": 15.0,
+      "dmso_backfill_nL": 35.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "J09",
+      "role": "dose_response_test",
+      "treatment": "CTRL-LEN",
+      "echo_transfer_nL": 20.0,
+      "dmso_backfill_nL": 30.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "J10",
+      "role": "dose_response_test",
+      "treatment": "CTRL-LEN",
+      "echo_transfer_nL": 25.0,
+      "dmso_backfill_nL": 25.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "J11",
+      "role": "dose_response_test",
+      "treatment": "CTRL-LEN",
+      "echo_transfer_nL": 30.0,
+      "dmso_backfill_nL": 20.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "J12",
+      "role": "dose_response_test",
+      "treatment": "CTRL-LEN",
+      "echo_transfer_nL": 35.0,
+      "dmso_backfill_nL": 15.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "J13",
+      "role": "dose_response_test",
+      "treatment": "CTRL-ABT263",
+      "echo_transfer_nL": 42.5,
+      "dmso_backfill_nL": 7.5,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "J14",
+      "role": "dose_response_test",
+      "treatment": "CTRL-ABT263",
+      "echo_transfer_nL": 50.0,
+      "dmso_backfill_nL": 0.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "J15",
+      "role": "dose_response_test",
+      "treatment": "CTRL-ABT263",
+      "echo_transfer_nL": 2.5,
+      "dmso_backfill_nL": 47.5,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "J16",
+      "role": "dose_response_test",
+      "treatment": "CTRL-ABT263",
+      "echo_transfer_nL": 5.0,
+      "dmso_backfill_nL": 45.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "J17",
+      "role": "dose_response_test",
+      "treatment": "CTRL-ABT263",
+      "echo_transfer_nL": 7.5,
+      "dmso_backfill_nL": 42.5,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "J18",
+      "role": "dose_response_test",
+      "treatment": "CTRL-ABT263",
+      "echo_transfer_nL": 10.0,
+      "dmso_backfill_nL": 40.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "J19",
+      "role": "dose_response_test",
+      "treatment": "CTRL-ABT263",
+      "echo_transfer_nL": 12.5,
+      "dmso_backfill_nL": 37.5,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "J20",
+      "role": "dose_response_test",
+      "treatment": "CTRL-ABT263",
+      "echo_transfer_nL": 15.0,
+      "dmso_backfill_nL": 35.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "J21",
+      "role": "dose_response_test",
+      "treatment": "CTRL-ABT263",
+      "echo_transfer_nL": 20.0,
+      "dmso_backfill_nL": 30.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "J22",
+      "role": "dose_response_test",
+      "treatment": "CTRL-ABT263",
+      "echo_transfer_nL": 25.0,
+      "dmso_backfill_nL": 25.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "J23",
+      "role": "positive_control_sd36_500nM",
+      "treatment": "CTRL-SD36_500nM",
+      "echo_transfer_nL": 50.0,
+      "dmso_backfill_nL": 0.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "J24",
+      "role": "positive_control_sd36_500nM",
+      "treatment": "CTRL-SD36_500nM",
+      "echo_transfer_nL": 50.0,
+      "dmso_backfill_nL": 0.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "K01",
+      "role": "vehicle_dmso",
+      "treatment": "DMSO_0.10pct",
+      "echo_transfer_nL": 0.0,
+      "dmso_backfill_nL": 50.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "K02",
+      "role": "vehicle_dmso",
+      "treatment": "DMSO_0.10pct",
+      "echo_transfer_nL": 0.0,
+      "dmso_backfill_nL": 50.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "K03",
+      "role": "dose_response_test",
+      "treatment": "CAND-22",
+      "echo_transfer_nL": 2.5,
+      "dmso_backfill_nL": 47.5,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "K04",
+      "role": "dose_response_test",
+      "treatment": "CAND-22",
+      "echo_transfer_nL": 5.0,
+      "dmso_backfill_nL": 45.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "K05",
+      "role": "dose_response_test",
+      "treatment": "CAND-22",
+      "echo_transfer_nL": 7.5,
+      "dmso_backfill_nL": 42.5,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "K06",
+      "role": "dose_response_test",
+      "treatment": "CAND-22",
+      "echo_transfer_nL": 10.0,
+      "dmso_backfill_nL": 40.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "K07",
+      "role": "dose_response_test",
+      "treatment": "CAND-22",
+      "echo_transfer_nL": 12.5,
+      "dmso_backfill_nL": 37.5,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "K08",
+      "role": "dose_response_test",
+      "treatment": "CAND-22",
+      "echo_transfer_nL": 15.0,
+      "dmso_backfill_nL": 35.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "K09",
+      "role": "dose_response_test",
+      "treatment": "CAND-22",
+      "echo_transfer_nL": 20.0,
+      "dmso_backfill_nL": 30.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "K10",
+      "role": "dose_response_test",
+      "treatment": "CAND-22",
+      "echo_transfer_nL": 25.0,
+      "dmso_backfill_nL": 25.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "K11",
+      "role": "dose_response_test",
+      "treatment": "CAND-22",
+      "echo_transfer_nL": 30.0,
+      "dmso_backfill_nL": 20.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "K12",
+      "role": "dose_response_test",
+      "treatment": "CAND-22",
+      "echo_transfer_nL": 35.0,
+      "dmso_backfill_nL": 15.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "K13",
+      "role": "dose_response_test",
+      "treatment": "CTRL-SD36",
+      "echo_transfer_nL": 42.5,
+      "dmso_backfill_nL": 7.5,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "K14",
+      "role": "dose_response_test",
+      "treatment": "CTRL-SD36",
+      "echo_transfer_nL": 50.0,
+      "dmso_backfill_nL": 0.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "K15",
+      "role": "dose_response_test",
+      "treatment": "CTRL-SD36",
+      "echo_transfer_nL": 2.5,
+      "dmso_backfill_nL": 47.5,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "K16",
+      "role": "dose_response_test",
+      "treatment": "CTRL-SD36",
+      "echo_transfer_nL": 5.0,
+      "dmso_backfill_nL": 45.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "K17",
+      "role": "dose_response_test",
+      "treatment": "CTRL-SD36",
+      "echo_transfer_nL": 7.5,
+      "dmso_backfill_nL": 42.5,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "K18",
+      "role": "dose_response_test",
+      "treatment": "CTRL-SD36",
+      "echo_transfer_nL": 10.0,
+      "dmso_backfill_nL": 40.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "K19",
+      "role": "dose_response_test",
+      "treatment": "CTRL-SD36",
+      "echo_transfer_nL": 12.5,
+      "dmso_backfill_nL": 37.5,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "K20",
+      "role": "dose_response_test",
+      "treatment": "CTRL-SD36",
+      "echo_transfer_nL": 15.0,
+      "dmso_backfill_nL": 35.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "K21",
+      "role": "dose_response_test",
+      "treatment": "CTRL-SD36",
+      "echo_transfer_nL": 20.0,
+      "dmso_backfill_nL": 30.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "K22",
+      "role": "dose_response_test",
+      "treatment": "CTRL-SD36",
+      "echo_transfer_nL": 25.0,
+      "dmso_backfill_nL": 25.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "K23",
+      "role": "positive_control_sd36_500nM",
+      "treatment": "CTRL-SD36_500nM",
+      "echo_transfer_nL": 50.0,
+      "dmso_backfill_nL": 0.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "K24",
+      "role": "positive_control_sd36_500nM",
+      "treatment": "CTRL-SD36_500nM",
+      "echo_transfer_nL": 50.0,
+      "dmso_backfill_nL": 0.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "L01",
+      "role": "vehicle_dmso",
+      "treatment": "DMSO_0.10pct",
+      "echo_transfer_nL": 0.0,
+      "dmso_backfill_nL": 50.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "L02",
+      "role": "vehicle_dmso",
+      "treatment": "DMSO_0.10pct",
+      "echo_transfer_nL": 0.0,
+      "dmso_backfill_nL": 50.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "L03",
+      "role": "dose_response_test",
+      "treatment": "CTRL-LEN",
+      "echo_transfer_nL": 2.5,
+      "dmso_backfill_nL": 47.5,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "L04",
+      "role": "dose_response_test",
+      "treatment": "CTRL-LEN",
+      "echo_transfer_nL": 5.0,
+      "dmso_backfill_nL": 45.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "L05",
+      "role": "dose_response_test",
+      "treatment": "CTRL-LEN",
+      "echo_transfer_nL": 7.5,
+      "dmso_backfill_nL": 42.5,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "L06",
+      "role": "dose_response_test",
+      "treatment": "CTRL-LEN",
+      "echo_transfer_nL": 10.0,
+      "dmso_backfill_nL": 40.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "L07",
+      "role": "dose_response_test",
+      "treatment": "CTRL-LEN",
+      "echo_transfer_nL": 12.5,
+      "dmso_backfill_nL": 37.5,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "L08",
+      "role": "dose_response_test",
+      "treatment": "CTRL-LEN",
+      "echo_transfer_nL": 15.0,
+      "dmso_backfill_nL": 35.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "L09",
+      "role": "dose_response_test",
+      "treatment": "CTRL-LEN",
+      "echo_transfer_nL": 20.0,
+      "dmso_backfill_nL": 30.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "L10",
+      "role": "dose_response_test",
+      "treatment": "CTRL-LEN",
+      "echo_transfer_nL": 25.0,
+      "dmso_backfill_nL": 25.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "L11",
+      "role": "dose_response_test",
+      "treatment": "CTRL-LEN",
+      "echo_transfer_nL": 30.0,
+      "dmso_backfill_nL": 20.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "L12",
+      "role": "dose_response_test",
+      "treatment": "CTRL-LEN",
+      "echo_transfer_nL": 35.0,
+      "dmso_backfill_nL": 15.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "L13",
+      "role": "dose_response_test",
+      "treatment": "CTRL-ABT263",
+      "echo_transfer_nL": 42.5,
+      "dmso_backfill_nL": 7.5,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "L14",
+      "role": "dose_response_test",
+      "treatment": "CTRL-ABT263",
+      "echo_transfer_nL": 50.0,
+      "dmso_backfill_nL": 0.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "L15",
+      "role": "dose_response_test",
+      "treatment": "CTRL-ABT263",
+      "echo_transfer_nL": 2.5,
+      "dmso_backfill_nL": 47.5,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "L16",
+      "role": "dose_response_test",
+      "treatment": "CTRL-ABT263",
+      "echo_transfer_nL": 5.0,
+      "dmso_backfill_nL": 45.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "L17",
+      "role": "dose_response_test",
+      "treatment": "CTRL-ABT263",
+      "echo_transfer_nL": 7.5,
+      "dmso_backfill_nL": 42.5,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "L18",
+      "role": "dose_response_test",
+      "treatment": "CTRL-ABT263",
+      "echo_transfer_nL": 10.0,
+      "dmso_backfill_nL": 40.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "L19",
+      "role": "dose_response_test",
+      "treatment": "CTRL-ABT263",
+      "echo_transfer_nL": 12.5,
+      "dmso_backfill_nL": 37.5,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "L20",
+      "role": "dose_response_test",
+      "treatment": "CTRL-ABT263",
+      "echo_transfer_nL": 15.0,
+      "dmso_backfill_nL": 35.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "L21",
+      "role": "dose_response_test",
+      "treatment": "CTRL-ABT263",
+      "echo_transfer_nL": 20.0,
+      "dmso_backfill_nL": 30.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "L22",
+      "role": "dose_response_test",
+      "treatment": "CTRL-ABT263",
+      "echo_transfer_nL": 25.0,
+      "dmso_backfill_nL": 25.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "L23",
+      "role": "positive_control_sd36_500nM",
+      "treatment": "CTRL-SD36_500nM",
+      "echo_transfer_nL": 50.0,
+      "dmso_backfill_nL": 0.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "L24",
+      "role": "positive_control_sd36_500nM",
+      "treatment": "CTRL-SD36_500nM",
+      "echo_transfer_nL": 50.0,
+      "dmso_backfill_nL": 0.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "M01",
+      "role": "vehicle_dmso",
+      "treatment": "DMSO_0.10pct",
+      "echo_transfer_nL": 0.0,
+      "dmso_backfill_nL": 50.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "M02",
+      "role": "vehicle_dmso",
+      "treatment": "DMSO_0.10pct",
+      "echo_transfer_nL": 0.0,
+      "dmso_backfill_nL": 50.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "M03",
+      "role": "dose_response_test",
+      "treatment": "CAND-22",
+      "echo_transfer_nL": 2.5,
+      "dmso_backfill_nL": 47.5,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "M04",
+      "role": "dose_response_test",
+      "treatment": "CAND-22",
+      "echo_transfer_nL": 5.0,
+      "dmso_backfill_nL": 45.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "M05",
+      "role": "dose_response_test",
+      "treatment": "CAND-22",
+      "echo_transfer_nL": 7.5,
+      "dmso_backfill_nL": 42.5,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "M06",
+      "role": "dose_response_test",
+      "treatment": "CAND-22",
+      "echo_transfer_nL": 10.0,
+      "dmso_backfill_nL": 40.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "M07",
+      "role": "dose_response_test",
+      "treatment": "CAND-22",
+      "echo_transfer_nL": 12.5,
+      "dmso_backfill_nL": 37.5,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "M08",
+      "role": "dose_response_test",
+      "treatment": "CAND-22",
+      "echo_transfer_nL": 15.0,
+      "dmso_backfill_nL": 35.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "M09",
+      "role": "dose_response_test",
+      "treatment": "CAND-22",
+      "echo_transfer_nL": 20.0,
+      "dmso_backfill_nL": 30.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "M10",
+      "role": "dose_response_test",
+      "treatment": "CAND-22",
+      "echo_transfer_nL": 25.0,
+      "dmso_backfill_nL": 25.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "M11",
+      "role": "dose_response_test",
+      "treatment": "CAND-22",
+      "echo_transfer_nL": 30.0,
+      "dmso_backfill_nL": 20.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "M12",
+      "role": "dose_response_test",
+      "treatment": "CAND-22",
+      "echo_transfer_nL": 35.0,
+      "dmso_backfill_nL": 15.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "M13",
+      "role": "dose_response_test",
+      "treatment": "CTRL-SD36",
+      "echo_transfer_nL": 42.5,
+      "dmso_backfill_nL": 7.5,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "M14",
+      "role": "dose_response_test",
+      "treatment": "CTRL-SD36",
+      "echo_transfer_nL": 50.0,
+      "dmso_backfill_nL": 0.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "M15",
+      "role": "dose_response_test",
+      "treatment": "CTRL-SD36",
+      "echo_transfer_nL": 2.5,
+      "dmso_backfill_nL": 47.5,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "M16",
+      "role": "dose_response_test",
+      "treatment": "CTRL-SD36",
+      "echo_transfer_nL": 5.0,
+      "dmso_backfill_nL": 45.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "M17",
+      "role": "dose_response_test",
+      "treatment": "CTRL-SD36",
+      "echo_transfer_nL": 7.5,
+      "dmso_backfill_nL": 42.5,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "M18",
+      "role": "dose_response_test",
+      "treatment": "CTRL-SD36",
+      "echo_transfer_nL": 10.0,
+      "dmso_backfill_nL": 40.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "M19",
+      "role": "dose_response_test",
+      "treatment": "CTRL-SD36",
+      "echo_transfer_nL": 12.5,
+      "dmso_backfill_nL": 37.5,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "M20",
+      "role": "dose_response_test",
+      "treatment": "CTRL-SD36",
+      "echo_transfer_nL": 15.0,
+      "dmso_backfill_nL": 35.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "M21",
+      "role": "dose_response_test",
+      "treatment": "CTRL-SD36",
+      "echo_transfer_nL": 20.0,
+      "dmso_backfill_nL": 30.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "M22",
+      "role": "dose_response_test",
+      "treatment": "CTRL-SD36",
+      "echo_transfer_nL": 25.0,
+      "dmso_backfill_nL": 25.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "M23",
+      "role": "positive_control_sd36_500nM",
+      "treatment": "CTRL-SD36_500nM",
+      "echo_transfer_nL": 50.0,
+      "dmso_backfill_nL": 0.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "M24",
+      "role": "positive_control_sd36_500nM",
+      "treatment": "CTRL-SD36_500nM",
+      "echo_transfer_nL": 50.0,
+      "dmso_backfill_nL": 0.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "N01",
+      "role": "vehicle_dmso",
+      "treatment": "DMSO_0.10pct",
+      "echo_transfer_nL": 0.0,
+      "dmso_backfill_nL": 50.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "N02",
+      "role": "vehicle_dmso",
+      "treatment": "DMSO_0.10pct",
+      "echo_transfer_nL": 0.0,
+      "dmso_backfill_nL": 50.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "N03",
+      "role": "dose_response_test",
+      "treatment": "CTRL-LEN",
+      "echo_transfer_nL": 2.5,
+      "dmso_backfill_nL": 47.5,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "N04",
+      "role": "dose_response_test",
+      "treatment": "CTRL-LEN",
+      "echo_transfer_nL": 5.0,
+      "dmso_backfill_nL": 45.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "N05",
+      "role": "dose_response_test",
+      "treatment": "CTRL-LEN",
+      "echo_transfer_nL": 7.5,
+      "dmso_backfill_nL": 42.5,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "N06",
+      "role": "dose_response_test",
+      "treatment": "CTRL-LEN",
+      "echo_transfer_nL": 10.0,
+      "dmso_backfill_nL": 40.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "N07",
+      "role": "dose_response_test",
+      "treatment": "CTRL-LEN",
+      "echo_transfer_nL": 12.5,
+      "dmso_backfill_nL": 37.5,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "N08",
+      "role": "dose_response_test",
+      "treatment": "CTRL-LEN",
+      "echo_transfer_nL": 15.0,
+      "dmso_backfill_nL": 35.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "N09",
+      "role": "dose_response_test",
+      "treatment": "CTRL-LEN",
+      "echo_transfer_nL": 20.0,
+      "dmso_backfill_nL": 30.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "N10",
+      "role": "dose_response_test",
+      "treatment": "CTRL-LEN",
+      "echo_transfer_nL": 25.0,
+      "dmso_backfill_nL": 25.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "N11",
+      "role": "dose_response_test",
+      "treatment": "CTRL-LEN",
+      "echo_transfer_nL": 30.0,
+      "dmso_backfill_nL": 20.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "N12",
+      "role": "dose_response_test",
+      "treatment": "CTRL-LEN",
+      "echo_transfer_nL": 35.0,
+      "dmso_backfill_nL": 15.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "N13",
+      "role": "dose_response_test",
+      "treatment": "CTRL-ABT263",
+      "echo_transfer_nL": 42.5,
+      "dmso_backfill_nL": 7.5,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "N14",
+      "role": "dose_response_test",
+      "treatment": "CTRL-ABT263",
+      "echo_transfer_nL": 50.0,
+      "dmso_backfill_nL": 0.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "N15",
+      "role": "dose_response_test",
+      "treatment": "CTRL-ABT263",
+      "echo_transfer_nL": 2.5,
+      "dmso_backfill_nL": 47.5,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "N16",
+      "role": "dose_response_test",
+      "treatment": "CTRL-ABT263",
+      "echo_transfer_nL": 5.0,
+      "dmso_backfill_nL": 45.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "N17",
+      "role": "dose_response_test",
+      "treatment": "CTRL-ABT263",
+      "echo_transfer_nL": 7.5,
+      "dmso_backfill_nL": 42.5,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "N18",
+      "role": "dose_response_test",
+      "treatment": "CTRL-ABT263",
+      "echo_transfer_nL": 10.0,
+      "dmso_backfill_nL": 40.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "N19",
+      "role": "dose_response_test",
+      "treatment": "CTRL-ABT263",
+      "echo_transfer_nL": 12.5,
+      "dmso_backfill_nL": 37.5,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "N20",
+      "role": "dose_response_test",
+      "treatment": "CTRL-ABT263",
+      "echo_transfer_nL": 15.0,
+      "dmso_backfill_nL": 35.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "N21",
+      "role": "dose_response_test",
+      "treatment": "CTRL-ABT263",
+      "echo_transfer_nL": 20.0,
+      "dmso_backfill_nL": 30.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "N22",
+      "role": "dose_response_test",
+      "treatment": "CTRL-ABT263",
+      "echo_transfer_nL": 25.0,
+      "dmso_backfill_nL": 25.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "N23",
+      "role": "positive_control_sd36_500nM",
+      "treatment": "CTRL-SD36_500nM",
+      "echo_transfer_nL": 50.0,
+      "dmso_backfill_nL": 0.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "N24",
+      "role": "positive_control_sd36_500nM",
+      "treatment": "CTRL-SD36_500nM",
+      "echo_transfer_nL": 50.0,
+      "dmso_backfill_nL": 0.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "O01",
+      "role": "vehicle_dmso",
+      "treatment": "DMSO_0.10pct",
+      "echo_transfer_nL": 0.0,
+      "dmso_backfill_nL": 50.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "O02",
+      "role": "vehicle_dmso",
+      "treatment": "DMSO_0.10pct",
+      "echo_transfer_nL": 0.0,
+      "dmso_backfill_nL": 50.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "O03",
+      "role": "dose_response_test",
+      "treatment": "CAND-22",
+      "echo_transfer_nL": 2.5,
+      "dmso_backfill_nL": 47.5,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "O04",
+      "role": "dose_response_test",
+      "treatment": "CAND-22",
+      "echo_transfer_nL": 5.0,
+      "dmso_backfill_nL": 45.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "O05",
+      "role": "dose_response_test",
+      "treatment": "CAND-22",
+      "echo_transfer_nL": 7.5,
+      "dmso_backfill_nL": 42.5,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "O06",
+      "role": "dose_response_test",
+      "treatment": "CAND-22",
+      "echo_transfer_nL": 10.0,
+      "dmso_backfill_nL": 40.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "O07",
+      "role": "dose_response_test",
+      "treatment": "CAND-22",
+      "echo_transfer_nL": 12.5,
+      "dmso_backfill_nL": 37.5,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "O08",
+      "role": "dose_response_test",
+      "treatment": "CAND-22",
+      "echo_transfer_nL": 15.0,
+      "dmso_backfill_nL": 35.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "O09",
+      "role": "dose_response_test",
+      "treatment": "CAND-22",
+      "echo_transfer_nL": 20.0,
+      "dmso_backfill_nL": 30.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "O10",
+      "role": "dose_response_test",
+      "treatment": "CAND-22",
+      "echo_transfer_nL": 25.0,
+      "dmso_backfill_nL": 25.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "O11",
+      "role": "dose_response_test",
+      "treatment": "CAND-22",
+      "echo_transfer_nL": 30.0,
+      "dmso_backfill_nL": 20.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "O12",
+      "role": "dose_response_test",
+      "treatment": "CAND-22",
+      "echo_transfer_nL": 35.0,
+      "dmso_backfill_nL": 15.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "O13",
+      "role": "dose_response_test",
+      "treatment": "CTRL-SD36",
+      "echo_transfer_nL": 42.5,
+      "dmso_backfill_nL": 7.5,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "O14",
+      "role": "dose_response_test",
+      "treatment": "CTRL-SD36",
+      "echo_transfer_nL": 50.0,
+      "dmso_backfill_nL": 0.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "O15",
+      "role": "dose_response_test",
+      "treatment": "CTRL-SD36",
+      "echo_transfer_nL": 2.5,
+      "dmso_backfill_nL": 47.5,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "O16",
+      "role": "dose_response_test",
+      "treatment": "CTRL-SD36",
+      "echo_transfer_nL": 5.0,
+      "dmso_backfill_nL": 45.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "O17",
+      "role": "dose_response_test",
+      "treatment": "CTRL-SD36",
+      "echo_transfer_nL": 7.5,
+      "dmso_backfill_nL": 42.5,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "O18",
+      "role": "dose_response_test",
+      "treatment": "CTRL-SD36",
+      "echo_transfer_nL": 10.0,
+      "dmso_backfill_nL": 40.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "O19",
+      "role": "dose_response_test",
+      "treatment": "CTRL-SD36",
+      "echo_transfer_nL": 12.5,
+      "dmso_backfill_nL": 37.5,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "O20",
+      "role": "dose_response_test",
+      "treatment": "CTRL-SD36",
+      "echo_transfer_nL": 15.0,
+      "dmso_backfill_nL": 35.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "O21",
+      "role": "dose_response_test",
+      "treatment": "CTRL-SD36",
+      "echo_transfer_nL": 20.0,
+      "dmso_backfill_nL": 30.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "O22",
+      "role": "dose_response_test",
+      "treatment": "CTRL-SD36",
+      "echo_transfer_nL": 25.0,
+      "dmso_backfill_nL": 25.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "O23",
+      "role": "positive_control_sd36_500nM",
+      "treatment": "CTRL-SD36_500nM",
+      "echo_transfer_nL": 50.0,
+      "dmso_backfill_nL": 0.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "O24",
+      "role": "positive_control_sd36_500nM",
+      "treatment": "CTRL-SD36_500nM",
+      "echo_transfer_nL": 50.0,
+      "dmso_backfill_nL": 0.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "P01",
+      "role": "vehicle_dmso",
+      "treatment": "DMSO_0.10pct",
+      "echo_transfer_nL": 0.0,
+      "dmso_backfill_nL": 50.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "P02",
+      "role": "vehicle_dmso",
+      "treatment": "DMSO_0.10pct",
+      "echo_transfer_nL": 0.0,
+      "dmso_backfill_nL": 50.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "P03",
+      "role": "dose_response_test",
+      "treatment": "CTRL-LEN",
+      "echo_transfer_nL": 2.5,
+      "dmso_backfill_nL": 47.5,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "P04",
+      "role": "dose_response_test",
+      "treatment": "CTRL-LEN",
+      "echo_transfer_nL": 5.0,
+      "dmso_backfill_nL": 45.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "P05",
+      "role": "dose_response_test",
+      "treatment": "CTRL-LEN",
+      "echo_transfer_nL": 7.5,
+      "dmso_backfill_nL": 42.5,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "P06",
+      "role": "dose_response_test",
+      "treatment": "CTRL-LEN",
+      "echo_transfer_nL": 10.0,
+      "dmso_backfill_nL": 40.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "P07",
+      "role": "dose_response_test",
+      "treatment": "CTRL-LEN",
+      "echo_transfer_nL": 12.5,
+      "dmso_backfill_nL": 37.5,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "P08",
+      "role": "dose_response_test",
+      "treatment": "CTRL-LEN",
+      "echo_transfer_nL": 15.0,
+      "dmso_backfill_nL": 35.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "P09",
+      "role": "dose_response_test",
+      "treatment": "CTRL-LEN",
+      "echo_transfer_nL": 20.0,
+      "dmso_backfill_nL": 30.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "P10",
+      "role": "dose_response_test",
+      "treatment": "CTRL-LEN",
+      "echo_transfer_nL": 25.0,
+      "dmso_backfill_nL": 25.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "P11",
+      "role": "dose_response_test",
+      "treatment": "CTRL-LEN",
+      "echo_transfer_nL": 30.0,
+      "dmso_backfill_nL": 20.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "P12",
+      "role": "dose_response_test",
+      "treatment": "CTRL-LEN",
+      "echo_transfer_nL": 35.0,
+      "dmso_backfill_nL": 15.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "P13",
+      "role": "dose_response_test",
+      "treatment": "CTRL-ABT263",
+      "echo_transfer_nL": 42.5,
+      "dmso_backfill_nL": 7.5,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "P14",
+      "role": "dose_response_test",
+      "treatment": "CTRL-ABT263",
+      "echo_transfer_nL": 50.0,
+      "dmso_backfill_nL": 0.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "P15",
+      "role": "dose_response_test",
+      "treatment": "CTRL-ABT263",
+      "echo_transfer_nL": 2.5,
+      "dmso_backfill_nL": 47.5,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "P16",
+      "role": "dose_response_test",
+      "treatment": "CTRL-ABT263",
+      "echo_transfer_nL": 5.0,
+      "dmso_backfill_nL": 45.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "P17",
+      "role": "dose_response_test",
+      "treatment": "CTRL-ABT263",
+      "echo_transfer_nL": 7.5,
+      "dmso_backfill_nL": 42.5,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "P18",
+      "role": "dose_response_test",
+      "treatment": "CTRL-ABT263",
+      "echo_transfer_nL": 10.0,
+      "dmso_backfill_nL": 40.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "P19",
+      "role": "dose_response_test",
+      "treatment": "CTRL-ABT263",
+      "echo_transfer_nL": 12.5,
+      "dmso_backfill_nL": 37.5,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "P20",
+      "role": "dose_response_test",
+      "treatment": "CTRL-ABT263",
+      "echo_transfer_nL": 15.0,
+      "dmso_backfill_nL": 35.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "P21",
+      "role": "dose_response_test",
+      "treatment": "CTRL-ABT263",
+      "echo_transfer_nL": 20.0,
+      "dmso_backfill_nL": 30.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "P22",
+      "role": "dose_response_test",
+      "treatment": "CTRL-ABT263",
+      "echo_transfer_nL": 25.0,
+      "dmso_backfill_nL": 25.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "P23",
+      "role": "positive_control_sd36_500nM",
+      "treatment": "CTRL-SD36_500nM",
+      "echo_transfer_nL": 50.0,
+      "dmso_backfill_nL": 0.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    },
+    {
+      "well": "P24",
+      "role": "positive_control_sd36_500nM",
+      "treatment": "CTRL-SD36_500nM",
+      "echo_transfer_nL": 50.0,
+      "dmso_backfill_nL": 0.0,
+      "total_dmso_nL": 50.0,
+      "assay_volume_uL": 50.0,
+      "final_dmso_pct": 0.1
+    }
+  ]
+}

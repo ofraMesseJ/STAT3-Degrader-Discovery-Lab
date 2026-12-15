@@ -1,0 +1,1085 @@
+{
+  "mon_id": "MON-12",
+  "gtex_whole_blood_bcl2l1_tpm": 159.682,
+  "gtex_whole_blood_stat3_tpm": 101.59,
+  "opentargets_bcl2l1_safety_events": [],
+  "gate3_passed_count": 28,
+  "gate3_passed_after_gates12_count": 3,
+  "gate3_passed_after_gates12_ids": [
+    "CAND-04",
+    "CAND-12",
+    "CAND-22"
+  ],
+  "candidates": [
+    {
+      "candidate_id": "CAND-01",
+      "name": "PhosBenz-C4-C5Thal",
+      "is_control": false,
+      "dg_bclxl_kcal_mol": -1.6206,
+      "kd_bclxl_uM": 64786.8138,
+      "le_bclxl_kcal_per_ha": 0.0438,
+      "platelet_bclxl_occupancy": 2e-05,
+      "max_gtex_vital_occupancy": 0.13478,
+      "max_vital_organ": "Lung",
+      "vital_organ_occupancies": {
+        "Heart_Left_Ventricle": 0.01635,
+        "Brain_Cortex": 0.03788,
+        "Liver": 0.01414,
+        "Kidney_Cortex": 0.0175,
+        "Lung": 0.13478,
+        "Whole_Blood": 0.04438
+      },
+      "gate3_passed": false,
+      "gate3_failures": [
+        "Vital_Organ_Occupancy(Lung=0.1348>0.10)"
+      ]
+    },
+    {
+      "candidate_id": "CAND-02",
+      "name": "PhosBenz-C6-C5Thal",
+      "is_control": false,
+      "dg_bclxl_kcal_mol": -1.842,
+      "kd_bclxl_uM": 44579.752185,
+      "le_bclxl_kcal_per_ha": 0.0472,
+      "platelet_bclxl_occupancy": 3e-05,
+      "max_gtex_vital_occupancy": 0.11293,
+      "max_vital_organ": "Lung",
+      "vital_organ_occupancies": {
+        "Heart_Left_Ventricle": 0.0137,
+        "Brain_Cortex": 0.03174,
+        "Liver": 0.01185,
+        "Kidney_Cortex": 0.01467,
+        "Lung": 0.11293,
+        "Whole_Blood": 0.03719
+      },
+      "gate3_passed": false,
+      "gate3_failures": [
+        "Vital_Organ_Occupancy(Lung=0.1129>0.10)"
+      ]
+    },
+    {
+      "candidate_id": "CAND-03",
+      "name": "PhosBenz-C8-C5Thal",
+      "is_control": false,
+      "dg_bclxl_kcal_mol": -1.3664,
+      "kd_bclxl_uM": 99522.282777,
+      "le_bclxl_kcal_per_ha": 0.0333,
+      "platelet_bclxl_occupancy": 1e-05,
+      "max_gtex_vital_occupancy": 0.09107,
+      "max_vital_organ": "Lung",
+      "vital_organ_occupancies": {
+        "Heart_Left_Ventricle": 0.01104,
+        "Brain_Cortex": 0.0256,
+        "Liver": 0.00955,
+        "Kidney_Cortex": 0.01182,
+        "Lung": 0.09107,
+        "Whole_Blood": 0.02999
+      },
+      "gate3_passed": true,
+      "gate3_failures": []
+    },
+    {
+      "candidate_id": "CAND-04",
+      "name": "PhosBenz-PEG2-C5Thal",
+      "is_control": false,
+      "dg_bclxl_kcal_mol": -1.7254,
+      "kd_bclxl_uM": 54284.42711,
+      "le_bclxl_kcal_per_ha": 0.0421,
+      "platelet_bclxl_occupancy": 2e-05,
+      "max_gtex_vital_occupancy": 0.09108,
+      "max_vital_organ": "Lung",
+      "vital_organ_occupancies": {
+        "Heart_Left_Ventricle": 0.01105,
+        "Brain_Cortex": 0.0256,
+        "Liver": 0.00956,
+        "Kidney_Cortex": 0.01183,
+        "Lung": 0.09108,
+        "Whole_Blood": 0.03
+      },
+      "gate3_passed": true,
+      "gate3_failures": []
+    },
+    {
+      "candidate_id": "CAND-05",
+      "name": "PhosBenz-Pip-C4Thal",
+      "is_control": false,
+      "dg_bclxl_kcal_mol": -1.7512,
+      "kd_bclxl_uM": 51966.363095,
+      "le_bclxl_kcal_per_ha": 0.0473,
+      "platelet_bclxl_occupancy": 2e-05,
+      "max_gtex_vital_occupancy": 0.58544,
+      "max_vital_organ": "Lung",
+      "vital_organ_occupancies": {
+        "Heart_Left_Ventricle": 0.071,
+        "Brain_Cortex": 0.16454,
+        "Liver": 0.06142,
+        "Kidney_Cortex": 0.076,
+        "Lung": 0.58544,
+        "Whole_Blood": 0.19274
+      },
+      "gate3_passed": false,
+      "gate3_failures": [
+        "Vital_Organ_Occupancy(Lung=0.5854>0.10)"
+      ]
+    },
+    {
+      "candidate_id": "CAND-06",
+      "name": "PhosBenz-Spiro-C4Thal",
+      "is_control": false,
+      "dg_bclxl_kcal_mol": -1.4719,
+      "kd_bclxl_uM": 83282.787131,
+      "le_bclxl_kcal_per_ha": 0.0387,
+      "platelet_bclxl_occupancy": 1e-05,
+      "max_gtex_vital_occupancy": 0.5827,
+      "max_vital_organ": "Lung",
+      "vital_organ_occupancies": {
+        "Heart_Left_Ventricle": 0.07066,
+        "Brain_Cortex": 0.16377,
+        "Liver": 0.06113,
+        "Kidney_Cortex": 0.07564,
+        "Lung": 0.5827,
+        "Whole_Blood": 0.19184
+      },
+      "gate3_passed": false,
+      "gate3_failures": [
+        "Vital_Organ_Occupancy(Lung=0.5827>0.10)"
+      ]
+    },
+    {
+      "candidate_id": "CAND-07",
+      "name": "CF2Benz-C6-C4Thal",
+      "is_control": false,
+      "dg_bclxl_kcal_mol": -1.4187,
+      "kd_bclxl_uM": 91115.789727,
+      "le_bclxl_kcal_per_ha": 0.0373,
+      "platelet_bclxl_occupancy": 1e-05,
+      "max_gtex_vital_occupancy": 0.58534,
+      "max_vital_organ": "Lung",
+      "vital_organ_occupancies": {
+        "Heart_Left_Ventricle": 0.07098,
+        "Brain_Cortex": 0.16451,
+        "Liver": 0.0614,
+        "Kidney_Cortex": 0.07598,
+        "Lung": 0.58534,
+        "Whole_Blood": 0.19271
+      },
+      "gate3_passed": false,
+      "gate3_failures": [
+        "Vital_Organ_Occupancy(Lung=0.5853>0.10)"
+      ]
+    },
+    {
+      "candidate_id": "CAND-08",
+      "name": "CF2Benz-PEG2-C5Iso",
+      "is_control": false,
+      "dg_bclxl_kcal_mol": -0.9842,
+      "kd_bclxl_uM": 189771.093644,
+      "le_bclxl_kcal_per_ha": 0.0252,
+      "platelet_bclxl_occupancy": 1e-05,
+      "max_gtex_vital_occupancy": 0.09106,
+      "max_vital_organ": "Lung",
+      "vital_organ_occupancies": {
+        "Heart_Left_Ventricle": 0.01104,
+        "Brain_Cortex": 0.02559,
+        "Liver": 0.00955,
+        "Kidney_Cortex": 0.01182,
+        "Lung": 0.09106,
+        "Whole_Blood": 0.02998
+      },
+      "gate3_passed": true,
+      "gate3_failures": []
+    },
+    {
+      "candidate_id": "CAND-09",
+      "name": "CF2Benz-C8-C5Iso",
+      "is_control": false,
+      "dg_bclxl_kcal_mol": -0.9236,
+      "kd_bclxl_uM": 210210.075769,
+      "le_bclxl_kcal_per_ha": 0.0237,
+      "platelet_bclxl_occupancy": 1e-05,
+      "max_gtex_vital_occupancy": 0.09106,
+      "max_vital_organ": "Lung",
+      "vital_organ_occupancies": {
+        "Heart_Left_Ventricle": 0.01104,
+        "Brain_Cortex": 0.02559,
+        "Liver": 0.00955,
+        "Kidney_Cortex": 0.01182,
+        "Lung": 0.09106,
+        "Whole_Blood": 0.02998
+      },
+      "gate3_passed": true,
+      "gate3_failures": []
+    },
+    {
+      "candidate_id": "CAND-10",
+      "name": "TetBenz-Pip-C5Thal",
+      "is_control": false,
+      "dg_bclxl_kcal_mol": -1.9706,
+      "kd_bclxl_uM": 35876.676917,
+      "le_bclxl_kcal_per_ha": 0.0519,
+      "platelet_bclxl_occupancy": 3e-05,
+      "max_gtex_vital_occupancy": 0.13479,
+      "max_vital_organ": "Lung",
+      "vital_organ_occupancies": {
+        "Heart_Left_Ventricle": 0.01635,
+        "Brain_Cortex": 0.03789,
+        "Liver": 0.01414,
+        "Kidney_Cortex": 0.01751,
+        "Lung": 0.13479,
+        "Whole_Blood": 0.04439
+      },
+      "gate3_passed": false,
+      "gate3_failures": [
+        "Vital_Organ_Occupancy(Lung=0.1348>0.10)"
+      ]
+    },
+    {
+      "candidate_id": "CAND-11",
+      "name": "TetBenz-Spiro-C5Thal",
+      "is_control": false,
+      "dg_bclxl_kcal_mol": -2.0294,
+      "kd_bclxl_uM": 32490.730938,
+      "le_bclxl_kcal_per_ha": 0.052,
+      "platelet_bclxl_occupancy": 4e-05,
+      "max_gtex_vital_occupancy": 0.12387,
+      "max_vital_organ": "Lung",
+      "vital_organ_occupancies": {
+        "Heart_Left_Ventricle": 0.01502,
+        "Brain_Cortex": 0.03482,
+        "Liver": 0.013,
+        "Kidney_Cortex": 0.01609,
+        "Lung": 0.12387,
+        "Whole_Blood": 0.0408
+      },
+      "gate3_passed": false,
+      "gate3_failures": [
+        "Vital_Organ_Occupancy(Lung=0.1239>0.10)"
+      ]
+    },
+    {
+      "candidate_id": "CAND-12",
+      "name": "TetBenz-BiPip-C5Thal",
+      "is_control": false,
+      "dg_bclxl_kcal_mol": -2.4754,
+      "kd_bclxl_uM": 15298.320015,
+      "le_bclxl_kcal_per_ha": 0.0563,
+      "platelet_bclxl_occupancy": 8e-05,
+      "max_gtex_vital_occupancy": 0.06926,
+      "max_vital_organ": "Lung",
+      "vital_organ_occupancies": {
+        "Heart_Left_Ventricle": 0.00841,
+        "Brain_Cortex": 0.01947,
+        "Liver": 0.00728,
+        "Kidney_Cortex": 0.00901,
+        "Lung": 0.06926,
+        "Whole_Blood": 0.02285
+      },
+      "gate3_passed": true,
+      "gate3_failures": []
+    },
+    {
+      "candidate_id": "CAND-13",
+      "name": "TetBenz-AMPip-C5Iso",
+      "is_control": false,
+      "dg_bclxl_kcal_mol": -1.8246,
+      "kd_bclxl_uM": 45911.933934,
+      "le_bclxl_kcal_per_ha": 0.0468,
+      "platelet_bclxl_occupancy": 3e-05,
+      "max_gtex_vital_occupancy": 0.11293,
+      "max_vital_organ": "Lung",
+      "vital_organ_occupancies": {
+        "Heart_Left_Ventricle": 0.0137,
+        "Brain_Cortex": 0.03174,
+        "Liver": 0.01185,
+        "Kidney_Cortex": 0.01467,
+        "Lung": 0.11293,
+        "Whole_Blood": 0.03719
+      },
+      "gate3_passed": false,
+      "gate3_failures": [
+        "Vital_Organ_Occupancy(Lung=0.1129>0.10)"
+      ]
+    },
+    {
+      "candidate_id": "CAND-14",
+      "name": "TetBenz-PEG2-C4Thal",
+      "is_control": false,
+      "dg_bclxl_kcal_mol": -2.0262,
+      "kd_bclxl_uM": 32666.809016,
+      "le_bclxl_kcal_per_ha": 0.0482,
+      "platelet_bclxl_occupancy": 4e-05,
+      "max_gtex_vital_occupancy": 0.57443,
+      "max_vital_organ": "Lung",
+      "vital_organ_occupancies": {
+        "Heart_Left_Ventricle": 0.06966,
+        "Brain_Cortex": 0.16144,
+        "Liver": 0.06026,
+        "Kidney_Cortex": 0.07457,
+        "Lung": 0.57443,
+        "Whole_Blood": 0.18913
+      },
+      "gate3_passed": false,
+      "gate3_failures": [
+        "Vital_Organ_Occupancy(Lung=0.5744>0.10)"
+      ]
+    },
+    {
+      "candidate_id": "CAND-15",
+      "name": "SulfBenz-Spiro-C5Iso",
+      "is_control": false,
+      "dg_bclxl_kcal_mol": -1.4631,
+      "kd_bclxl_uM": 84535.621663,
+      "le_bclxl_kcal_per_ha": 0.0385,
+      "platelet_bclxl_occupancy": 1e-05,
+      "max_gtex_vital_occupancy": 0.12385,
+      "max_vital_organ": "Lung",
+      "vital_organ_occupancies": {
+        "Heart_Left_Ventricle": 0.01502,
+        "Brain_Cortex": 0.03481,
+        "Liver": 0.01299,
+        "Kidney_Cortex": 0.01608,
+        "Lung": 0.12385,
+        "Whole_Blood": 0.04078
+      },
+      "gate3_passed": false,
+      "gate3_failures": [
+        "Vital_Organ_Occupancy(Lung=0.1239>0.10)"
+      ]
+    },
+    {
+      "candidate_id": "CAND-16",
+      "name": "SulfBenz-BiPip-C4Thal",
+      "is_control": false,
+      "dg_bclxl_kcal_mol": -1.6343,
+      "kd_bclxl_uM": 63314.983411,
+      "le_bclxl_kcal_per_ha": 0.0371,
+      "platelet_bclxl_occupancy": 2e-05,
+      "max_gtex_vital_occupancy": 0.56504,
+      "max_vital_organ": "Lung",
+      "vital_organ_occupancies": {
+        "Heart_Left_Ventricle": 0.06852,
+        "Brain_Cortex": 0.1588,
+        "Liver": 0.05927,
+        "Kidney_Cortex": 0.07335,
+        "Lung": 0.56504,
+        "Whole_Blood": 0.18603
+      },
+      "gate3_passed": false,
+      "gate3_failures": [
+        "Vital_Organ_Occupancy(Lung=0.5650>0.10)"
+      ]
+    },
+    {
+      "candidate_id": "CAND-17",
+      "name": "SulfBenz-C6-C5Thal",
+      "is_control": false,
+      "dg_bclxl_kcal_mol": -1.5621,
+      "kd_bclxl_uM": 71520.153756,
+      "le_bclxl_kcal_per_ha": 0.0391,
+      "platelet_bclxl_occupancy": 2e-05,
+      "max_gtex_vital_occupancy": 0.11293,
+      "max_vital_organ": "Lung",
+      "vital_organ_occupancies": {
+        "Heart_Left_Ventricle": 0.0137,
+        "Brain_Cortex": 0.03174,
+        "Liver": 0.01185,
+        "Kidney_Cortex": 0.01466,
+        "Lung": 0.11293,
+        "Whole_Blood": 0.03719
+      },
+      "gate3_passed": false,
+      "gate3_failures": [
+        "Vital_Organ_Occupancy(Lung=0.1129>0.10)"
+      ]
+    },
+    {
+      "candidate_id": "CAND-18",
+      "name": "SulfBenz-C8-C5Thal",
+      "is_control": false,
+      "dg_bclxl_kcal_mol": -1.3142,
+      "kd_bclxl_uM": 108697.730099,
+      "le_bclxl_kcal_per_ha": 0.0313,
+      "platelet_bclxl_occupancy": 1e-05,
+      "max_gtex_vital_occupancy": 0.09107,
+      "max_vital_organ": "Lung",
+      "vital_organ_occupancies": {
+        "Heart_Left_Ventricle": 0.01104,
+        "Brain_Cortex": 0.02559,
+        "Liver": 0.00955,
+        "Kidney_Cortex": 0.01182,
+        "Lung": 0.09107,
+        "Whole_Blood": 0.02999
+      },
+      "gate3_passed": true,
+      "gate3_failures": []
+    },
+    {
+      "candidate_id": "CAND-19",
+      "name": "PhosBenz-PipProp-VH032",
+      "is_control": false,
+      "dg_bclxl_kcal_mol": -2.1536,
+      "kd_bclxl_uM": 26341.949861,
+      "le_bclxl_kcal_per_ha": 0.0414,
+      "platelet_bclxl_occupancy": 5e-05,
+      "max_gtex_vital_occupancy": 4e-05,
+      "max_vital_organ": "Whole_Blood",
+      "vital_organ_occupancies": {
+        "Heart_Left_Ventricle": 1e-05,
+        "Brain_Cortex": 1e-05,
+        "Liver": 1e-05,
+        "Kidney_Cortex": 2e-05,
+        "Lung": 3e-05,
+        "Whole_Blood": 4e-05
+      },
+      "gate3_passed": true,
+      "gate3_failures": []
+    },
+    {
+      "candidate_id": "CAND-20",
+      "name": "PhosBenz-Tranex-VH032",
+      "is_control": false,
+      "dg_bclxl_kcal_mol": -1.5245,
+      "kd_bclxl_uM": 76211.002522,
+      "le_bclxl_kcal_per_ha": 0.0293,
+      "platelet_bclxl_occupancy": 2e-05,
+      "max_gtex_vital_occupancy": 1e-05,
+      "max_vital_organ": "Kidney_Cortex",
+      "vital_organ_occupancies": {
+        "Heart_Left_Ventricle": 0.0,
+        "Brain_Cortex": 0.0,
+        "Liver": 0.0,
+        "Kidney_Cortex": 1e-05,
+        "Lung": 1e-05,
+        "Whole_Blood": 1e-05
+      },
+      "gate3_passed": true,
+      "gate3_failures": []
+    },
+    {
+      "candidate_id": "CAND-21",
+      "name": "PhosBenz-ArylCH2-VH032",
+      "is_control": false,
+      "dg_bclxl_kcal_mol": -1.6083,
+      "kd_bclxl_uM": 66153.635878,
+      "le_bclxl_kcal_per_ha": 0.0309,
+      "platelet_bclxl_occupancy": 2e-05,
+      "max_gtex_vital_occupancy": 2e-05,
+      "max_vital_organ": "Whole_Blood",
+      "vital_organ_occupancies": {
+        "Heart_Left_Ventricle": 0.0,
+        "Brain_Cortex": 1e-05,
+        "Liver": 0.0,
+        "Kidney_Cortex": 1e-05,
+        "Lung": 1e-05,
+        "Whole_Blood": 2e-05
+      },
+      "gate3_passed": true,
+      "gate3_failures": []
+    },
+    {
+      "candidate_id": "CAND-22",
+      "name": "TetBenz-PipProp-VH032",
+      "is_control": false,
+      "dg_bclxl_kcal_mol": -1.7778,
+      "kd_bclxl_uM": 49684.711294,
+      "le_bclxl_kcal_per_ha": 0.0335,
+      "platelet_bclxl_occupancy": 2e-05,
+      "max_gtex_vital_occupancy": 2e-05,
+      "max_vital_organ": "Lung",
+      "vital_organ_occupancies": {
+        "Heart_Left_Ventricle": 0.0,
+        "Brain_Cortex": 1e-05,
+        "Liver": 1e-05,
+        "Kidney_Cortex": 1e-05,
+        "Lung": 2e-05,
+        "Whole_Blood": 2e-05
+      },
+      "gate3_passed": true,
+      "gate3_failures": []
+    },
+    {
+      "candidate_id": "CAND-23",
+      "name": "TetBenz-Tranex-VH032",
+      "is_control": false,
+      "dg_bclxl_kcal_mol": -1.7162,
+      "kd_bclxl_uM": 55132.518408,
+      "le_bclxl_kcal_per_ha": 0.0324,
+      "platelet_bclxl_occupancy": 2e-05,
+      "max_gtex_vital_occupancy": 2e-05,
+      "max_vital_organ": "Lung",
+      "vital_organ_occupancies": {
+        "Heart_Left_Ventricle": 0.0,
+        "Brain_Cortex": 1e-05,
+        "Liver": 0.0,
+        "Kidney_Cortex": 1e-05,
+        "Lung": 2e-05,
+        "Whole_Blood": 2e-05
+      },
+      "gate3_passed": true,
+      "gate3_failures": []
+    },
+    {
+      "candidate_id": "CAND-24",
+      "name": "TetBenz-C6Acid-VH032",
+      "is_control": false,
+      "dg_bclxl_kcal_mol": -1.7912,
+      "kd_bclxl_uM": 48578.452412,
+      "le_bclxl_kcal_per_ha": 0.0351,
+      "platelet_bclxl_occupancy": 3e-05,
+      "max_gtex_vital_occupancy": 2e-05,
+      "max_vital_organ": "Lung",
+      "vital_organ_occupancies": {
+        "Heart_Left_Ventricle": 0.0,
+        "Brain_Cortex": 1e-05,
+        "Liver": 1e-05,
+        "Kidney_Cortex": 1e-05,
+        "Lung": 2e-05,
+        "Whole_Blood": 2e-05
+      },
+      "gate3_passed": true,
+      "gate3_failures": []
+    },
+    {
+      "candidate_id": "CAND-25",
+      "name": "SulfBenz-PipProp-VH032",
+      "is_control": false,
+      "dg_bclxl_kcal_mol": -0.9896,
+      "kd_bclxl_uM": 188061.789868,
+      "le_bclxl_kcal_per_ha": 0.0187,
+      "platelet_bclxl_occupancy": 1e-05,
+      "max_gtex_vital_occupancy": 1e-05,
+      "max_vital_organ": "Whole_Blood",
+      "vital_organ_occupancies": {
+        "Heart_Left_Ventricle": 0.0,
+        "Brain_Cortex": 0.0,
+        "Liver": 0.0,
+        "Kidney_Cortex": 0.0,
+        "Lung": 0.0,
+        "Whole_Blood": 1e-05
+      },
+      "gate3_passed": true,
+      "gate3_failures": []
+    },
+    {
+      "candidate_id": "CAND-26",
+      "name": "Quin8-PipProp-VH032",
+      "is_control": false,
+      "dg_bclxl_kcal_mol": -1.3119,
+      "kd_bclxl_uM": 109121.654678,
+      "le_bclxl_kcal_per_ha": 0.0252,
+      "platelet_bclxl_occupancy": 1e-05,
+      "max_gtex_vital_occupancy": 1e-05,
+      "max_vital_organ": "Lung",
+      "vital_organ_occupancies": {
+        "Heart_Left_Ventricle": 0.0,
+        "Brain_Cortex": 0.0,
+        "Liver": 0.0,
+        "Kidney_Cortex": 0.0,
+        "Lung": 1e-05,
+        "Whole_Blood": 1e-05
+      },
+      "gate3_passed": true,
+      "gate3_failures": []
+    },
+    {
+      "candidate_id": "CAND-27",
+      "name": "CF2Benz-ArylCH2-VH032",
+      "is_control": false,
+      "dg_bclxl_kcal_mol": -0.6187,
+      "kd_bclxl_uM": 351799.705879,
+      "le_bclxl_kcal_per_ha": 0.0121,
+      "platelet_bclxl_occupancy": 0.0,
+      "max_gtex_vital_occupancy": 0.0,
+      "max_vital_organ": "Heart_Left_Ventricle",
+      "vital_organ_occupancies": {
+        "Heart_Left_Ventricle": 0.0,
+        "Brain_Cortex": 0.0,
+        "Liver": 0.0,
+        "Kidney_Cortex": 0.0,
+        "Lung": 0.0,
+        "Whole_Blood": 0.0
+      },
+      "gate3_passed": true,
+      "gate3_failures": []
+    },
+    {
+      "candidate_id": "CAND-28",
+      "name": "NQ-C4-C5Thal",
+      "is_control": false,
+      "dg_bclxl_kcal_mol": -1.2765,
+      "kd_bclxl_uM": 115842.730804,
+      "le_bclxl_kcal_per_ha": 0.0345,
+      "platelet_bclxl_occupancy": 1e-05,
+      "max_gtex_vital_occupancy": 0.13478,
+      "max_vital_organ": "Lung",
+      "vital_organ_occupancies": {
+        "Heart_Left_Ventricle": 0.01634,
+        "Brain_Cortex": 0.03788,
+        "Liver": 0.01414,
+        "Kidney_Cortex": 0.0175,
+        "Lung": 0.13478,
+        "Whole_Blood": 0.04438
+      },
+      "gate3_passed": false,
+      "gate3_failures": [
+        "Vital_Organ_Occupancy(Lung=0.1348>0.10)"
+      ]
+    },
+    {
+      "candidate_id": "CAND-29",
+      "name": "NQ-C6-C5Thal",
+      "is_control": false,
+      "dg_bclxl_kcal_mol": -1.8779,
+      "kd_bclxl_uM": 41960.697068,
+      "le_bclxl_kcal_per_ha": 0.0482,
+      "platelet_bclxl_occupancy": 3e-05,
+      "max_gtex_vital_occupancy": 0.11294,
+      "max_vital_organ": "Lung",
+      "vital_organ_occupancies": {
+        "Heart_Left_Ventricle": 0.0137,
+        "Brain_Cortex": 0.03174,
+        "Liver": 0.01185,
+        "Kidney_Cortex": 0.01467,
+        "Lung": 0.11294,
+        "Whole_Blood": 0.0372
+      },
+      "gate3_passed": false,
+      "gate3_failures": [
+        "Vital_Organ_Occupancy(Lung=0.1129>0.10)"
+      ]
+    },
+    {
+      "candidate_id": "CAND-30",
+      "name": "NQ-Pip-C5Thal",
+      "is_control": false,
+      "dg_bclxl_kcal_mol": -1.562,
+      "kd_bclxl_uM": 71537.066052,
+      "le_bclxl_kcal_per_ha": 0.0422,
+      "platelet_bclxl_occupancy": 2e-05,
+      "max_gtex_vital_occupancy": 0.13478,
+      "max_vital_organ": "Lung",
+      "vital_organ_occupancies": {
+        "Heart_Left_Ventricle": 0.01635,
+        "Brain_Cortex": 0.03788,
+        "Liver": 0.01414,
+        "Kidney_Cortex": 0.0175,
+        "Lung": 0.13478,
+        "Whole_Blood": 0.04438
+      },
+      "gate3_passed": false,
+      "gate3_failures": [
+        "Vital_Organ_Occupancy(Lung=0.1348>0.10)"
+      ]
+    },
+    {
+      "candidate_id": "CAND-31",
+      "name": "NQ-Spiro-C5Iso",
+      "is_control": false,
+      "dg_bclxl_kcal_mol": -1.7701,
+      "kd_bclxl_uM": 50338.681626,
+      "le_bclxl_kcal_per_ha": 0.0478,
+      "platelet_bclxl_occupancy": 2e-05,
+      "max_gtex_vital_occupancy": 0.12386,
+      "max_vital_organ": "Lung",
+      "vital_organ_occupancies": {
+        "Heart_Left_Ventricle": 0.01502,
+        "Brain_Cortex": 0.03481,
+        "Liver": 0.013,
+        "Kidney_Cortex": 0.01608,
+        "Lung": 0.12386,
+        "Whole_Blood": 0.04079
+      },
+      "gate3_passed": false,
+      "gate3_failures": [
+        "Vital_Organ_Occupancy(Lung=0.1239>0.10)"
+      ]
+    },
+    {
+      "candidate_id": "CAND-32",
+      "name": "NQ-AMPip-C4Thal",
+      "is_control": false,
+      "dg_bclxl_kcal_mol": -1.2644,
+      "kd_bclxl_uM": 118241.80433,
+      "le_bclxl_kcal_per_ha": 0.0324,
+      "platelet_bclxl_occupancy": 1e-05,
+      "max_gtex_vital_occupancy": 0.58534,
+      "max_vital_organ": "Lung",
+      "vital_organ_occupancies": {
+        "Heart_Left_Ventricle": 0.07098,
+        "Brain_Cortex": 0.16451,
+        "Liver": 0.0614,
+        "Kidney_Cortex": 0.07598,
+        "Lung": 0.58534,
+        "Whole_Blood": 0.1927
+      },
+      "gate3_passed": false,
+      "gate3_failures": [
+        "Vital_Organ_Occupancy(Lung=0.5853>0.10)"
+      ]
+    },
+    {
+      "candidate_id": "CAND-33",
+      "name": "NQ-PEG2-C5Thal",
+      "is_control": false,
+      "dg_bclxl_kcal_mol": -1.7552,
+      "kd_bclxl_uM": 51622.515545,
+      "le_bclxl_kcal_per_ha": 0.0428,
+      "platelet_bclxl_occupancy": 2e-05,
+      "max_gtex_vital_occupancy": 0.09108,
+      "max_vital_organ": "Lung",
+      "vital_organ_occupancies": {
+        "Heart_Left_Ventricle": 0.01105,
+        "Brain_Cortex": 0.0256,
+        "Liver": 0.00956,
+        "Kidney_Cortex": 0.01183,
+        "Lung": 0.09108,
+        "Whole_Blood": 0.03
+      },
+      "gate3_passed": true,
+      "gate3_failures": []
+    },
+    {
+      "candidate_id": "CAND-34",
+      "name": "ASal4-PipProp-VH032",
+      "is_control": false,
+      "dg_bclxl_kcal_mol": -0.8071,
+      "kd_bclxl_uM": 255910.767933,
+      "le_bclxl_kcal_per_ha": 0.0161,
+      "platelet_bclxl_occupancy": 0.0,
+      "max_gtex_vital_occupancy": 0.0,
+      "max_vital_organ": "Heart_Left_Ventricle",
+      "vital_organ_occupancies": {
+        "Heart_Left_Ventricle": 0.0,
+        "Brain_Cortex": 0.0,
+        "Liver": 0.0,
+        "Kidney_Cortex": 0.0,
+        "Lung": 0.0,
+        "Whole_Blood": 0.0
+      },
+      "gate3_passed": true,
+      "gate3_failures": []
+    },
+    {
+      "candidate_id": "CAND-35",
+      "name": "ASal5-PipProp-VH032",
+      "is_control": false,
+      "dg_bclxl_kcal_mol": -1.2234,
+      "kd_bclxl_uM": 126704.912983,
+      "le_bclxl_kcal_per_ha": 0.0245,
+      "platelet_bclxl_occupancy": 1e-05,
+      "max_gtex_vital_occupancy": 1e-05,
+      "max_vital_organ": "Lung",
+      "vital_organ_occupancies": {
+        "Heart_Left_Ventricle": 0.0,
+        "Brain_Cortex": 0.0,
+        "Liver": 0.0,
+        "Kidney_Cortex": 0.0,
+        "Lung": 1e-05,
+        "Whole_Blood": 1e-05
+      },
+      "gate3_passed": true,
+      "gate3_failures": []
+    },
+    {
+      "candidate_id": "CAND-36",
+      "name": "ASal4-Tranex-VH032",
+      "is_control": false,
+      "dg_bclxl_kcal_mol": -1.2134,
+      "kd_bclxl_uM": 128875.273807,
+      "le_bclxl_kcal_per_ha": 0.0243,
+      "platelet_bclxl_occupancy": 1e-05,
+      "max_gtex_vital_occupancy": 1e-05,
+      "max_vital_organ": "Lung",
+      "vital_organ_occupancies": {
+        "Heart_Left_Ventricle": 0.0,
+        "Brain_Cortex": 0.0,
+        "Liver": 0.0,
+        "Kidney_Cortex": 0.0,
+        "Lung": 1e-05,
+        "Whole_Blood": 1e-05
+      },
+      "gate3_passed": true,
+      "gate3_failures": []
+    },
+    {
+      "candidate_id": "CAND-37",
+      "name": "Quin8-C8-C5Thal",
+      "is_control": false,
+      "dg_bclxl_kcal_mol": -1.5438,
+      "kd_bclxl_uM": 73761.526921,
+      "le_bclxl_kcal_per_ha": 0.0377,
+      "platelet_bclxl_occupancy": 2e-05,
+      "max_gtex_vital_occupancy": 0.09107,
+      "max_vital_organ": "Lung",
+      "vital_organ_occupancies": {
+        "Heart_Left_Ventricle": 0.01105,
+        "Brain_Cortex": 0.0256,
+        "Liver": 0.00956,
+        "Kidney_Cortex": 0.01183,
+        "Lung": 0.09107,
+        "Whole_Blood": 0.02999
+      },
+      "gate3_passed": true,
+      "gate3_failures": []
+    },
+    {
+      "candidate_id": "CAND-38",
+      "name": "Quin8-C10-C5Thal",
+      "is_control": false,
+      "dg_bclxl_kcal_mol": -1.1819,
+      "kd_bclxl_uM": 135901.518353,
+      "le_bclxl_kcal_per_ha": 0.0275,
+      "platelet_bclxl_occupancy": 1e-05,
+      "max_gtex_vital_occupancy": 0.06921,
+      "max_vital_organ": "Lung",
+      "vital_organ_occupancies": {
+        "Heart_Left_Ventricle": 0.00839,
+        "Brain_Cortex": 0.01945,
+        "Liver": 0.00726,
+        "Kidney_Cortex": 0.00899,
+        "Lung": 0.06921,
+        "Whole_Blood": 0.02279
+      },
+      "gate3_passed": true,
+      "gate3_failures": []
+    },
+    {
+      "candidate_id": "CAND-39",
+      "name": "Quin8-C12Acid-VH032",
+      "is_control": false,
+      "dg_bclxl_kcal_mol": -0.6926,
+      "kd_bclxl_uM": 310487.769264,
+      "le_bclxl_kcal_per_ha": 0.0124,
+      "platelet_bclxl_occupancy": 0.0,
+      "max_gtex_vital_occupancy": 0.0,
+      "max_vital_organ": "Heart_Left_Ventricle",
+      "vital_organ_occupancies": {
+        "Heart_Left_Ventricle": 0.0,
+        "Brain_Cortex": 0.0,
+        "Liver": 0.0,
+        "Kidney_Cortex": 0.0,
+        "Lung": 0.0,
+        "Whole_Blood": 0.0
+      },
+      "gate3_passed": true,
+      "gate3_failures": []
+    },
+    {
+      "candidate_id": "CAND-40",
+      "name": "CF2Benz-C10-C5Thal",
+      "is_control": false,
+      "dg_bclxl_kcal_mol": -0.7813,
+      "kd_bclxl_uM": 267329.587031,
+      "le_bclxl_kcal_per_ha": 0.0186,
+      "platelet_bclxl_occupancy": 0.0,
+      "max_gtex_vital_occupancy": 0.06921,
+      "max_vital_organ": "Lung",
+      "vital_organ_occupancies": {
+        "Heart_Left_Ventricle": 0.00839,
+        "Brain_Cortex": 0.01945,
+        "Liver": 0.00726,
+        "Kidney_Cortex": 0.00898,
+        "Lung": 0.06921,
+        "Whole_Blood": 0.02279
+      },
+      "gate3_passed": true,
+      "gate3_failures": []
+    },
+    {
+      "candidate_id": "CAND-41",
+      "name": "CF2Benz-C12Acid-VH032",
+      "is_control": false,
+      "dg_bclxl_kcal_mol": -1.5757,
+      "kd_bclxl_uM": 69900.808848,
+      "le_bclxl_kcal_per_ha": 0.0286,
+      "platelet_bclxl_occupancy": 2e-05,
+      "max_gtex_vital_occupancy": 1e-05,
+      "max_vital_organ": "Brain_Cortex",
+      "vital_organ_occupancies": {
+        "Heart_Left_Ventricle": 0.0,
+        "Brain_Cortex": 1e-05,
+        "Liver": 0.0,
+        "Kidney_Cortex": 1e-05,
+        "Lung": 1e-05,
+        "Whole_Blood": 1e-05
+      },
+      "gate3_passed": true,
+      "gate3_failures": []
+    },
+    {
+      "candidate_id": "CAND-42",
+      "name": "TetBenz-C10-C5Thal",
+      "is_control": false,
+      "dg_bclxl_kcal_mol": -2.0253,
+      "kd_bclxl_uM": 32711.891173,
+      "le_bclxl_kcal_per_ha": 0.046,
+      "platelet_bclxl_occupancy": 4e-05,
+      "max_gtex_vital_occupancy": 0.06923,
+      "max_vital_organ": "Lung",
+      "vital_organ_occupancies": {
+        "Heart_Left_Ventricle": 0.0084,
+        "Brain_Cortex": 0.01946,
+        "Liver": 0.00727,
+        "Kidney_Cortex": 0.009,
+        "Lung": 0.06923,
+        "Whole_Blood": 0.02281
+      },
+      "gate3_passed": true,
+      "gate3_failures": []
+    },
+    {
+      "candidate_id": "CAND-43",
+      "name": "TetBenz-C12Acid-VH032",
+      "is_control": false,
+      "dg_bclxl_kcal_mol": -1.7482,
+      "kd_bclxl_uM": 52234.117919,
+      "le_bclxl_kcal_per_ha": 0.0307,
+      "platelet_bclxl_occupancy": 2e-05,
+      "max_gtex_vital_occupancy": 2e-05,
+      "max_vital_organ": "Lung",
+      "vital_organ_occupancies": {
+        "Heart_Left_Ventricle": 0.0,
+        "Brain_Cortex": 1e-05,
+        "Liver": 1e-05,
+        "Kidney_Cortex": 1e-05,
+        "Lung": 2e-05,
+        "Whole_Blood": 2e-05
+      },
+      "gate3_passed": true,
+      "gate3_failures": []
+    },
+    {
+      "candidate_id": "CAND-44",
+      "name": "SulfBenz-C10-C5Iso",
+      "is_control": false,
+      "dg_bclxl_kcal_mol": -1.0004,
+      "kd_bclxl_uM": 184649.824065,
+      "le_bclxl_kcal_per_ha": 0.0233,
+      "platelet_bclxl_occupancy": 1e-05,
+      "max_gtex_vital_occupancy": 0.06921,
+      "max_vital_organ": "Lung",
+      "vital_organ_occupancies": {
+        "Heart_Left_Ventricle": 0.00839,
+        "Brain_Cortex": 0.01945,
+        "Liver": 0.00726,
+        "Kidney_Cortex": 0.00899,
+        "Lung": 0.06921,
+        "Whole_Blood": 0.02279
+      },
+      "gate3_passed": true,
+      "gate3_failures": []
+    },
+    {
+      "candidate_id": "CAND-45",
+      "name": "PhosBenz-C12Acid-VH032",
+      "is_control": false,
+      "dg_bclxl_kcal_mol": -1.752,
+      "kd_bclxl_uM": 51901.274102,
+      "le_bclxl_kcal_per_ha": 0.0313,
+      "platelet_bclxl_occupancy": 2e-05,
+      "max_gtex_vital_occupancy": 2e-05,
+      "max_vital_organ": "Lung",
+      "vital_organ_occupancies": {
+        "Heart_Left_Ventricle": 0.0,
+        "Brain_Cortex": 1e-05,
+        "Liver": 1e-05,
+        "Kidney_Cortex": 1e-05,
+        "Lung": 2e-05,
+        "Whole_Blood": 2e-05
+      },
+      "gate3_passed": true,
+      "gate3_failures": []
+    }
+  ],
+  "controls": [
+    {
+      "candidate_id": "CTRL-SD36",
+      "name": "SD-36",
+      "is_control": true,
+      "dg_bclxl_kcal_mol": -1.3721,
+      "kd_bclxl_uM": 98567.339171,
+      "le_bclxl_kcal_per_ha": 0.0165,
+      "platelet_bclxl_occupancy": 1e-05,
+      "max_gtex_vital_occupancy": 0.04736,
+      "max_vital_organ": "Lung",
+      "vital_organ_occupancies": {
+        "Heart_Left_Ventricle": 0.00574,
+        "Brain_Cortex": 0.01331,
+        "Liver": 0.00497,
+        "Kidney_Cortex": 0.00615,
+        "Lung": 0.04736,
+        "Whole_Blood": 0.0156
+      },
+      "gate3_passed": true,
+      "gate3_failures": []
+    },
+    {
+      "candidate_id": "CTRL-LEN",
+      "name": "Lenalidomide",
+      "is_control": true,
+      "dg_bclxl_kcal_mol": -1.3467,
+      "kd_bclxl_uM": 102892.558995,
+      "le_bclxl_kcal_per_ha": 0.0709,
+      "platelet_bclxl_occupancy": 1e-05,
+      "max_gtex_vital_occupancy": 0.65555,
+      "max_vital_organ": "Lung",
+      "vital_organ_occupancies": {
+        "Heart_Left_Ventricle": 0.0795,
+        "Brain_Cortex": 0.18424,
+        "Liver": 0.06877,
+        "Kidney_Cortex": 0.08509,
+        "Lung": 0.65555,
+        "Whole_Blood": 0.21582
+      },
+      "gate3_passed": false,
+      "gate3_failures": [
+        "Vital_Organ_Occupancy(Lung=0.6555>0.10)"
+      ]
+    },
+    {
+      "candidate_id": "CTRL-ABT263",
+      "name": "Navitoclax",
+      "is_control": true,
+      "dg_bclxl_kcal_mol": -8.0219,
+      "kd_bclxl_uM": 1.309369,
+      "le_bclxl_kcal_per_ha": 0.1234,
+      "platelet_bclxl_occupancy": 0.53511,
+      "max_gtex_vital_occupancy": 0.43302,
+      "max_vital_organ": "Whole_Blood",
+      "vital_organ_occupancies": {
+        "Heart_Left_Ventricle": 0.08837,
+        "Brain_Cortex": 0.15701,
+        "Liver": 0.11462,
+        "Kidney_Cortex": 0.20134,
+        "Lung": 0.3869,
+        "Whole_Blood": 0.43302
+      },
+      "gate3_passed": false,
+      "gate3_failures": [
+        "KS3_Platelet_BCLxL_Occupancy(0.5351>0.10)",
+        "Vital_Organ_Occupancy(Whole_Blood=0.4330>0.10)"
+      ]
+    },
+    {
+      "candidate_id": "CTRL-STATTIC",
+      "name": "Stattic",
+      "is_control": true,
+      "dg_bclxl_kcal_mol": -0.9526,
+      "kd_bclxl_uM": 200168.12133,
+      "le_bclxl_kcal_per_ha": 0.068,
+      "platelet_bclxl_occupancy": 1e-05,
+      "max_gtex_vital_occupancy": 0.0,
+      "max_vital_organ": "Heart_Left_Ventricle",
+      "vital_organ_occupancies": {
+        "Heart_Left_Ventricle": 0.0,
+        "Brain_Cortex": 0.0,
+        "Liver": 0.0,
+        "Kidney_Cortex": 0.0,
+        "Lung": 0.0,
+        "Whole_Blood": 0.0
+      },
+      "gate3_passed": true,
+      "gate3_failures": []
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "activities": [
+    {
+      "action_type": {
+        "action_type": "DEGRADER",
+        "description": "Binds to or antagonizes a receptor, leading to its degradation",
+        "parent_type": "NEGATIVE MODULATOR"
+      },
+      "activity_comment": null,
+      "activity_id": 25872376,
+      "activity_properties": [
+        {
+          "comments": null,
+          "relation": "=",
+          "result_flag": 0,
+          "standard_relation": "=",
+          "standard_text_value": null,
+          "standard_type": "TIME",
+          "standard_units": "hr",
+          "standard_value": "16.0",
+          "text_value": null,
+          "type": "TIME",
+          "units": "hrs",
+          "value": "16.0"
+        }
+      ],
+      "assay_chembl_id": "CHEMBL5513244",
+      "assay_description": "Induction of Bcl-xl degradation in HEK293T cells incubated for 16 hrs by immunoblotting analysis",
+      "assay_type": "B",
+      "assay_variant_accession": null,
+      "assay_variant_mutation": null,
+      "bao_endpoint": "BAO_0000179",
+      "bao_format": "BAO_0000219",
+      "bao_label": "cell-based format",
+      "canonical_smiles": "Cc1ncsc1-c1ccc([C@H](C)NC(=O)[C@@H]2C[C@@H](O)CN2C(=O)[C@H](NC(=O)CCCCCCC(=O)N2CCN(C[C@]3(C)CCC(c4ccc(Cl)cc4)=C(CN4CCN(c5ccc(C(=O)NS(=O)(=O)c6ccc(N[C@H](CCN7CCOCC7)CSc7ccccc7)c(S(=O)(=O)C(F)(F)F)c6)cc5)CC4)C3)CC2)C(C)(C)C)cc1",
+      "data_validity_comment": null,
+      "data_validity_description": null,
+      "document_chembl_id": "CHEMBL5512607",
+      "document_journal": "Eur J Med Chem",
+      "document_year": 2024,
+      "ligand_efficiency": null,
+      "modality": null,
+      "molecule_chembl_id": "CHEMBL5542192",
+      "molecule_pref_name": null,
+      "parent_molecule_chembl_id": "CHEMBL5542192",
+      "pchembl_value": null,
+      "potential_duplicate": 0,
+      "qudt_units": "http://www.openphacts.org/units/Nanomolar",
+      "record_id": 4062194,
+      "relation": "=",
+      "src_id": 1,
+      "standard_flag": 1,
+      "standard_relation": "=",
+      "standard_text_value": null,
+      "standard_type": "DC50",
+      "standard_units": "nM",
+      "standard_upper_value": null,
+      "standard_value": "6.0",
+      "target_chembl_id": "CHEMBL4625",
+      "target_organism": "Homo sapiens",
+      "target_pref_name": "Bcl-2-like protein 1",
+      "target_tax_id": "9606",
+      "text_value": null,
+      "toid": null,
+      "type": "DC50",
+      "units": "nM",
+      "uo_units": "UO_0000065",
+      "upper_value": null,
+      "value": "6.0"
+    }
+  ],
+  "page_meta": {
+    "limit": 100,
+    "next": null,
+    "offset": 0,
+    "previous": null,
+    "total_count": 1
+  }
+}

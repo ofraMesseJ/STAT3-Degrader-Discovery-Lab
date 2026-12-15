@@ -1,0 +1,4026 @@
+{
+  "page_meta": {
+    "limit": 5,
+    "next": null,
+    "offset": 0,
+    "previous": null,
+    "total_count": 3
+  },
+  "targets": [
+    {
+      "cross_references": [],
+      "organism": "Homo sapiens",
+      "pref_name": "Signal transducer and activator of transcription 1-alpha/beta",
+      "species_group_flag": false,
+      "target_chembl_id": "CHEMBL6101",
+      "target_components": [
+        {
+          "accession": "P42224",
+          "component_description": "Signal transducer and activator of transcription 1-alpha/beta",
+          "component_id": 4652,
+          "component_type": "PROTEIN",
+          "relationship": "SINGLE PROTEIN",
+          "target_component_synonyms": [
+            {
+              "component_synonym": "Signal transducer and activator of transcription 1-alpha/beta",
+              "syn_type": "UNIPROT"
+            },
+            {
+              "component_synonym": "STAT1",
+              "syn_type": "GENE_SYMBOL"
+            },
+            {
+              "component_synonym": "Transcription factor ISGF-3 components p91/p84",
+              "syn_type": "UNIPROT"
+            }
+          ],
+          "target_component_xrefs": [
+            {
+              "xref_id": "P42224",
+              "xref_name": null,
+              "xref_src_db": "AlphaFoldDB"
+            },
+            {
+              "xref_id": "P42224",
+              "xref_name": null,
+              "xref_src_db": "ExpressionAtlas"
+            },
+            {
+              "xref_id": "GO:0000785",
+              "xref_name": "chromatin",
+              "xref_src_db": "GoComponent"
+            },
+            {
+              "xref_id": "GO:0005634",
+              "xref_name": "nucleus",
+              "xref_src_db": "GoComponent"
+            },
+            {
+              "xref_id": "GO:0005654",
+              "xref_name": "nucleoplasm",
+              "xref_src_db": "GoComponent"
+            },
+            {
+              "xref_id": "GO:0005730",
+              "xref_name": "nucleolus",
+              "xref_src_db": "GoComponent"
+            },
+            {
+              "xref_id": "GO:0005737",
+              "xref_name": "cytoplasm",
+              "xref_src_db": "GoComponent"
+            },
+            {
+              "xref_id": "GO:0005829",
+              "xref_name": "cytosol",
+              "xref_src_db": "GoComponent"
+            },
+            {
+              "xref_id": "GO:0030424",
+              "xref_name": "axon",
+              "xref_src_db": "GoComponent"
+            },
+            {
+              "xref_id": "GO:0030425",
+              "xref_name": "dendrite",
+              "xref_src_db": "GoComponent"
+            },
+            {
+              "xref_id": "GO:0032991",
+              "xref_name": "protein-containing complex",
+              "xref_src_db": "GoComponent"
+            },
+            {
+              "xref_id": "GO:0048471",
+              "xref_name": "perinuclear region of cytoplasm",
+              "xref_src_db": "GoComponent"
+            },
+            {
+              "xref_id": "GO:0070721",
+              "xref_name": "ISGF3 complex",
+              "xref_src_db": "GoComponent"
+            },
+            {
+              "xref_id": "GO:0090575",
+              "xref_name": "RNA polymerase II transcription regulator complex",
+              "xref_src_db": "GoComponent"
+            },
+            {
+              "xref_id": "GO:0000977",
+              "xref_name": "RNA polymerase II transcription regulatory region sequence-specific DNA binding",
+              "xref_src_db": "GoFunction"
+            },
+            {
+              "xref_id": "GO:0000978",
+              "xref_name": "RNA polymerase II cis-regulatory region sequence-specific DNA binding",
+              "xref_src_db": "GoFunction"
+            },
+            {
+              "xref_id": "GO:0000979",
+              "xref_name": "RNA polymerase II core promoter sequence-specific DNA binding",
+              "xref_src_db": "GoFunction"
+            },
+            {
+              "xref_id": "GO:0001222",
+              "xref_name": "transcription corepressor binding",
+              "xref_src_db": "GoFunction"
+            },
+            {
+              "xref_id": "GO:0001223",
+              "xref_name": "transcription coactivator binding",
+              "xref_src_db": "GoFunction"
+            },
+            {
+              "xref_id": "GO:0003677",
+              "xref_name": "DNA binding",
+              "xref_src_db": "GoFunction"
+            },
+            {
+              "xref_id": "GO:0003690",
+              "xref_name": "double-stranded DNA binding",
+              "xref_src_db": "GoFunction"
+            },
+            {
+              "xref_id": "GO:0005164",
+              "xref_name": "tumor necrosis factor receptor binding",
+              "xref_src_db": "GoFunction"
+            },
+            {
+              "xref_id": "GO:0005515",
+              "xref_name": "protein binding",
+              "xref_src_db": "GoFunction"
+            },
+            {
+              "xref_id": "GO:0019899",
+              "xref_name": "enzyme binding",
+              "xref_src_db": "GoFunction"
+            },
+            {
+              "xref_id": "GO:0031730",
+              "xref_name": "CCR5 chemokine receptor binding",
+              "xref_src_db": "GoFunction"
+            },
+            {
+              "xref_id": "GO:0035035",
+              "xref_name": "histone acetyltransferase binding",
+              "xref_src_db": "GoFunction"
+            },
+            {
+              "xref_id": "GO:0042393",
+              "xref_name": "histone binding",
+              "xref_src_db": "GoFunction"
+            },
+            {
+              "xref_id": "GO:0042802",
+              "xref_name": "identical protein binding",
+              "xref_src_db": "GoFunction"
+            },
+            {
+              "xref_id": "GO:0042803",
+              "xref_name": "protein homodimerization activity",
+              "xref_src_db": "GoFunction"
+            },
+            {
+              "xref_id": "GO:0043565",
+              "xref_name": "sequence-specific DNA binding",
+              "xref_src_db": "GoFunction"
+            },
+            {
+              "xref_id": "GO:0044389",
+              "xref_name": "ubiquitin-like protein ligase binding",
+              "xref_src_db": "GoFunction"
+            },
+            {
+              "xref_id": "GO:0045296",
+              "xref_name": "cadherin binding",
+              "xref_src_db": "GoFunction"
+            },
+            {
+              "xref_id": "GO:0051721",
+              "xref_name": "protein phosphatase 2A binding",
+              "xref_src_db": "GoFunction"
+            },
+            {
+              "xref_id": "GO:1990841",
+              "xref_name": "promoter-specific chromatin binding",
+              "xref_src_db": "GoFunction"
+            },
+            {
+              "xref_id": "GO:0000122",
+              "xref_name": "negative regulation of transcription by RNA polymerase II",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0001937",
+              "xref_name": "negative regulation of endothelial cell proliferation",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0002053",
+              "xref_name": "positive regulation of mesenchymal cell proliferation",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0002230",
+              "xref_name": "positive regulation of defense response to virus by host",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0003340",
+              "xref_name": "negative regulation of mesenchymal to epithelial transition involved in metanephros morphogenesis",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0007165",
+              "xref_name": "signal transduction",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0007259",
+              "xref_name": "cell surface receptor signaling pathway via JAK-STAT",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0008015",
+              "xref_name": "blood circulation",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0008284",
+              "xref_name": "positive regulation of cell population proliferation",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0016525",
+              "xref_name": "negative regulation of angiogenesis",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0019221",
+              "xref_name": "cytokine-mediated signaling pathway",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0032727",
+              "xref_name": "positive regulation of interferon-alpha production",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0032869",
+              "xref_name": "cellular response to insulin stimulus",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0033209",
+              "xref_name": "tumor necrosis factor-mediated signaling pathway",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0038111",
+              "xref_name": "interleukin-7-mediated signaling pathway",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0038113",
+              "xref_name": "interleukin-9-mediated signaling pathway",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0042127",
+              "xref_name": "regulation of cell population proliferation",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0042542",
+              "xref_name": "response to hydrogen peroxide",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0042981",
+              "xref_name": "regulation of apoptotic process",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0043124",
+              "xref_name": "negative regulation of canonical NF-kappaB signal transduction",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0043542",
+              "xref_name": "endothelial cell migration",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0045648",
+              "xref_name": "positive regulation of erythrocyte differentiation",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0045893",
+              "xref_name": "positive regulation of DNA-templated transcription",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0045944",
+              "xref_name": "positive regulation of transcription by RNA polymerase II",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0046725",
+              "xref_name": "negative regulation by virus of viral protein levels in host cell",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0048661",
+              "xref_name": "positive regulation of smooth muscle cell proliferation",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0060333",
+              "xref_name": "type II interferon-mediated signaling pathway",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0060337",
+              "xref_name": "type I interferon-mediated signaling pathway",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0061326",
+              "xref_name": "renal tubule development",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0070106",
+              "xref_name": "interleukin-27-mediated signaling pathway",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0071407",
+              "xref_name": "cellular response to organic cyclic compound",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0072136",
+              "xref_name": "metanephric mesenchymal cell proliferation involved in metanephros development",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0072162",
+              "xref_name": "metanephric mesenchymal cell differentiation",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0072308",
+              "xref_name": "negative regulation of metanephric nephron tubule epithelial cell differentiation",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "HGNC:11362",
+              "xref_name": "STAT1",
+              "xref_src_db": "HGNC"
+            },
+            {
+              "xref_id": "P42224",
+              "xref_name": null,
+              "xref_src_db": "IntAct"
+            },
+            {
+              "xref_id": "IPR000980",
+              "xref_name": "SH2",
+              "xref_src_db": "InterPro"
+            },
+            {
+              "xref_id": "IPR001217",
+              "xref_name": "STAT",
+              "xref_src_db": "InterPro"
+            },
+            {
+              "xref_id": "IPR008967",
+              "xref_name": "p53-like_TF_DNA-bd_sf",
+              "xref_src_db": "InterPro"
+            },
+            {
+              "xref_id": "IPR012345",
+              "xref_name": "STAT_TF_DNA-bd_N",
+              "xref_src_db": "InterPro"
+            },
+            {
+              "xref_id": "IPR013799",
+              "xref_name": "STAT_TF_prot_interaction",
+              "xref_src_db": "InterPro"
+            },
+            {
+              "xref_id": "IPR013800",
+              "xref_name": "STAT_TF_alpha",
+              "xref_src_db": "InterPro"
+            },
+            {
+              "xref_id": "IPR013801",
+              "xref_name": "STAT_TF_DNA-bd",
+              "xref_src_db": "InterPro"
+            },
+            {
+              "xref_id": "IPR015988",
+              "xref_name": "STAT_TF_CC",
+              "xref_src_db": "InterPro"
+            },
+            {
+              "xref_id": "IPR022752",
+              "xref_name": "STAT1_TAZ2-bd_C",
+              "xref_src_db": "InterPro"
+            },
+            {
+              "xref_id": "IPR035859",
+              "xref_name": "STAT1_SH2",
+              "xref_src_db": "InterPro"
+            },
+            {
+              "xref_id": "IPR036535",
+              "xref_name": "STAT_N_sf",
+              "xref_src_db": "InterPro"
+            },
+            {
+              "xref_id": "IPR036860",
+              "xref_name": "SH2_dom_sf",
+              "xref_src_db": "InterPro"
+            },
+            {
+              "xref_id": "IPR038295",
+              "xref_name": "STAT1_C_sf",
+              "xref_src_db": "InterPro"
+            },
+            {
+              "xref_id": "IPR048988",
+              "xref_name": "STAT_linker",
+              "xref_src_db": "InterPro"
+            },
+            {
+              "xref_id": "PTHR11801",
+              "xref_name": "SIGNAL TRANSDUCER AND ACTIVATOR OF TRANSCRIPTION",
+              "xref_src_db": "PANTHER"
+            },
+            {
+              "xref_id": "1BF5",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "1YVL",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "2KA6",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "3WWT",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "7NUF",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "8D3F",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "8YYU",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "8YYV",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "1BF5",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "1YVL",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "3WWT",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "7NUF",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "8D3F",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "PF00017",
+              "xref_name": "SH2",
+              "xref_src_db": "Pfam"
+            },
+            {
+              "xref_id": "PF01017",
+              "xref_name": "STAT_alpha",
+              "xref_src_db": "Pfam"
+            },
+            {
+              "xref_id": "PF02864",
+              "xref_name": "STAT_bind",
+              "xref_src_db": "Pfam"
+            },
+            {
+              "xref_id": "PF02865",
+              "xref_name": "STAT_int",
+              "xref_src_db": "Pfam"
+            },
+            {
+              "xref_id": "PF12162",
+              "xref_name": "STAT1_TAZ2bind",
+              "xref_src_db": "Pfam"
+            },
+            {
+              "xref_id": "PF21354",
+              "xref_name": "STAT_linker",
+              "xref_src_db": "Pfam"
+            },
+            {
+              "xref_id": "PA36183",
+              "xref_name": "signal transducer and activator of transcription 1",
+              "xref_src_db": "PharmGKB"
+            },
+            {
+              "xref_id": "P42224",
+              "xref_name": null,
+              "xref_src_db": "Pharos"
+            },
+            {
+              "xref_id": "R-HSA-1059683",
+              "xref_name": "Interleukin-6 signaling",
+              "xref_src_db": "Reactome"
+            },
+            {
+              "xref_id": "R-HSA-1169408",
+              "xref_name": "ISG15 antiviral mechanism",
+              "xref_src_db": "Reactome"
+            },
+            {
+              "xref_id": "R-HSA-1433557",
+              "xref_name": "Signaling by SCF-KIT",
+              "xref_src_db": "Reactome"
+            },
+            {
+              "xref_id": "R-HSA-1839117",
+              "xref_name": "Signaling by cytosolic FGFR1 fusion mutants",
+              "xref_src_db": "Reactome"
+            },
+            {
+              "xref_id": "R-HSA-186763",
+              "xref_name": "Downstream signal transduction",
+              "xref_src_db": "Reactome"
+            },
+            {
+              "xref_id": "R-HSA-2173795",
+              "xref_name": "Downregulation of SMAD2/3:SMAD4 transcriptional activity",
+              "xref_src_db": "Reactome"
+            },
+            {
+              "xref_id": "R-HSA-6785807",
+              "xref_name": "Interleukin-4 and Interleukin-13 signaling",
+              "xref_src_db": "Reactome"
+            },
+            {
+              "xref_id": "R-HSA-877300",
+              "xref_name": "Interferon gamma signaling",
+              "xref_src_db": "Reactome"
+            },
+            {
+              "xref_id": "R-HSA-877312",
+              "xref_name": "Regulation of IFNG signaling",
+              "xref_src_db": "Reactome"
+            },
+            {
+              "xref_id": "R-HSA-8854691",
+              "xref_name": "Interleukin-20 family signaling",
+              "xref_src_db": "Reactome"
+            },
+            {
+              "xref_id": "R-HSA-8939902",
+              "xref_name": "Regulation of RUNX2 expression and activity",
+              "xref_src_db": "Reactome"
+            },
+            {
+              "xref_id": "R-HSA-8984722",
+              "xref_name": "Interleukin-35 Signalling",
+              "xref_src_db": "Reactome"
+            },
+            {
+              "xref_id": "R-HSA-8985947",
+              "xref_name": "Interleukin-9 signaling",
+              "xref_src_db": "Reactome"
+            },
+            {
+              "xref_id": "R-HSA-9013508",
+              "xref_name": "NOTCH3 Intracellular Domain Regulates Transcription",
+              "xref_src_db": "Reactome"
+            },
+            {
+              "xref_id": "R-HSA-9020956",
+              "xref_name": "Interleukin-27 signaling",
+              "xref_src_db": "Reactome"
+            },
+            {
+              "xref_id": "R-HSA-9020958",
+              "xref_name": "Interleukin-21 signaling",
+              "xref_src_db": "Reactome"
+            },
+            {
+              "xref_id": "R-HSA-909733",
+              "xref_name": "Interferon alpha/beta signaling",
+              "xref_src_db": "Reactome"
+            },
+            {
+              "xref_id": "R-HSA-912694",
+              "xref_name": "Regulation of IFNA/IFNB signaling",
+              "xref_src_db": "Reactome"
+            },
+            {
+              "xref_id": "R-HSA-9670439",
+              "xref_name": "Signaling by phosphorylated juxtamembrane, extracellular and kinase domain KIT mutants",
+              "xref_src_db": "Reactome"
+            },
+            {
+              "xref_id": "R-HSA-9673767",
+              "xref_name": "Signaling by PDGFRA transmembrane, juxtamembrane and kinase domain mutants",
+              "xref_src_db": "Reactome"
+            },
+            {
+              "xref_id": "R-HSA-9673770",
+              "xref_name": "Signaling by PDGFRA extracellular domain mutants",
+              "xref_src_db": "Reactome"
+            },
+            {
+              "xref_id": "R-HSA-9674555",
+              "xref_name": "Signaling by CSF3 (G-CSF)",
+              "xref_src_db": "Reactome"
+            },
+            {
+              "xref_id": "R-HSA-9680350",
+              "xref_name": "Signaling by CSF1 (M-CSF) in myeloid cells",
+              "xref_src_db": "Reactome"
+            },
+            {
+              "xref_id": "R-HSA-9705462",
+              "xref_name": "Inactivation of CSF3 (G-CSF) signaling",
+              "xref_src_db": "Reactome"
+            },
+            {
+              "xref_id": "R-HSA-9705671",
+              "xref_name": "SARS-CoV-2 activates/modulates innate and adaptive immune responses",
+              "xref_src_db": "Reactome"
+            },
+            {
+              "xref_id": "R-HSA-9725370",
+              "xref_name": "Signaling by ALK fusions and activated point mutants",
+              "xref_src_db": "Reactome"
+            },
+            {
+              "xref_id": "R-HSA-982772",
+              "xref_name": "Growth hormone receptor signaling",
+              "xref_src_db": "Reactome"
+            },
+            {
+              "xref_id": "R-HSA-9833482",
+              "xref_name": "PKR-mediated signaling",
+              "xref_src_db": "Reactome"
+            },
+            {
+              "xref_id": "R-HSA-9860927",
+              "xref_name": "Turbulent (oscillatory, disturbed) flow shear stress activates signaling by PIEZO1 and integrins in endothelial cells",
+              "xref_src_db": "Reactome"
+            },
+            {
+              "xref_id": "A8K989",
+              "xref_name": "Signal transducer and activator of transcription 1-alpha/beta",
+              "xref_src_db": "UniProt"
+            },
+            {
+              "xref_id": "B2RCA0",
+              "xref_name": "Signal transducer and activator of transcription 1-alpha/beta",
+              "xref_src_db": "UniProt"
+            },
+            {
+              "xref_id": "D2KFR8",
+              "xref_name": "Signal transducer and activator of transcription 1-alpha/beta",
+              "xref_src_db": "UniProt"
+            },
+            {
+              "xref_id": "D3DPI7",
+              "xref_name": "Signal transducer and activator of transcription 1-alpha/beta",
+              "xref_src_db": "UniProt"
+            },
+            {
+              "xref_id": "P42224",
+              "xref_name": "Signal transducer and activator of transcription 1-alpha/beta",
+              "xref_src_db": "UniProt"
+            },
+            {
+              "xref_id": "Q53S88",
+              "xref_name": "Signal transducer and activator of transcription 1-alpha/beta",
+              "xref_src_db": "UniProt"
+            },
+            {
+              "xref_id": "Q53XW4",
+              "xref_name": "Signal transducer and activator of transcription 1-alpha/beta",
+              "xref_src_db": "UniProt"
+            },
+            {
+              "xref_id": "Q68D00",
+              "xref_name": "Signal transducer and activator of transcription 1-alpha/beta",
+              "xref_src_db": "UniProt"
+            },
+            {
+              "xref_id": "Q9UDL5",
+              "xref_name": "Signal transducer and activator of transcription 1-alpha/beta",
+              "xref_src_db": "UniProt"
+            }
+          ]
+        }
+      ],
+      "target_type": "SINGLE PROTEIN",
+      "tax_id": 9606
+    },
+    {
+      "cross_references": [],
+      "organism": "Homo sapiens",
+      "pref_name": "Protein cereblon/Signal transducer and activator of transcription 1-alpha/beta",
+      "species_group_flag": false,
+      "target_chembl_id": "CHEMBL4523693",
+      "target_components": [
+        {
+          "accession": "P42224",
+          "component_description": "Signal transducer and activator of transcription 1-alpha/beta",
+          "component_id": 4652,
+          "component_type": "PROTEIN",
+          "relationship": "INTERACTING PROTEIN",
+          "target_component_synonyms": [
+            {
+              "component_synonym": "Signal transducer and activator of transcription 1-alpha/beta",
+              "syn_type": "UNIPROT"
+            },
+            {
+              "component_synonym": "STAT1",
+              "syn_type": "GENE_SYMBOL"
+            },
+            {
+              "component_synonym": "Transcription factor ISGF-3 components p91/p84",
+              "syn_type": "UNIPROT"
+            }
+          ],
+          "target_component_xrefs": [
+            {
+              "xref_id": "P42224",
+              "xref_name": null,
+              "xref_src_db": "AlphaFoldDB"
+            },
+            {
+              "xref_id": "P42224",
+              "xref_name": null,
+              "xref_src_db": "ExpressionAtlas"
+            },
+            {
+              "xref_id": "GO:0000785",
+              "xref_name": "chromatin",
+              "xref_src_db": "GoComponent"
+            },
+            {
+              "xref_id": "GO:0005634",
+              "xref_name": "nucleus",
+              "xref_src_db": "GoComponent"
+            },
+            {
+              "xref_id": "GO:0005654",
+              "xref_name": "nucleoplasm",
+              "xref_src_db": "GoComponent"
+            },
+            {
+              "xref_id": "GO:0005730",
+              "xref_name": "nucleolus",
+              "xref_src_db": "GoComponent"
+            },
+            {
+              "xref_id": "GO:0005737",
+              "xref_name": "cytoplasm",
+              "xref_src_db": "GoComponent"
+            },
+            {
+              "xref_id": "GO:0005829",
+              "xref_name": "cytosol",
+              "xref_src_db": "GoComponent"
+            },
+            {
+              "xref_id": "GO:0030424",
+              "xref_name": "axon",
+              "xref_src_db": "GoComponent"
+            },
+            {
+              "xref_id": "GO:0030425",
+              "xref_name": "dendrite",
+              "xref_src_db": "GoComponent"
+            },
+            {
+              "xref_id": "GO:0032991",
+              "xref_name": "protein-containing complex",
+              "xref_src_db": "GoComponent"
+            },
+            {
+              "xref_id": "GO:0048471",
+              "xref_name": "perinuclear region of cytoplasm",
+              "xref_src_db": "GoComponent"
+            },
+            {
+              "xref_id": "GO:0070721",
+              "xref_name": "ISGF3 complex",
+              "xref_src_db": "GoComponent"
+            },
+            {
+              "xref_id": "GO:0090575",
+              "xref_name": "RNA polymerase II transcription regulator complex",
+              "xref_src_db": "GoComponent"
+            },
+            {
+              "xref_id": "GO:0000977",
+              "xref_name": "RNA polymerase II transcription regulatory region sequence-specific DNA binding",
+              "xref_src_db": "GoFunction"
+            },
+            {
+              "xref_id": "GO:0000978",
+              "xref_name": "RNA polymerase II cis-regulatory region sequence-specific DNA binding",
+              "xref_src_db": "GoFunction"
+            },
+            {
+              "xref_id": "GO:0000979",
+              "xref_name": "RNA polymerase II core promoter sequence-specific DNA binding",
+              "xref_src_db": "GoFunction"
+            },
+            {
+              "xref_id": "GO:0001222",
+              "xref_name": "transcription corepressor binding",
+              "xref_src_db": "GoFunction"
+            },
+            {
+              "xref_id": "GO:0001223",
+              "xref_name": "transcription coactivator binding",
+              "xref_src_db": "GoFunction"
+            },
+            {
+              "xref_id": "GO:0003677",
+              "xref_name": "DNA binding",
+              "xref_src_db": "GoFunction"
+            },
+            {
+              "xref_id": "GO:0003690",
+              "xref_name": "double-stranded DNA binding",
+              "xref_src_db": "GoFunction"
+            },
+            {
+              "xref_id": "GO:0005164",
+              "xref_name": "tumor necrosis factor receptor binding",
+              "xref_src_db": "GoFunction"
+            },
+            {
+              "xref_id": "GO:0005515",
+              "xref_name": "protein binding",
+              "xref_src_db": "GoFunction"
+            },
+            {
+              "xref_id": "GO:0019899",
+              "xref_name": "enzyme binding",
+              "xref_src_db": "GoFunction"
+            },
+            {
+              "xref_id": "GO:0031730",
+              "xref_name": "CCR5 chemokine receptor binding",
+              "xref_src_db": "GoFunction"
+            },
+            {
+              "xref_id": "GO:0035035",
+              "xref_name": "histone acetyltransferase binding",
+              "xref_src_db": "GoFunction"
+            },
+            {
+              "xref_id": "GO:0042393",
+              "xref_name": "histone binding",
+              "xref_src_db": "GoFunction"
+            },
+            {
+              "xref_id": "GO:0042802",
+              "xref_name": "identical protein binding",
+              "xref_src_db": "GoFunction"
+            },
+            {
+              "xref_id": "GO:0042803",
+              "xref_name": "protein homodimerization activity",
+              "xref_src_db": "GoFunction"
+            },
+            {
+              "xref_id": "GO:0043565",
+              "xref_name": "sequence-specific DNA binding",
+              "xref_src_db": "GoFunction"
+            },
+            {
+              "xref_id": "GO:0044389",
+              "xref_name": "ubiquitin-like protein ligase binding",
+              "xref_src_db": "GoFunction"
+            },
+            {
+              "xref_id": "GO:0045296",
+              "xref_name": "cadherin binding",
+              "xref_src_db": "GoFunction"
+            },
+            {
+              "xref_id": "GO:0051721",
+              "xref_name": "protein phosphatase 2A binding",
+              "xref_src_db": "GoFunction"
+            },
+            {
+              "xref_id": "GO:1990841",
+              "xref_name": "promoter-specific chromatin binding",
+              "xref_src_db": "GoFunction"
+            },
+            {
+              "xref_id": "GO:0000122",
+              "xref_name": "negative regulation of transcription by RNA polymerase II",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0001937",
+              "xref_name": "negative regulation of endothelial cell proliferation",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0002053",
+              "xref_name": "positive regulation of mesenchymal cell proliferation",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0002230",
+              "xref_name": "positive regulation of defense response to virus by host",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0003340",
+              "xref_name": "negative regulation of mesenchymal to epithelial transition involved in metanephros morphogenesis",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0007165",
+              "xref_name": "signal transduction",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0007259",
+              "xref_name": "cell surface receptor signaling pathway via JAK-STAT",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0008015",
+              "xref_name": "blood circulation",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0008284",
+              "xref_name": "positive regulation of cell population proliferation",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0016525",
+              "xref_name": "negative regulation of angiogenesis",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0019221",
+              "xref_name": "cytokine-mediated signaling pathway",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0032727",
+              "xref_name": "positive regulation of interferon-alpha production",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0032869",
+              "xref_name": "cellular response to insulin stimulus",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0033209",
+              "xref_name": "tumor necrosis factor-mediated signaling pathway",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0038111",
+              "xref_name": "interleukin-7-mediated signaling pathway",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0038113",
+              "xref_name": "interleukin-9-mediated signaling pathway",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0042127",
+              "xref_name": "regulation of cell population proliferation",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0042542",
+              "xref_name": "response to hydrogen peroxide",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0042981",
+              "xref_name": "regulation of apoptotic process",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0043124",
+              "xref_name": "negative regulation of canonical NF-kappaB signal transduction",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0043542",
+              "xref_name": "endothelial cell migration",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0045648",
+              "xref_name": "positive regulation of erythrocyte differentiation",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0045893",
+              "xref_name": "positive regulation of DNA-templated transcription",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0045944",
+              "xref_name": "positive regulation of transcription by RNA polymerase II",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0046725",
+              "xref_name": "negative regulation by virus of viral protein levels in host cell",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0048661",
+              "xref_name": "positive regulation of smooth muscle cell proliferation",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0060333",
+              "xref_name": "type II interferon-mediated signaling pathway",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0060337",
+              "xref_name": "type I interferon-mediated signaling pathway",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0061326",
+              "xref_name": "renal tubule development",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0070106",
+              "xref_name": "interleukin-27-mediated signaling pathway",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0071407",
+              "xref_name": "cellular response to organic cyclic compound",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0072136",
+              "xref_name": "metanephric mesenchymal cell proliferation involved in metanephros development",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0072162",
+              "xref_name": "metanephric mesenchymal cell differentiation",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0072308",
+              "xref_name": "negative regulation of metanephric nephron tubule epithelial cell differentiation",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "HGNC:11362",
+              "xref_name": "STAT1",
+              "xref_src_db": "HGNC"
+            },
+            {
+              "xref_id": "P42224",
+              "xref_name": null,
+              "xref_src_db": "IntAct"
+            },
+            {
+              "xref_id": "IPR000980",
+              "xref_name": "SH2",
+              "xref_src_db": "InterPro"
+            },
+            {
+              "xref_id": "IPR001217",
+              "xref_name": "STAT",
+              "xref_src_db": "InterPro"
+            },
+            {
+              "xref_id": "IPR008967",
+              "xref_name": "p53-like_TF_DNA-bd_sf",
+              "xref_src_db": "InterPro"
+            },
+            {
+              "xref_id": "IPR012345",
+              "xref_name": "STAT_TF_DNA-bd_N",
+              "xref_src_db": "InterPro"
+            },
+            {
+              "xref_id": "IPR013799",
+              "xref_name": "STAT_TF_prot_interaction",
+              "xref_src_db": "InterPro"
+            },
+            {
+              "xref_id": "IPR013800",
+              "xref_name": "STAT_TF_alpha",
+              "xref_src_db": "InterPro"
+            },
+            {
+              "xref_id": "IPR013801",
+              "xref_name": "STAT_TF_DNA-bd",
+              "xref_src_db": "InterPro"
+            },
+            {
+              "xref_id": "IPR015988",
+              "xref_name": "STAT_TF_CC",
+              "xref_src_db": "InterPro"
+            },
+            {
+              "xref_id": "IPR022752",
+              "xref_name": "STAT1_TAZ2-bd_C",
+              "xref_src_db": "InterPro"
+            },
+            {
+              "xref_id": "IPR035859",
+              "xref_name": "STAT1_SH2",
+              "xref_src_db": "InterPro"
+            },
+            {
+              "xref_id": "IPR036535",
+              "xref_name": "STAT_N_sf",
+              "xref_src_db": "InterPro"
+            },
+            {
+              "xref_id": "IPR036860",
+              "xref_name": "SH2_dom_sf",
+              "xref_src_db": "InterPro"
+            },
+            {
+              "xref_id": "IPR038295",
+              "xref_name": "STAT1_C_sf",
+              "xref_src_db": "InterPro"
+            },
+            {
+              "xref_id": "IPR048988",
+              "xref_name": "STAT_linker",
+              "xref_src_db": "InterPro"
+            },
+            {
+              "xref_id": "PTHR11801",
+              "xref_name": "SIGNAL TRANSDUCER AND ACTIVATOR OF TRANSCRIPTION",
+              "xref_src_db": "PANTHER"
+            },
+            {
+              "xref_id": "1BF5",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "1YVL",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "2KA6",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "3WWT",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "7NUF",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "8D3F",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "8YYU",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "8YYV",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "1BF5",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "1YVL",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "3WWT",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "7NUF",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "8D3F",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "PF00017",
+              "xref_name": "SH2",
+              "xref_src_db": "Pfam"
+            },
+            {
+              "xref_id": "PF01017",
+              "xref_name": "STAT_alpha",
+              "xref_src_db": "Pfam"
+            },
+            {
+              "xref_id": "PF02864",
+              "xref_name": "STAT_bind",
+              "xref_src_db": "Pfam"
+            },
+            {
+              "xref_id": "PF02865",
+              "xref_name": "STAT_int",
+              "xref_src_db": "Pfam"
+            },
+            {
+              "xref_id": "PF12162",
+              "xref_name": "STAT1_TAZ2bind",
+              "xref_src_db": "Pfam"
+            },
+            {
+              "xref_id": "PF21354",
+              "xref_name": "STAT_linker",
+              "xref_src_db": "Pfam"
+            },
+            {
+              "xref_id": "PA36183",
+              "xref_name": "signal transducer and activator of transcription 1",
+              "xref_src_db": "PharmGKB"
+            },
+            {
+              "xref_id": "P42224",
+              "xref_name": null,
+              "xref_src_db": "Pharos"
+            },
+            {
+              "xref_id": "R-HSA-1059683",
+              "xref_name": "Interleukin-6 signaling",
+              "xref_src_db": "Reactome"
+            },
+            {
+              "xref_id": "R-HSA-1169408",
+              "xref_name": "ISG15 antiviral mechanism",
+              "xref_src_db": "Reactome"
+            },
+            {
+              "xref_id": "R-HSA-1433557",
+              "xref_name": "Signaling by SCF-KIT",
+              "xref_src_db": "Reactome"
+            },
+            {
+              "xref_id": "R-HSA-1839117",
+              "xref_name": "Signaling by cytosolic FGFR1 fusion mutants",
+              "xref_src_db": "Reactome"
+            },
+            {
+              "xref_id": "R-HSA-186763",
+              "xref_name": "Downstream signal transduction",
+              "xref_src_db": "Reactome"
+            },
+            {
+              "xref_id": "R-HSA-2173795",
+              "xref_name": "Downregulation of SMAD2/3:SMAD4 transcriptional activity",
+              "xref_src_db": "Reactome"
+            },
+            {
+              "xref_id": "R-HSA-6785807",
+              "xref_name": "Interleukin-4 and Interleukin-13 signaling",
+              "xref_src_db": "Reactome"
+            },
+            {
+              "xref_id": "R-HSA-877300",
+              "xref_name": "Interferon gamma signaling",
+              "xref_src_db": "Reactome"
+            },
+            {
+              "xref_id": "R-HSA-877312",
+              "xref_name": "Regulation of IFNG signaling",
+              "xref_src_db": "Reactome"
+            },
+            {
+              "xref_id": "R-HSA-8854691",
+              "xref_name": "Interleukin-20 family signaling",
+              "xref_src_db": "Reactome"
+            },
+            {
+              "xref_id": "R-HSA-8939902",
+              "xref_name": "Regulation of RUNX2 expression and activity",
+              "xref_src_db": "Reactome"
+            },
+            {
+              "xref_id": "R-HSA-8984722",
+              "xref_name": "Interleukin-35 Signalling",
+              "xref_src_db": "Reactome"
+            },
+            {
+              "xref_id": "R-HSA-8985947",
+              "xref_name": "Interleukin-9 signaling",
+              "xref_src_db": "Reactome"
+            },
+            {
+              "xref_id": "R-HSA-9013508",
+              "xref_name": "NOTCH3 Intracellular Domain Regulates Transcription",
+              "xref_src_db": "Reactome"
+            },
+            {
+              "xref_id": "R-HSA-9020956",
+              "xref_name": "Interleukin-27 signaling",
+              "xref_src_db": "Reactome"
+            },
+            {
+              "xref_id": "R-HSA-9020958",
+              "xref_name": "Interleukin-21 signaling",
+              "xref_src_db": "Reactome"
+            },
+            {
+              "xref_id": "R-HSA-909733",
+              "xref_name": "Interferon alpha/beta signaling",
+              "xref_src_db": "Reactome"
+            },
+            {
+              "xref_id": "R-HSA-912694",
+              "xref_name": "Regulation of IFNA/IFNB signaling",
+              "xref_src_db": "Reactome"
+            },
+            {
+              "xref_id": "R-HSA-9670439",
+              "xref_name": "Signaling by phosphorylated juxtamembrane, extracellular and kinase domain KIT mutants",
+              "xref_src_db": "Reactome"
+            },
+            {
+              "xref_id": "R-HSA-9673767",
+              "xref_name": "Signaling by PDGFRA transmembrane, juxtamembrane and kinase domain mutants",
+              "xref_src_db": "Reactome"
+            },
+            {
+              "xref_id": "R-HSA-9673770",
+              "xref_name": "Signaling by PDGFRA extracellular domain mutants",
+              "xref_src_db": "Reactome"
+            },
+            {
+              "xref_id": "R-HSA-9674555",
+              "xref_name": "Signaling by CSF3 (G-CSF)",
+              "xref_src_db": "Reactome"
+            },
+            {
+              "xref_id": "R-HSA-9680350",
+              "xref_name": "Signaling by CSF1 (M-CSF) in myeloid cells",
+              "xref_src_db": "Reactome"
+            },
+            {
+              "xref_id": "R-HSA-9705462",
+              "xref_name": "Inactivation of CSF3 (G-CSF) signaling",
+              "xref_src_db": "Reactome"
+            },
+            {
+              "xref_id": "R-HSA-9705671",
+              "xref_name": "SARS-CoV-2 activates/modulates innate and adaptive immune responses",
+              "xref_src_db": "Reactome"
+            },
+            {
+              "xref_id": "R-HSA-9725370",
+              "xref_name": "Signaling by ALK fusions and activated point mutants",
+              "xref_src_db": "Reactome"
+            },
+            {
+              "xref_id": "R-HSA-982772",
+              "xref_name": "Growth hormone receptor signaling",
+              "xref_src_db": "Reactome"
+            },
+            {
+              "xref_id": "R-HSA-9833482",
+              "xref_name": "PKR-mediated signaling",
+              "xref_src_db": "Reactome"
+            },
+            {
+              "xref_id": "R-HSA-9860927",
+              "xref_name": "Turbulent (oscillatory, disturbed) flow shear stress activates signaling by PIEZO1 and integrins in endothelial cells",
+              "xref_src_db": "Reactome"
+            },
+            {
+              "xref_id": "A8K989",
+              "xref_name": "Signal transducer and activator of transcription 1-alpha/beta",
+              "xref_src_db": "UniProt"
+            },
+            {
+              "xref_id": "B2RCA0",
+              "xref_name": "Signal transducer and activator of transcription 1-alpha/beta",
+              "xref_src_db": "UniProt"
+            },
+            {
+              "xref_id": "D2KFR8",
+              "xref_name": "Signal transducer and activator of transcription 1-alpha/beta",
+              "xref_src_db": "UniProt"
+            },
+            {
+              "xref_id": "D3DPI7",
+              "xref_name": "Signal transducer and activator of transcription 1-alpha/beta",
+              "xref_src_db": "UniProt"
+            },
+            {
+              "xref_id": "P42224",
+              "xref_name": "Signal transducer and activator of transcription 1-alpha/beta",
+              "xref_src_db": "UniProt"
+            },
+            {
+              "xref_id": "Q53S88",
+              "xref_name": "Signal transducer and activator of transcription 1-alpha/beta",
+              "xref_src_db": "UniProt"
+            },
+            {
+              "xref_id": "Q53XW4",
+              "xref_name": "Signal transducer and activator of transcription 1-alpha/beta",
+              "xref_src_db": "UniProt"
+            },
+            {
+              "xref_id": "Q68D00",
+              "xref_name": "Signal transducer and activator of transcription 1-alpha/beta",
+              "xref_src_db": "UniProt"
+            },
+            {
+              "xref_id": "Q9UDL5",
+              "xref_name": "Signal transducer and activator of transcription 1-alpha/beta",
+              "xref_src_db": "UniProt"
+            }
+          ]
+        },
+        {
+          "accession": "Q96SW2",
+          "component_description": "Protein cereblon",
+          "component_id": 16927,
+          "component_type": "PROTEIN",
+          "relationship": "INTERACTING PROTEIN",
+          "target_component_synonyms": [
+            {
+              "component_synonym": "CRBN",
+              "syn_type": "GENE_SYMBOL"
+            },
+            {
+              "component_synonym": "Protein cereblon",
+              "syn_type": "UNIPROT"
+            }
+          ],
+          "target_component_xrefs": [
+            {
+              "xref_id": "Q96SW2",
+              "xref_name": null,
+              "xref_src_db": "AlphaFoldDB"
+            },
+            {
+              "xref_id": "Q96SW2",
+              "xref_name": null,
+              "xref_src_db": "ExpressionAtlas"
+            },
+            {
+              "xref_id": "GO:0005634",
+              "xref_name": "nucleus",
+              "xref_src_db": "GoComponent"
+            },
+            {
+              "xref_id": "GO:0005737",
+              "xref_name": "cytoplasm",
+              "xref_src_db": "GoComponent"
+            },
+            {
+              "xref_id": "GO:0005829",
+              "xref_name": "cytosol",
+              "xref_src_db": "GoComponent"
+            },
+            {
+              "xref_id": "GO:0016020",
+              "xref_name": "membrane",
+              "xref_src_db": "GoComponent"
+            },
+            {
+              "xref_id": "GO:0031464",
+              "xref_name": "Cul4A-RING E3 ubiquitin ligase complex",
+              "xref_src_db": "GoComponent"
+            },
+            {
+              "xref_id": "GO:0048471",
+              "xref_name": "perinuclear region of cytoplasm",
+              "xref_src_db": "GoComponent"
+            },
+            {
+              "xref_id": "GO:0005515",
+              "xref_name": "protein binding",
+              "xref_src_db": "GoFunction"
+            },
+            {
+              "xref_id": "GO:0044325",
+              "xref_name": "transmembrane transporter binding",
+              "xref_src_db": "GoFunction"
+            },
+            {
+              "xref_id": "GO:0046872",
+              "xref_name": "metal ion binding",
+              "xref_src_db": "GoFunction"
+            },
+            {
+              "xref_id": "GO:0030177",
+              "xref_name": "positive regulation of Wnt signaling pathway",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0031333",
+              "xref_name": "negative regulation of protein-containing complex assembly",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0031334",
+              "xref_name": "positive regulation of protein-containing complex assembly",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0034766",
+              "xref_name": "negative regulation of monoatomic ion transmembrane transport",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0035641",
+              "xref_name": "locomotory exploration behavior",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0043161",
+              "xref_name": "proteasome-mediated ubiquitin-dependent protein catabolic process",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "HGNC:30185",
+              "xref_name": "CRBN",
+              "xref_src_db": "HGNC"
+            },
+            {
+              "xref_id": "Q96SW2",
+              "xref_name": null,
+              "xref_src_db": "IntAct"
+            },
+            {
+              "xref_id": "IPR003111",
+              "xref_name": "Lon_prtase_N",
+              "xref_src_db": "InterPro"
+            },
+            {
+              "xref_id": "IPR004910",
+              "xref_name": "Yippee/Mis18/Cereblon",
+              "xref_src_db": "InterPro"
+            },
+            {
+              "xref_id": "IPR015947",
+              "xref_name": "PUA-like_sf",
+              "xref_src_db": "InterPro"
+            },
+            {
+              "xref_id": "IPR034750",
+              "xref_name": "CULT",
+              "xref_src_db": "InterPro"
+            },
+            {
+              "xref_id": "IPR046336",
+              "xref_name": "Lon_prtase_N_sf",
+              "xref_src_db": "InterPro"
+            },
+            {
+              "xref_id": "PTHR14255",
+              "xref_name": "CEREBLON",
+              "xref_src_db": "PANTHER"
+            },
+            {
+              "xref_id": "PTHR14255:SF4",
+              "xref_name": "PROTEIN CEREBLON",
+              "xref_src_db": "PANTHER"
+            },
+            {
+              "xref_id": "4M91",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "4TZ4",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "5FQD",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "5HXB",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "5V3O",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "6BN7",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "6BN8",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "6BN9",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "6BNB",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "6BOY",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "6H0F",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "6H0G",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "6UML",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "6XK9",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "7BQU",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "7BQV",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "7LPS",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "7U8F",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "8CVP",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "8D7U",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "8D7V",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "8D7W",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "8D7X",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "8D7Y",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "8D7Z",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "8D80",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "8D81",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "8DEY",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "8G66",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "8OIZ",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "8OJH",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "8RQ1",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "8RQ8",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "8RQ9",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "8RQA",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "8RQC",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "8TNP",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "8TNQ",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "8TNR",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "8TZX",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "8U15",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "8U16",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "8U17",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "8UH6",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "9CUO",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "9D0W",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "9D0X",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "9DJT",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "9DJX",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "9DOM",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "9DQD",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "9FJX",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "9GAO",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "9ODR",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "9ODS",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "4M91",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "4TZ4",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "5FQD",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "5HXB",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "5V3O",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "6BN7",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "6BN8",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "6BN9",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "6BNB",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "6BOY",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "6H0F",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "6H0G",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "6UML",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "6XK9",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "7BQU",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "7BQV",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "7LPS",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "7U8F",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "8DEY",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "8G66",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "8OIZ",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "8OJH",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "8RQ1",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "8RQ8",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "8RQ9",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "8RQA",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "8RQC",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "8TZX",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "8U15",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "8U16",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "8U17",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "9CUO",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "9DJT",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "9DJX",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "9DOM",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "9FJX",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "9GAO",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "9ODR",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "9ODS",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "PF02190",
+              "xref_name": "LON_substr_bdg",
+              "xref_src_db": "Pfam"
+            },
+            {
+              "xref_id": "PF03226",
+              "xref_name": "Yippee-Mis18",
+              "xref_src_db": "Pfam"
+            },
+            {
+              "xref_id": "PA134926851",
+              "xref_name": "cereblon",
+              "xref_src_db": "PharmGKB"
+            },
+            {
+              "xref_id": "Q96SW2",
+              "xref_name": null,
+              "xref_src_db": "Pharos"
+            },
+            {
+              "xref_id": "R-HSA-9679191",
+              "xref_name": "Potential therapeutics for SARS",
+              "xref_src_db": "Reactome"
+            },
+            {
+              "xref_id": "B2R6H4",
+              "xref_name": "Protein cereblon",
+              "xref_src_db": "UniProt"
+            },
+            {
+              "xref_id": "C9IZA9",
+              "xref_name": "Protein cereblon",
+              "xref_src_db": "UniProt"
+            },
+            {
+              "xref_id": "C9JAH6",
+              "xref_name": "Protein cereblon",
+              "xref_src_db": "UniProt"
+            },
+            {
+              "xref_id": "Q6AI62",
+              "xref_name": "Protein cereblon",
+              "xref_src_db": "UniProt"
+            },
+            {
+              "xref_id": "Q6NVZ0",
+              "xref_name": "Protein cereblon",
+              "xref_src_db": "UniProt"
+            },
+            {
+              "xref_id": "Q96SW2",
+              "xref_name": "Protein cereblon",
+              "xref_src_db": "UniProt"
+            },
+            {
+              "xref_id": "Q9UHW4",
+              "xref_name": "Protein cereblon",
+              "xref_src_db": "UniProt"
+            }
+          ]
+        }
+      ],
+      "target_type": "PROTEIN-PROTEIN INTERACTION",
+      "tax_id": 9606
+    },
+    {
+      "cross_references": [],
+      "organism": "Homo sapiens",
+      "pref_name": "JAK1/STAT1",
+      "species_group_flag": false,
+      "target_chembl_id": "CHEMBL5291972",
+      "target_components": [
+        {
+          "accession": "P23458",
+          "component_description": "Tyrosine-protein kinase JAK1",
+          "component_id": 1164,
+          "component_type": "PROTEIN",
+          "relationship": "PROTEIN SUBUNIT",
+          "target_component_synonyms": [
+            {
+              "component_synonym": "2.7.10.2",
+              "syn_type": "EC_NUMBER"
+            },
+            {
+              "component_synonym": "JAK-1",
+              "syn_type": "UNIPROT"
+            },
+            {
+              "component_synonym": "JAK1",
+              "syn_type": "GENE_SYMBOL"
+            },
+            {
+              "component_synonym": "JAK1A",
+              "syn_type": "GENE_SYMBOL_OTHER"
+            },
+            {
+              "component_synonym": "JAK1B",
+              "syn_type": "GENE_SYMBOL_OTHER"
+            },
+            {
+              "component_synonym": "Janus kinase 1",
+              "syn_type": "UNIPROT"
+            },
+            {
+              "component_synonym": "Tyrosine-protein kinase JAK1",
+              "syn_type": "UNIPROT"
+            }
+          ],
+          "target_component_xrefs": [
+            {
+              "xref_id": "P23458",
+              "xref_name": null,
+              "xref_src_db": "AlphaFoldDB"
+            },
+            {
+              "xref_id": "P23458",
+              "xref_name": null,
+              "xref_src_db": "ExpressionAtlas"
+            },
+            {
+              "xref_id": "GO:0005634",
+              "xref_name": "nucleus",
+              "xref_src_db": "GoComponent"
+            },
+            {
+              "xref_id": "GO:0005737",
+              "xref_name": "cytoplasm",
+              "xref_src_db": "GoComponent"
+            },
+            {
+              "xref_id": "GO:0005768",
+              "xref_name": "endosome",
+              "xref_src_db": "GoComponent"
+            },
+            {
+              "xref_id": "GO:0005829",
+              "xref_name": "cytosol",
+              "xref_src_db": "GoComponent"
+            },
+            {
+              "xref_id": "GO:0005856",
+              "xref_name": "cytoskeleton",
+              "xref_src_db": "GoComponent"
+            },
+            {
+              "xref_id": "GO:0005886",
+              "xref_name": "plasma membrane",
+              "xref_src_db": "GoComponent"
+            },
+            {
+              "xref_id": "GO:0005925",
+              "xref_name": "focal adhesion",
+              "xref_src_db": "GoComponent"
+            },
+            {
+              "xref_id": "GO:0009898",
+              "xref_name": "cytoplasmic side of plasma membrane",
+              "xref_src_db": "GoComponent"
+            },
+            {
+              "xref_id": "GO:0016020",
+              "xref_name": "membrane",
+              "xref_src_db": "GoComponent"
+            },
+            {
+              "xref_id": "GO:0031234",
+              "xref_name": "extrinsic component of cytoplasmic side of plasma membrane",
+              "xref_src_db": "GoComponent"
+            },
+            {
+              "xref_id": "GO:0005131",
+              "xref_name": "growth hormone receptor binding",
+              "xref_src_db": "GoFunction"
+            },
+            {
+              "xref_id": "GO:0005515",
+              "xref_name": "protein binding",
+              "xref_src_db": "GoFunction"
+            },
+            {
+              "xref_id": "GO:0005524",
+              "xref_name": "ATP binding",
+              "xref_src_db": "GoFunction"
+            },
+            {
+              "xref_id": "GO:0019903",
+              "xref_name": "protein phosphatase binding",
+              "xref_src_db": "GoFunction"
+            },
+            {
+              "xref_id": "GO:0031625",
+              "xref_name": "ubiquitin protein ligase binding",
+              "xref_src_db": "GoFunction"
+            },
+            {
+              "xref_id": "GO:0031730",
+              "xref_name": "CCR5 chemokine receptor binding",
+              "xref_src_db": "GoFunction"
+            },
+            {
+              "xref_id": "GO:0046872",
+              "xref_name": "metal ion binding",
+              "xref_src_db": "GoFunction"
+            },
+            {
+              "xref_id": "GO:0006468",
+              "xref_name": "protein phosphorylation",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0007259",
+              "xref_name": "cell surface receptor signaling pathway via JAK-STAT",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0019221",
+              "xref_name": "cytokine-mediated signaling pathway",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0030154",
+              "xref_name": "cell differentiation",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0030155",
+              "xref_name": "regulation of cell adhesion",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0034112",
+              "xref_name": "positive regulation of homotypic cell-cell adhesion",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0035556",
+              "xref_name": "intracellular signal transduction",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0035723",
+              "xref_name": "interleukin-15-mediated signaling pathway",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0035771",
+              "xref_name": "interleukin-4-mediated signaling pathway",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0038110",
+              "xref_name": "interleukin-2-mediated signaling pathway",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0038111",
+              "xref_name": "interleukin-7-mediated signaling pathway",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0038113",
+              "xref_name": "interleukin-9-mediated signaling pathway",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0038154",
+              "xref_name": "interleukin-11-mediated signaling pathway",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0038196",
+              "xref_name": "type III interferon-mediated signaling pathway",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0046677",
+              "xref_name": "response to antibiotic",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0051239",
+              "xref_name": "regulation of multicellular organismal process",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0060333",
+              "xref_name": "type II interferon-mediated signaling pathway",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0060337",
+              "xref_name": "type I interferon-mediated signaling pathway",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0060397",
+              "xref_name": "growth hormone receptor signaling pathway via JAK-STAT",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0070102",
+              "xref_name": "interleukin-6-mediated signaling pathway",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0072540",
+              "xref_name": "T-helper 17 cell lineage commitment",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0140105",
+              "xref_name": "interleukin-10-mediated signaling pathway",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0150105",
+              "xref_name": "protein localization to cell-cell junction",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:1900182",
+              "xref_name": "positive regulation of protein localization to nucleus",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:1903672",
+              "xref_name": "positive regulation of sprouting angiogenesis",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "HGNC:6190",
+              "xref_name": "JAK1",
+              "xref_src_db": "HGNC"
+            },
+            {
+              "xref_id": "P23458",
+              "xref_name": null,
+              "xref_src_db": "IntAct"
+            },
+            {
+              "xref_id": "IPR000299",
+              "xref_name": "FERM_domain",
+              "xref_src_db": "InterPro"
+            },
+            {
+              "xref_id": "IPR000719",
+              "xref_name": "Prot_kinase_dom",
+              "xref_src_db": "InterPro"
+            },
+            {
+              "xref_id": "IPR000980",
+              "xref_name": "SH2",
+              "xref_src_db": "InterPro"
+            },
+            {
+              "xref_id": "IPR001245",
+              "xref_name": "Ser-Thr/Tyr_kinase_cat_dom",
+              "xref_src_db": "InterPro"
+            },
+            {
+              "xref_id": "IPR008266",
+              "xref_name": "Tyr_kinase_AS",
+              "xref_src_db": "InterPro"
+            },
+            {
+              "xref_id": "IPR011009",
+              "xref_name": "Kinase-like_dom_sf",
+              "xref_src_db": "InterPro"
+            },
+            {
+              "xref_id": "IPR016251",
+              "xref_name": "Tyr_kinase_non-rcpt_Jak/Tyk2",
+              "xref_src_db": "InterPro"
+            },
+            {
+              "xref_id": "IPR017441",
+              "xref_name": "Protein_kinase_ATP_BS",
+              "xref_src_db": "InterPro"
+            },
+            {
+              "xref_id": "IPR019748",
+              "xref_name": "FERM_central",
+              "xref_src_db": "InterPro"
+            },
+            {
+              "xref_id": "IPR019749",
+              "xref_name": "Band_41_domain",
+              "xref_src_db": "InterPro"
+            },
+            {
+              "xref_id": "IPR020635",
+              "xref_name": "Tyr_kinase_cat_dom",
+              "xref_src_db": "InterPro"
+            },
+            {
+              "xref_id": "IPR020776",
+              "xref_name": "Tyr_kinase_non-rcpt_Jak1",
+              "xref_src_db": "InterPro"
+            },
+            {
+              "xref_id": "IPR035963",
+              "xref_name": "FERM_2",
+              "xref_src_db": "InterPro"
+            },
+            {
+              "xref_id": "IPR036860",
+              "xref_name": "SH2_dom_sf",
+              "xref_src_db": "InterPro"
+            },
+            {
+              "xref_id": "IPR041046",
+              "xref_name": "FERM_F2",
+              "xref_src_db": "InterPro"
+            },
+            {
+              "xref_id": "IPR041155",
+              "xref_name": "FERM_F1",
+              "xref_src_db": "InterPro"
+            },
+            {
+              "xref_id": "IPR041381",
+              "xref_name": "JAK1-3/TYK2_PHL_dom",
+              "xref_src_db": "InterPro"
+            },
+            {
+              "xref_id": "IPR051286",
+              "xref_name": "JAK",
+              "xref_src_db": "InterPro"
+            },
+            {
+              "xref_id": "PTHR45807",
+              "xref_name": "TYROSINE-PROTEIN KINASE HOPSCOTCH",
+              "xref_src_db": "PANTHER"
+            },
+            {
+              "xref_id": "PTHR45807:SF5",
+              "xref_name": "TYROSINE-PROTEIN KINASE JAK1",
+              "xref_src_db": "PANTHER"
+            },
+            {
+              "xref_id": "3EYG",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "3EYH",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "4E4L",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "4E4N",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "4E5W",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "4EHZ",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "4EI4",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "4FK6",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "4GS0",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "4I5C",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "4IVB",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "4IVC",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "4IVD",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "4K6Z",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "4K77",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "4L00",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "4L01",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "5E1E",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "5HX8",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "5IXD",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "5IXI",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "5KHW",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "5KHX",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "5L04",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "5WO4",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "6AAH",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "6BBU",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "6C7Y",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "6DBN",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "6ELR",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "6GGH",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "6HZU",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "6N77",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "6N78",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "6N79",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "6N7A",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "6N7B",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "6N7C",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "6N7D",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "6RSB",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "6RSC",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "6RSD",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "6RSE",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "6RSH",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "6SM8",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "6SMB",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "6TPE",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "6TPF",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "6W8L",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "8EXJ",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "8S85",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "3EYG",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "3EYH",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "4E4L",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "4E4N",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "4E5W",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "4EHZ",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "4EI4",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "4FK6",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "4GS0",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "4I5C",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "4IVB",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "4IVC",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "4IVD",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "4K6Z",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "4K77",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "4L00",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "4L01",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "5E1E",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "5HX8",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "5IXD",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "5IXI",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "5KHW",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "5KHX",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "5L04",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "5WO4",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "6AAH",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "6BBU",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "6C7Y",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "6DBN",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "6ELR",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "6GGH",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "6HZU",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "6N77",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "6N78",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "6N79",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "6N7A",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "6N7B",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "6N7C",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "6N7D",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "6RSB",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "6RSC",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "6RSD",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "6RSE",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "6RSH",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "6SM8",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "6SMB",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "6TPE",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "6TPF",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "6W8L",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "8EXJ",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "8S85",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "PF07714",
+              "xref_name": "PK_Tyr_Ser-Thr",
+              "xref_src_db": "Pfam"
+            },
+            {
+              "xref_id": "PF17887",
+              "xref_name": "Jak1_Phl",
+              "xref_src_db": "Pfam"
+            },
+            {
+              "xref_id": "PF18377",
+              "xref_name": "FERM_F2",
+              "xref_src_db": "Pfam"
+            },
+            {
+              "xref_id": "PF18379",
+              "xref_name": "FERM_F1",
+              "xref_src_db": "Pfam"
+            },
+            {
+              "xref_id": "PF21990",
+              "xref_name": "SH2_1",
+              "xref_src_db": "Pfam"
+            },
+            {
+              "xref_id": "PA29988",
+              "xref_name": "Janus kinase 1",
+              "xref_src_db": "PharmGKB"
+            },
+            {
+              "xref_id": "P23458",
+              "xref_name": null,
+              "xref_src_db": "Pharos"
+            },
+            {
+              "xref_id": "R-HSA-1059683",
+              "xref_name": "Interleukin-6 signaling",
+              "xref_src_db": "Reactome"
+            },
+            {
+              "xref_id": "R-HSA-110056",
+              "xref_name": "MAPK3 (ERK1) activation",
+              "xref_src_db": "Reactome"
+            },
+            {
+              "xref_id": "R-HSA-112411",
+              "xref_name": "MAPK1 (ERK2) activation",
+              "xref_src_db": "Reactome"
+            },
+            {
+              "xref_id": "R-HSA-1169408",
+              "xref_name": "ISG15 antiviral mechanism",
+              "xref_src_db": "Reactome"
+            },
+            {
+              "xref_id": "R-HSA-1266695",
+              "xref_name": "Interleukin-7 signaling",
+              "xref_src_db": "Reactome"
+            },
+            {
+              "xref_id": "R-HSA-449836",
+              "xref_name": "Other interleukin signaling",
+              "xref_src_db": "Reactome"
+            },
+            {
+              "xref_id": "R-HSA-5673001",
+              "xref_name": "RAF/MAP kinase cascade",
+              "xref_src_db": "Reactome"
+            },
+            {
+              "xref_id": "R-HSA-6783783",
+              "xref_name": "Interleukin-10 signaling",
+              "xref_src_db": "Reactome"
+            },
+            {
+              "xref_id": "R-HSA-6785807",
+              "xref_name": "Interleukin-4 and Interleukin-13 signaling",
+              "xref_src_db": "Reactome"
+            },
+            {
+              "xref_id": "R-HSA-6788467",
+              "xref_name": "IL-6-type cytokine receptor ligand interactions",
+              "xref_src_db": "Reactome"
+            },
+            {
+              "xref_id": "R-HSA-877300",
+              "xref_name": "Interferon gamma signaling",
+              "xref_src_db": "Reactome"
+            },
+            {
+              "xref_id": "R-HSA-877312",
+              "xref_name": "Regulation of IFNG signaling",
+              "xref_src_db": "Reactome"
+            },
+            {
+              "xref_id": "R-HSA-8854691",
+              "xref_name": "Interleukin-20 family signaling",
+              "xref_src_db": "Reactome"
+            },
+            {
+              "xref_id": "R-HSA-8983432",
+              "xref_name": "Interleukin-15 signaling",
+              "xref_src_db": "Reactome"
+            },
+            {
+              "xref_id": "R-HSA-8984722",
+              "xref_name": "Interleukin-35 Signalling",
+              "xref_src_db": "Reactome"
+            },
+            {
+              "xref_id": "R-HSA-8985947",
+              "xref_name": "Interleukin-9 signaling",
+              "xref_src_db": "Reactome"
+            },
+            {
+              "xref_id": "R-HSA-9020558",
+              "xref_name": "Interleukin-2 signaling",
+              "xref_src_db": "Reactome"
+            },
+            {
+              "xref_id": "R-HSA-9020591",
+              "xref_name": "Interleukin-12 signaling",
+              "xref_src_db": "Reactome"
+            },
+            {
+              "xref_id": "R-HSA-9020956",
+              "xref_name": "Interleukin-27 signaling",
+              "xref_src_db": "Reactome"
+            },
+            {
+              "xref_id": "R-HSA-9020958",
+              "xref_name": "Interleukin-21 signaling",
+              "xref_src_db": "Reactome"
+            },
+            {
+              "xref_id": "R-HSA-909733",
+              "xref_name": "Interferon alpha/beta signaling",
+              "xref_src_db": "Reactome"
+            },
+            {
+              "xref_id": "R-HSA-912526",
+              "xref_name": "Interleukin receptor SHC signaling",
+              "xref_src_db": "Reactome"
+            },
+            {
+              "xref_id": "R-HSA-912694",
+              "xref_name": "Regulation of IFNA/IFNB signaling",
+              "xref_src_db": "Reactome"
+            },
+            {
+              "xref_id": "R-HSA-9674555",
+              "xref_name": "Signaling by CSF3 (G-CSF)",
+              "xref_src_db": "Reactome"
+            },
+            {
+              "xref_id": "R-HSA-9679191",
+              "xref_name": "Potential therapeutics for SARS",
+              "xref_src_db": "Reactome"
+            },
+            {
+              "xref_id": "R-HSA-9705462",
+              "xref_name": "Inactivation of CSF3 (G-CSF) signaling",
+              "xref_src_db": "Reactome"
+            },
+            {
+              "xref_id": "R-HSA-9705671",
+              "xref_name": "SARS-CoV-2 activates/modulates innate and adaptive immune responses",
+              "xref_src_db": "Reactome"
+            },
+            {
+              "xref_id": "R-HSA-9732724",
+              "xref_name": "IFNG signaling activates MAPKs",
+              "xref_src_db": "Reactome"
+            },
+            {
+              "xref_id": "R-HSA-9833109",
+              "xref_name": "Evasion by RSV of host interferon responses",
+              "xref_src_db": "Reactome"
+            },
+            {
+              "xref_id": "P23458",
+              "xref_name": "Tyrosine-protein kinase JAK1",
+              "xref_src_db": "UniProt"
+            },
+            {
+              "xref_id": "Q59GQ2",
+              "xref_name": "Tyrosine-protein kinase JAK1",
+              "xref_src_db": "UniProt"
+            },
+            {
+              "xref_id": "Q9UD26",
+              "xref_name": "Tyrosine-protein kinase JAK1",
+              "xref_src_db": "UniProt"
+            }
+          ]
+        },
+        {
+          "accession": "P42224",
+          "component_description": "Signal transducer and activator of transcription 1-alpha/beta",
+          "component_id": 4652,
+          "component_type": "PROTEIN",
+          "relationship": "PROTEIN SUBUNIT",
+          "target_component_synonyms": [
+            {
+              "component_synonym": "Signal transducer and activator of transcription 1-alpha/beta",
+              "syn_type": "UNIPROT"
+            },
+            {
+              "component_synonym": "STAT1",
+              "syn_type": "GENE_SYMBOL"
+            },
+            {
+              "component_synonym": "Transcription factor ISGF-3 components p91/p84",
+              "syn_type": "UNIPROT"
+            }
+          ],
+          "target_component_xrefs": [
+            {
+              "xref_id": "P42224",
+              "xref_name": null,
+              "xref_src_db": "AlphaFoldDB"
+            },
+            {
+              "xref_id": "P42224",
+              "xref_name": null,
+              "xref_src_db": "ExpressionAtlas"
+            },
+            {
+              "xref_id": "GO:0000785",
+              "xref_name": "chromatin",
+              "xref_src_db": "GoComponent"
+            },
+            {
+              "xref_id": "GO:0005634",
+              "xref_name": "nucleus",
+              "xref_src_db": "GoComponent"
+            },
+            {
+              "xref_id": "GO:0005654",
+              "xref_name": "nucleoplasm",
+              "xref_src_db": "GoComponent"
+            },
+            {
+              "xref_id": "GO:0005730",
+              "xref_name": "nucleolus",
+              "xref_src_db": "GoComponent"
+            },
+            {
+              "xref_id": "GO:0005737",
+              "xref_name": "cytoplasm",
+              "xref_src_db": "GoComponent"
+            },
+            {
+              "xref_id": "GO:0005829",
+              "xref_name": "cytosol",
+              "xref_src_db": "GoComponent"
+            },
+            {
+              "xref_id": "GO:0030424",
+              "xref_name": "axon",
+              "xref_src_db": "GoComponent"
+            },
+            {
+              "xref_id": "GO:0030425",
+              "xref_name": "dendrite",
+              "xref_src_db": "GoComponent"
+            },
+            {
+              "xref_id": "GO:0032991",
+              "xref_name": "protein-containing complex",
+              "xref_src_db": "GoComponent"
+            },
+            {
+              "xref_id": "GO:0048471",
+              "xref_name": "perinuclear region of cytoplasm",
+              "xref_src_db": "GoComponent"
+            },
+            {
+              "xref_id": "GO:0070721",
+              "xref_name": "ISGF3 complex",
+              "xref_src_db": "GoComponent"
+            },
+            {
+              "xref_id": "GO:0090575",
+              "xref_name": "RNA polymerase II transcription regulator complex",
+              "xref_src_db": "GoComponent"
+            },
+            {
+              "xref_id": "GO:0000977",
+              "xref_name": "RNA polymerase II transcription regulatory region sequence-specific DNA binding",
+              "xref_src_db": "GoFunction"
+            },
+            {
+              "xref_id": "GO:0000978",
+              "xref_name": "RNA polymerase II cis-regulatory region sequence-specific DNA binding",
+              "xref_src_db": "GoFunction"
+            },
+            {
+              "xref_id": "GO:0000979",
+              "xref_name": "RNA polymerase II core promoter sequence-specific DNA binding",
+              "xref_src_db": "GoFunction"
+            },
+            {
+              "xref_id": "GO:0001222",
+              "xref_name": "transcription corepressor binding",
+              "xref_src_db": "GoFunction"
+            },
+            {
+              "xref_id": "GO:0001223",
+              "xref_name": "transcription coactivator binding",
+              "xref_src_db": "GoFunction"
+            },
+            {
+              "xref_id": "GO:0003677",
+              "xref_name": "DNA binding",
+              "xref_src_db": "GoFunction"
+            },
+            {
+              "xref_id": "GO:0003690",
+              "xref_name": "double-stranded DNA binding",
+              "xref_src_db": "GoFunction"
+            },
+            {
+              "xref_id": "GO:0005164",
+              "xref_name": "tumor necrosis factor receptor binding",
+              "xref_src_db": "GoFunction"
+            },
+            {
+              "xref_id": "GO:0005515",
+              "xref_name": "protein binding",
+              "xref_src_db": "GoFunction"
+            },
+            {
+              "xref_id": "GO:0019899",
+              "xref_name": "enzyme binding",
+              "xref_src_db": "GoFunction"
+            },
+            {
+              "xref_id": "GO:0031730",
+              "xref_name": "CCR5 chemokine receptor binding",
+              "xref_src_db": "GoFunction"
+            },
+            {
+              "xref_id": "GO:0035035",
+              "xref_name": "histone acetyltransferase binding",
+              "xref_src_db": "GoFunction"
+            },
+            {
+              "xref_id": "GO:0042393",
+              "xref_name": "histone binding",
+              "xref_src_db": "GoFunction"
+            },
+            {
+              "xref_id": "GO:0042802",
+              "xref_name": "identical protein binding",
+              "xref_src_db": "GoFunction"
+            },
+            {
+              "xref_id": "GO:0042803",
+              "xref_name": "protein homodimerization activity",
+              "xref_src_db": "GoFunction"
+            },
+            {
+              "xref_id": "GO:0043565",
+              "xref_name": "sequence-specific DNA binding",
+              "xref_src_db": "GoFunction"
+            },
+            {
+              "xref_id": "GO:0044389",
+              "xref_name": "ubiquitin-like protein ligase binding",
+              "xref_src_db": "GoFunction"
+            },
+            {
+              "xref_id": "GO:0045296",
+              "xref_name": "cadherin binding",
+              "xref_src_db": "GoFunction"
+            },
+            {
+              "xref_id": "GO:0051721",
+              "xref_name": "protein phosphatase 2A binding",
+              "xref_src_db": "GoFunction"
+            },
+            {
+              "xref_id": "GO:1990841",
+              "xref_name": "promoter-specific chromatin binding",
+              "xref_src_db": "GoFunction"
+            },
+            {
+              "xref_id": "GO:0000122",
+              "xref_name": "negative regulation of transcription by RNA polymerase II",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0001937",
+              "xref_name": "negative regulation of endothelial cell proliferation",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0002053",
+              "xref_name": "positive regulation of mesenchymal cell proliferation",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0002230",
+              "xref_name": "positive regulation of defense response to virus by host",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0003340",
+              "xref_name": "negative regulation of mesenchymal to epithelial transition involved in metanephros morphogenesis",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0007165",
+              "xref_name": "signal transduction",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0007259",
+              "xref_name": "cell surface receptor signaling pathway via JAK-STAT",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0008015",
+              "xref_name": "blood circulation",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0008284",
+              "xref_name": "positive regulation of cell population proliferation",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0016525",
+              "xref_name": "negative regulation of angiogenesis",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0019221",
+              "xref_name": "cytokine-mediated signaling pathway",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0032727",
+              "xref_name": "positive regulation of interferon-alpha production",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0032869",
+              "xref_name": "cellular response to insulin stimulus",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0033209",
+              "xref_name": "tumor necrosis factor-mediated signaling pathway",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0038111",
+              "xref_name": "interleukin-7-mediated signaling pathway",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0038113",
+              "xref_name": "interleukin-9-mediated signaling pathway",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0042127",
+              "xref_name": "regulation of cell population proliferation",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0042542",
+              "xref_name": "response to hydrogen peroxide",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0042981",
+              "xref_name": "regulation of apoptotic process",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0043124",
+              "xref_name": "negative regulation of canonical NF-kappaB signal transduction",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0043542",
+              "xref_name": "endothelial cell migration",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0045648",
+              "xref_name": "positive regulation of erythrocyte differentiation",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0045893",
+              "xref_name": "positive regulation of DNA-templated transcription",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0045944",
+              "xref_name": "positive regulation of transcription by RNA polymerase II",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0046725",
+              "xref_name": "negative regulation by virus of viral protein levels in host cell",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0048661",
+              "xref_name": "positive regulation of smooth muscle cell proliferation",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0060333",
+              "xref_name": "type II interferon-mediated signaling pathway",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0060337",
+              "xref_name": "type I interferon-mediated signaling pathway",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0061326",
+              "xref_name": "renal tubule development",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0070106",
+              "xref_name": "interleukin-27-mediated signaling pathway",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0071407",
+              "xref_name": "cellular response to organic cyclic compound",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0072136",
+              "xref_name": "metanephric mesenchymal cell proliferation involved in metanephros development",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0072162",
+              "xref_name": "metanephric mesenchymal cell differentiation",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0072308",
+              "xref_name": "negative regulation of metanephric nephron tubule epithelial cell differentiation",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "HGNC:11362",
+              "xref_name": "STAT1",
+              "xref_src_db": "HGNC"
+            },
+            {
+              "xref_id": "P42224",
+              "xref_name": null,
+              "xref_src_db": "IntAct"
+            },
+            {
+              "xref_id": "IPR000980",
+              "xref_name": "SH2",
+              "xref_src_db": "InterPro"
+            },
+            {
+              "xref_id": "IPR001217",
+              "xref_name": "STAT",
+              "xref_src_db": "InterPro"
+            },
+            {
+              "xref_id": "IPR008967",
+              "xref_name": "p53-like_TF_DNA-bd_sf",
+              "xref_src_db": "InterPro"
+            },
+            {
+              "xref_id": "IPR012345",
+              "xref_name": "STAT_TF_DNA-bd_N",
+              "xref_src_db": "InterPro"
+            },
+            {
+              "xref_id": "IPR013799",
+              "xref_name": "STAT_TF_prot_interaction",
+              "xref_src_db": "InterPro"
+            },
+            {
+              "xref_id": "IPR013800",
+              "xref_name": "STAT_TF_alpha",
+              "xref_src_db": "InterPro"
+            },
+            {
+              "xref_id": "IPR013801",
+              "xref_name": "STAT_TF_DNA-bd",
+              "xref_src_db": "InterPro"
+            },
+            {
+              "xref_id": "IPR015988",
+              "xref_name": "STAT_TF_CC",
+              "xref_src_db": "InterPro"
+            },
+            {
+              "xref_id": "IPR022752",
+              "xref_name": "STAT1_TAZ2-bd_C",
+              "xref_src_db": "InterPro"
+            },
+            {
+              "xref_id": "IPR035859",
+              "xref_name": "STAT1_SH2",
+              "xref_src_db": "InterPro"
+            },
+            {
+              "xref_id": "IPR036535",
+              "xref_name": "STAT_N_sf",
+              "xref_src_db": "InterPro"
+            },
+            {
+              "xref_id": "IPR036860",
+              "xref_name": "SH2_dom_sf",
+              "xref_src_db": "InterPro"
+            },
+            {
+              "xref_id": "IPR038295",
+              "xref_name": "STAT1_C_sf",
+              "xref_src_db": "InterPro"
+            },
+            {
+              "xref_id": "IPR048988",
+              "xref_name": "STAT_linker",
+              "xref_src_db": "InterPro"
+            },
+            {
+              "xref_id": "PTHR11801",
+              "xref_name": "SIGNAL TRANSDUCER AND ACTIVATOR OF TRANSCRIPTION",
+              "xref_src_db": "PANTHER"
+            },
+            {
+              "xref_id": "1BF5",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "1YVL",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "2KA6",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "3WWT",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "7NUF",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "8D3F",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "8YYU",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "8YYV",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "1BF5",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "1YVL",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "3WWT",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "7NUF",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "8D3F",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "PF00017",
+              "xref_name": "SH2",
+              "xref_src_db": "Pfam"
+            },
+            {
+              "xref_id": "PF01017",
+              "xref_name": "STAT_alpha",
+              "xref_src_db": "Pfam"
+            },
+            {
+              "xref_id": "PF02864",
+              "xref_name": "STAT_bind",
+              "xref_src_db": "Pfam"
+            },
+            {
+              "xref_id": "PF02865",
+              "xref_name": "STAT_int",
+              "xref_src_db": "Pfam"
+            },
+            {
+              "xref_id": "PF12162",
+              "xref_name": "STAT1_TAZ2bind",
+              "xref_src_db": "Pfam"
+            },
+            {
+              "xref_id": "PF21354",
+              "xref_name": "STAT_linker",
+              "xref_src_db": "Pfam"
+            },
+            {
+              "xref_id": "PA36183",
+              "xref_name": "signal transducer and activator of transcription 1",
+              "xref_src_db": "PharmGKB"
+            },
+            {
+              "xref_id": "P42224",
+              "xref_name": null,
+              "xref_src_db": "Pharos"
+            },
+            {
+              "xref_id": "R-HSA-1059683",
+              "xref_name": "Interleukin-6 signaling",
+              "xref_src_db": "Reactome"
+            },
+            {
+              "xref_id": "R-HSA-1169408",
+              "xref_name": "ISG15 antiviral mechanism",
+              "xref_src_db": "Reactome"
+            },
+            {
+              "xref_id": "R-HSA-1433557",
+              "xref_name": "Signaling by SCF-KIT",
+              "xref_src_db": "Reactome"
+            },
+            {
+              "xref_id": "R-HSA-1839117",
+              "xref_name": "Signaling by cytosolic FGFR1 fusion mutants",
+              "xref_src_db": "Reactome"
+            },
+            {
+              "xref_id": "R-HSA-186763",
+              "xref_name": "Downstream signal transduction",
+              "xref_src_db": "Reactome"
+            },
+            {
+              "xref_id": "R-HSA-2173795",
+              "xref_name": "Downregulation of SMAD2/3:SMAD4 transcriptional activity",
+              "xref_src_db": "Reactome"
+            },
+            {
+              "xref_id": "R-HSA-6785807",
+              "xref_name": "Interleukin-4 and Interleukin-13 signaling",
+              "xref_src_db": "Reactome"
+            },
+            {
+              "xref_id": "R-HSA-877300",
+              "xref_name": "Interferon gamma signaling",
+              "xref_src_db": "Reactome"
+            },
+            {
+              "xref_id": "R-HSA-877312",
+              "xref_name": "Regulation of IFNG signaling",
+              "xref_src_db": "Reactome"
+            },
+            {
+              "xref_id": "R-HSA-8854691",
+              "xref_name": "Interleukin-20 family signaling",
+              "xref_src_db": "Reactome"
+            },
+            {
+              "xref_id": "R-HSA-8939902",
+              "xref_name": "Regulation of RUNX2 expression and activity",
+              "xref_src_db": "Reactome"
+            },
+            {
+              "xref_id": "R-HSA-8984722",
+              "xref_name": "Interleukin-35 Signalling",
+              "xref_src_db": "Reactome"
+            },
+            {
+              "xref_id": "R-HSA-8985947",
+              "xref_name": "Interleukin-9 signaling",
+              "xref_src_db": "Reactome"
+            },
+            {
+              "xref_id": "R-HSA-9013508",
+              "xref_name": "NOTCH3 Intracellular Domain Regulates Transcription",
+              "xref_src_db": "Reactome"
+            },
+            {
+              "xref_id": "R-HSA-9020956",
+              "xref_name": "Interleukin-27 signaling",
+              "xref_src_db": "Reactome"
+            },
+            {
+              "xref_id": "R-HSA-9020958",
+              "xref_name": "Interleukin-21 signaling",
+              "xref_src_db": "Reactome"
+            },
+            {
+              "xref_id": "R-HSA-909733",
+              "xref_name": "Interferon alpha/beta signaling",
+              "xref_src_db": "Reactome"
+            },
+            {
+              "xref_id": "R-HSA-912694",
+              "xref_name": "Regulation of IFNA/IFNB signaling",
+              "xref_src_db": "Reactome"
+            },
+            {
+              "xref_id": "R-HSA-9670439",
+              "xref_name": "Signaling by phosphorylated juxtamembrane, extracellular and kinase domain KIT mutants",
+              "xref_src_db": "Reactome"
+            },
+            {
+              "xref_id": "R-HSA-9673767",
+              "xref_name": "Signaling by PDGFRA transmembrane, juxtamembrane and kinase domain mutants",
+              "xref_src_db": "Reactome"
+            },
+            {
+              "xref_id": "R-HSA-9673770",
+              "xref_name": "Signaling by PDGFRA extracellular domain mutants",
+              "xref_src_db": "Reactome"
+            },
+            {
+              "xref_id": "R-HSA-9674555",
+              "xref_name": "Signaling by CSF3 (G-CSF)",
+              "xref_src_db": "Reactome"
+            },
+            {
+              "xref_id": "R-HSA-9680350",
+              "xref_name": "Signaling by CSF1 (M-CSF) in myeloid cells",
+              "xref_src_db": "Reactome"
+            },
+            {
+              "xref_id": "R-HSA-9705462",
+              "xref_name": "Inactivation of CSF3 (G-CSF) signaling",
+              "xref_src_db": "Reactome"
+            },
+            {
+              "xref_id": "R-HSA-9705671",
+              "xref_name": "SARS-CoV-2 activates/modulates innate and adaptive immune responses",
+              "xref_src_db": "Reactome"
+            },
+            {
+              "xref_id": "R-HSA-9725370",
+              "xref_name": "Signaling by ALK fusions and activated point mutants",
+              "xref_src_db": "Reactome"
+            },
+            {
+              "xref_id": "R-HSA-982772",
+              "xref_name": "Growth hormone receptor signaling",
+              "xref_src_db": "Reactome"
+            },
+            {
+              "xref_id": "R-HSA-9833482",
+              "xref_name": "PKR-mediated signaling",
+              "xref_src_db": "Reactome"
+            },
+            {
+              "xref_id": "R-HSA-9860927",
+              "xref_name": "Turbulent (oscillatory, disturbed) flow shear stress activates signaling by PIEZO1 and integrins in endothelial cells",
+              "xref_src_db": "Reactome"
+            },
+            {
+              "xref_id": "A8K989",
+              "xref_name": "Signal transducer and activator of transcription 1-alpha/beta",
+              "xref_src_db": "UniProt"
+            },
+            {
+              "xref_id": "B2RCA0",
+              "xref_name": "Signal transducer and activator of transcription 1-alpha/beta",
+              "xref_src_db": "UniProt"
+            },
+            {
+              "xref_id": "D2KFR8",
+              "xref_name": "Signal transducer and activator of transcription 1-alpha/beta",
+              "xref_src_db": "UniProt"
+            },
+            {
+              "xref_id": "D3DPI7",
+              "xref_name": "Signal transducer and activator of transcription 1-alpha/beta",
+              "xref_src_db": "UniProt"
+            },
+            {
+              "xref_id": "P42224",
+              "xref_name": "Signal transducer and activator of transcription 1-alpha/beta",
+              "xref_src_db": "UniProt"
+            },
+            {
+              "xref_id": "Q53S88",
+              "xref_name": "Signal transducer and activator of transcription 1-alpha/beta",
+              "xref_src_db": "UniProt"
+            },
+            {
+              "xref_id": "Q53XW4",
+              "xref_name": "Signal transducer and activator of transcription 1-alpha/beta",
+              "xref_src_db": "UniProt"
+            },
+            {
+              "xref_id": "Q68D00",
+              "xref_name": "Signal transducer and activator of transcription 1-alpha/beta",
+              "xref_src_db": "UniProt"
+            },
+            {
+              "xref_id": "Q9UDL5",
+              "xref_name": "Signal transducer and activator of transcription 1-alpha/beta",
+              "xref_src_db": "UniProt"
+            }
+          ]
+        }
+      ],
+      "target_type": "PROTEIN COMPLEX",
+      "tax_id": 9606
+    }
+  ]
+}

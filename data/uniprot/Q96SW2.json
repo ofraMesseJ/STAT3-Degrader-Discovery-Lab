@@ -1,0 +1,7607 @@
+{
+  "entryType": "UniProtKB reviewed (Swiss-Prot)",
+  "primaryAccession": "Q96SW2",
+  "secondaryAccessions": [
+    "B2R6H4",
+    "C9IZA9",
+    "C9JAH6",
+    "Q6AI62",
+    "Q6NVZ0",
+    "Q9UHW4"
+  ],
+  "uniProtkbId": "CRBN_HUMAN",
+  "entryAudit": {
+    "firstPublicDate": "2005-08-30",
+    "lastAnnotationUpdateDate": "2026-11-04",
+    "lastSequenceUpdateDate": "2001-12-01",
+    "entryVersion": 190,
+    "sequenceVersion": 1
+  },
+  "annotationScore": 5.0,
+  "organism": {
+    "scientificName": "Homo sapiens",
+    "commonName": "Human",
+    "taxonId": 9606,
+    "lineage": [
+      "Eukaryota",
+      "Metazoa",
+      "Chordata",
+      "Craniata",
+      "Vertebrata",
+      "Euteleostomi",
+      "Mammalia",
+      "Eutheria",
+      "Euarchontoglires",
+      "Primates",
+      "Haplorrhini",
+      "Catarrhini",
+      "Hominidae",
+      "Homo"
+    ]
+  },
+  "proteinExistence": "1: Evidence at protein level",
+  "proteinDescription": {
+    "recommendedName": {
+      "fullName": {
+        "value": "Protein cereblon"
+      }
+    }
+  },
+  "genes": [
+    {
+      "geneName": {
+        "value": "CRBN"
+      },
+      "orfNames": [
+        {
+          "value": "AD-006"
+        }
+      ]
+    }
+  ],
+  "comments": [
+    {
+      "texts": [
+        {
+          "evidences": [
+            {
+              "evidenceCode": "ECO:0000250",
+              "source": "UniProtKB",
+              "id": "Q8C7D2"
+            },
+            {
+              "evidenceCode": "ECO:0000269",
+              "source": "PubMed",
+              "id": "18414909"
+            },
+            {
+              "evidenceCode": "ECO:0000269",
+              "source": "PubMed",
+              "id": "20223979"
+            },
+            {
+              "evidenceCode": "ECO:0000269",
+              "source": "PubMed",
+              "id": "24328678"
+            },
+            {
+              "evidenceCode": "ECO:0000269",
+              "source": "PubMed",
+              "id": "25043012"
+            },
+            {
+              "evidenceCode": "ECO:0000269",
+              "source": "PubMed",
+              "id": "25108355"
+            },
+            {
+              "evidenceCode": "ECO:0000269",
+              "source": "PubMed",
+              "id": "29530986"
+            },
+            {
+              "evidenceCode": "ECO:0000269",
+              "source": "PubMed",
+              "id": "31620128"
+            },
+            {
+              "evidenceCode": "ECO:0000269",
+              "source": "PubMed",
+              "id": "41565821"
+            }
+          ],
+          "value": "Substrate recognition component of a DCX (DDB1-CUL4-X-box) E3 protein ligase complex that mediates the ubiquitination and subsequent proteasomal degradation of target proteins, such as MEIS2, ILF2, GLUL, IKZF1 and CSNK1A1 (PubMed:26990986, PubMed:33009960, PubMed:41565821). Normal degradation of key regulatory proteins is required for normal limb outgrowth and expression of the fibroblast growth factor FGF8 (PubMed:20223979, PubMed:24328678, PubMed:25043012, PubMed:25108355). Maintains presynaptic glutamate release and consequently cognitive functions, such as memory and learning, by negatively regulating large-conductance calcium-activated potassium (BK) channels in excitatory neurons (PubMed:18414909, PubMed:29530986). Likely to function by regulating the assembly and neuronal surface expression of BK channels via its interaction with KCNT1 (PubMed:18414909). May also be involved in regulating anxiety-like behaviors via a BK channel-independent mechanism (By similarity). Plays a negative role in TLR4 signaling by interacting with TRAF6 and ECSIT, leading to inhibition of ECSIT ubiquitination, an important step of the signaling (PubMed:31620128)"
+        }
+      ],
+      "commentType": "FUNCTION"
+    },
+    {
+      "texts": [
+        {
+          "evidences": [
+            {
+              "evidenceCode": "ECO:0000269",
+              "source": "PubMed",
+              "id": "20223979"
+            },
+            {
+              "evidenceCode": "ECO:0000269",
+              "source": "PubMed",
+              "id": "41565821"
+            },
+            {
+              "evidenceCode": "ECO:0000305",
+              "source": "PubMed",
+              "id": "25108355"
+            }
+          ],
+          "value": "Protein modification; protein ubiquitination"
+        }
+      ],
+      "commentType": "PATHWAY"
+    },
+    {
+      "texts": [
+        {
+          "evidences": [
+            {
+              "evidenceCode": "ECO:0000250",
+              "source": "UniProtKB",
+              "id": "Q56AP7"
+            },
+            {
+              "evidenceCode": "ECO:0000269",
+              "source": "PubMed",
+              "id": "20223979"
+            },
+            {
+              "evidenceCode": "ECO:0000269",
+              "source": "PubMed",
+              "id": "24328678"
+            },
+            {
+              "evidenceCode": "ECO:0000269",
+              "source": "PubMed",
+              "id": "25043012"
+            },
+            {
+              "evidenceCode": "ECO:0000269",
+              "source": "PubMed",
+              "id": "25108355"
+            },
+            {
+              "evidenceCode": "ECO:0000269",
+              "source": "PubMed",
+              "id": "31620128"
+            },
+            {
+              "evidenceCode": "ECO:0000269",
+              "source": "PubMed",
+              "id": "33009960"
+            },
+            {
+              "evidenceCode": "ECO:0000269",
+              "source": "PubMed",
+              "id": "41565821"
+            }
+          ],
+          "value": "Component of a DCX (DDB1-CUL4-X-box) protein ligase complex, at least composed of CRBN, CUL4A, DDB1 and RBX1 (PubMed:25043012, PubMed:41565821). Interacts (via Lon N-terminal domain) with DDB1 (via WD40 beta-propellers A and C); the interaction is direct (PubMed:25043012, PubMed:25108355, PubMed:41565821). Interacts with IKZF1 and IKZF3; the interaction is direct and requires the presence of thalidomide or its derivatives (PubMed:24328678, PubMed:41565821). Interacts with CSNK1A1; the interaction is direct (PubMed:41565821). Interacts with ILF2 (PubMed:33009960). Interacts with TRAF6 and ECSIT (PubMed:31620128). Interacts with KCNT1 (By similarity)"
+        }
+      ],
+      "commentType": "SUBUNIT"
+    },
+    {
+      "commentType": "INTERACTION",
+      "interactions": [
+        {
+          "interactantOne": {
+            "uniProtKBAccession": "Q96SW2",
+            "intActId": "EBI-2510250"
+          },
+          "interactantTwo": {
+            "uniProtKBAccession": "Q96A83-2",
+            "geneName": "COL26A1",
+            "intActId": "EBI-21553822"
+          },
+          "numberOfExperiments": 3,
+          "organismDiffer": false
+        },
+        {
+          "interactantOne": {
+            "uniProtKBAccession": "Q96SW2",
+            "intActId": "EBI-2510250"
+          },
+          "interactantTwo": {
+            "uniProtKBAccession": "P48729",
+            "geneName": "CSNK1A1",
+            "intActId": "EBI-1383726"
+          },
+          "numberOfExperiments": 3,
+          "organismDiffer": false
+        },
+        {
+          "interactantOne": {
+            "uniProtKBAccession": "Q96SW2",
+            "intActId": "EBI-2510250"
+          },
+          "interactantTwo": {
+            "uniProtKBAccession": "Q16531",
+            "geneName": "DDB1",
+            "intActId": "EBI-350322"
+          },
+          "numberOfExperiments": 4,
+          "organismDiffer": false
+        },
+        {
+          "interactantOne": {
+            "uniProtKBAccession": "Q96SW2",
+            "intActId": "EBI-2510250"
+          },
+          "interactantTwo": {
+            "uniProtKBAccession": "O14901",
+            "geneName": "KLF11",
+            "intActId": "EBI-948266"
+          },
+          "numberOfExperiments": 3,
+          "organismDiffer": false
+        },
+        {
+          "interactantOne": {
+            "uniProtKBAccession": "Q96SW2",
+            "intActId": "EBI-2510250"
+          },
+          "interactantTwo": {
+            "uniProtKBAccession": "Q8IVT2",
+            "geneName": "MISP",
+            "intActId": "EBI-2555085"
+          },
+          "numberOfExperiments": 3,
+          "organismDiffer": false
+        },
+        {
+          "interactantOne": {
+            "uniProtKBAccession": "Q96SW2",
+            "intActId": "EBI-2510250"
+          },
+          "interactantTwo": {
+            "uniProtKBAccession": "Q9P286",
+            "geneName": "PAK5",
+            "intActId": "EBI-741896"
+          },
+          "numberOfExperiments": 4,
+          "organismDiffer": false
+        },
+        {
+          "interactantOne": {
+            "uniProtKBAccession": "Q96SW2",
+            "intActId": "EBI-2510250"
+          },
+          "interactantTwo": {
+            "uniProtKBAccession": "A0A6Q8PF08",
+            "geneName": "PMP22",
+            "intActId": "EBI-50433196"
+          },
+          "numberOfExperiments": 3,
+          "organismDiffer": false
+        },
+        {
+          "interactantOne": {
+            "uniProtKBAccession": "Q96SW2",
+            "intActId": "EBI-2510250"
+          },
+          "interactantTwo": {
+            "uniProtKBAccession": "Q93062",
+            "geneName": "RBPMS",
+            "intActId": "EBI-740322"
+          },
+          "numberOfExperiments": 3,
+          "organismDiffer": false
+        },
+        {
+          "interactantOne": {
+            "uniProtKBAccession": "Q96SW2-2",
+            "intActId": "EBI-10693561"
+          },
+          "interactantTwo": {
+            "uniProtKBAccession": "Q16531",
+            "geneName": "DDB1",
+            "intActId": "EBI-350322"
+          },
+          "numberOfExperiments": 7,
+          "organismDiffer": false
+        },
+        {
+          "interactantOne": {
+            "uniProtKBAccession": "Q96SW2-2",
+            "intActId": "EBI-10693561"
+          },
+          "interactantTwo": {
+            "uniProtKBAccession": "Q13422-7",
+            "geneName": "IKZF1",
+            "intActId": "EBI-11522367"
+          },
+          "numberOfExperiments": 2,
+          "organismDiffer": false
+        }
+      ]
+    },
+    {
+      "commentType": "SUBCELLULAR LOCATION",
+      "subcellularLocations": [
+        {
+          "location": {
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000269",
+                "source": "PubMed",
+                "id": "20223979"
+              }
+            ],
+            "value": "Cytoplasm",
+            "id": "SL-0086"
+          }
+        },
+        {
+          "location": {
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000269",
+                "source": "PubMed",
+                "id": "20223979"
+              }
+            ],
+            "value": "Nucleus",
+            "id": "SL-0191"
+          }
+        },
+        {
+          "location": {
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000250",
+                "source": "UniProtKB",
+                "id": "Q56AP7"
+              }
+            ],
+            "value": "Membrane",
+            "id": "SL-0162"
+          },
+          "topology": {
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000250",
+                "source": "UniProtKB",
+                "id": "Q56AP7"
+              }
+            ],
+            "value": "Peripheral membrane protein",
+            "id": "SL-9903"
+          }
+        }
+      ]
+    },
+    {
+      "commentType": "ALTERNATIVE PRODUCTS",
+      "events": [
+        "Alternative splicing"
+      ],
+      "isoforms": [
+        {
+          "name": {
+            "value": "1"
+          },
+          "isoformIds": [
+            "Q96SW2-1"
+          ],
+          "isoformSequenceStatus": "Displayed"
+        },
+        {
+          "name": {
+            "value": "2"
+          },
+          "isoformIds": [
+            "Q96SW2-2"
+          ],
+          "sequenceIds": [
+            "VSP_015209"
+          ],
+          "isoformSequenceStatus": "Described"
+        }
+      ]
+    },
+    {
+      "texts": [
+        {
+          "evidences": [
+            {
+              "evidenceCode": "ECO:0000269",
+              "source": "PubMed",
+              "id": "15557513"
+            },
+            {
+              "evidenceCode": "ECO:0000269",
+              "source": "PubMed",
+              "id": "17380424"
+            }
+          ],
+          "value": "Widely expressed. Highly expressed in brain"
+        }
+      ],
+      "commentType": "TISSUE SPECIFICITY"
+    },
+    {
+      "texts": [
+        {
+          "evidences": [
+            {
+              "evidenceCode": "ECO:0000269",
+              "source": "PubMed",
+              "id": "25108355"
+            },
+            {
+              "evidenceCode": "ECO:0000269",
+              "source": "PubMed",
+              "id": "41565821"
+            }
+          ],
+          "value": "The CULT domain binds thalidomide and its derivatives, such as pomalidomide and lenalidomide (PubMed:25108355, PubMed:41565821). The helical bundle within the Lon N-terminal domain binds to allosteric ligands (PubMed:41565821). Ligand binding to these domains modulates the substrate specificity and enzyme activity of the human DCX (DDB1-CUL4-X-box) E3 protein ligase complex (PubMed:25108355, PubMed:41565821). However, such change in substrate specificity is not observed in rodents (PubMed:25108355)"
+        }
+      ],
+      "commentType": "DOMAIN"
+    },
+    {
+      "texts": [
+        {
+          "evidences": [
+            {
+              "evidenceCode": "ECO:0000269",
+              "source": "PubMed",
+              "id": "20223979"
+            },
+            {
+              "evidenceCode": "ECO:0000269",
+              "source": "PubMed",
+              "id": "25043012"
+            }
+          ],
+          "value": "Ubiquitinated, ubiquitination is mediated by its own DCX protein ligase complex"
+        }
+      ],
+      "commentType": "PTM"
+    },
+    {
+      "commentType": "DISEASE",
+      "disease": {
+        "diseaseId": "Intellectual developmental disorder, autosomal recessive 2",
+        "diseaseAccession": "DI-00715",
+        "acronym": "MRT2",
+        "description": "A disorder characterized by significantly below average general intellectual functioning associated with impairments in adaptive behavior and manifested during the developmental period. MRT2 patients display mild intellectual disability with a standard IQ ranged from 50 to 70. IQ scores are lower in males than females. Developmental milestones are mildly delayed. There are no dysmorphic or autistic features.",
+        "diseaseCrossReference": {
+          "database": "MIM",
+          "id": "607417"
+        },
+        "evidences": [
+          {
+            "evidenceCode": "ECO:0000269",
+            "source": "PubMed",
+            "id": "15557513"
+          },
+          {
+            "evidenceCode": "ECO:0000269",
+            "source": "PubMed",
+            "id": "28143899"
+          }
+        ]
+      },
+      "note": {
+        "texts": [
+          {
+            "value": "The disease is caused by variants affecting the gene represented in this entry"
+          }
+        ]
+      }
+    },
+    {
+      "texts": [
+        {
+          "evidences": [
+            {
+              "evidenceCode": "ECO:0000305",
+              "source": "PubMed",
+              "id": "20223979"
+            },
+            {
+              "evidenceCode": "ECO:0000305",
+              "source": "PubMed",
+              "id": "25108355"
+            }
+          ],
+          "value": "Thalidomide was widely prescribed to pregnant women in the late 1950s as a sedative and as treatment against morning sickness. Thalidomide was found to be teratogenic, causing multiple birth defects. More recently, thalidomide use has increased for the treatment of multiple myeloma and erythema nodosum leprosum, a painful complication of leprosy. Binding of pomalidomide and other thalidomide-related drugs leads to a change in substrate specificity of the human DCX (DDB1-CUL4-X-box) E3 protein ligase complex, and this is probably the underlying cause of the teratogenic activity of thalidomide, possibly due to abnormal regulation of the BMP and FGF8 signaling pathways (PubMed:20223979). The thalidomide-induced change in substrate specificity leads to decreased degradation of MEIS2 and other target proteins and increased degradation of MYC, IRF4, IKZF1 and IKZF3, and this is probably the reason for the anti-proliferative and immunomodulatory effects of thalidomide and related drugs (PubMed:25108355). Thalidomide is also teratogenic in chicken and zebrafish, but not in mice"
+        }
+      ],
+      "commentType": "MISCELLANEOUS"
+    },
+    {
+      "texts": [
+        {
+          "evidences": [
+            {
+              "evidenceCode": "ECO:0000305"
+            }
+          ],
+          "value": "Belongs to the CRBN family"
+        }
+      ],
+      "commentType": "SIMILARITY"
+    },
+    {
+      "texts": [
+        {
+          "evidences": [
+            {
+              "evidenceCode": "ECO:0000305"
+            }
+          ],
+          "value": "Although it contains a Lon N-terminal domain also found in proteases of the peptidase S16 family, it does not contain the ATP-binding and catalytic domains, suggesting that it has no protease activity"
+        }
+      ],
+      "commentType": "CAUTION"
+    },
+    {
+      "commentType": "SEQUENCE CAUTION",
+      "sequenceCautionType": "Frameshift",
+      "sequence": "AAF17211.1",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0000305"
+        }
+      ]
+    },
+    {
+      "commentType": "SEQUENCE CAUTION",
+      "sequenceCautionType": "Erroneous initiation",
+      "sequence": "BAG35471.1",
+      "note": "Truncated N-terminus.",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0000305"
+        }
+      ]
+    },
+    {
+      "commentType": "SEQUENCE CAUTION",
+      "sequenceCautionType": "Frameshift",
+      "sequence": "BAG35471.1",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0000305"
+        }
+      ]
+    },
+    {
+      "commentType": "WEB RESOURCE",
+      "resourceName": "Protein Spotlight",
+      "resourceUrl": "https://www.proteinspotlight.org/back_issues/117",
+      "ftp": false,
+      "note": "A short story - Issue 117 of May 2010"
+    }
+  ],
+  "features": [
+    {
+      "type": "Chain",
+      "location": {
+        "start": {
+          "value": 1,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 442,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "Protein cereblon",
+      "featureId": "PRO_0000076160"
+    },
+    {
+      "type": "Domain",
+      "location": {
+        "start": {
+          "value": 81,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 319,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "Lon N-terminal",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0000255",
+          "source": "PROSITE-ProRule",
+          "id": "PRU01123"
+        }
+      ]
+    },
+    {
+      "type": "Domain",
+      "location": {
+        "start": {
+          "value": 318,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 426,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "CULT",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0000255",
+          "source": "PROSITE-ProRule",
+          "id": "PRU01124"
+        }
+      ]
+    },
+    {
+      "type": "Region",
+      "location": {
+        "start": {
+          "value": 1,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 45,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "Disordered",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0000256",
+          "source": "SAM",
+          "id": "MobiDB-lite"
+        }
+      ]
+    },
+    {
+      "type": "Compositional bias",
+      "location": {
+        "start": {
+          "value": 24,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 35,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "Acidic residues",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0000256",
+          "source": "SAM",
+          "id": "MobiDB-lite"
+        }
+      ]
+    },
+    {
+      "type": "Binding site",
+      "location": {
+        "start": {
+          "value": 323,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 323,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "featureCrossReferences": [
+        {
+          "database": "ChEBI",
+          "id": "CHEBI:29105"
+        }
+      ],
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0000269",
+          "source": "PubMed",
+          "id": "25108355"
+        },
+        {
+          "evidenceCode": "ECO:0000269",
+          "source": "PubMed",
+          "id": "41565821"
+        },
+        {
+          "evidenceCode": "ECO:0007744",
+          "source": "PDB",
+          "id": "4TZ4"
+        },
+        {
+          "evidenceCode": "ECO:0007744",
+          "source": "PDB",
+          "id": "9OTY"
+        },
+        {
+          "evidenceCode": "ECO:0007744",
+          "source": "PDB",
+          "id": "9OUK"
+        },
+        {
+          "evidenceCode": "ECO:0007744",
+          "source": "PDB",
+          "id": "9OUL"
+        },
+        {
+          "evidenceCode": "ECO:0007744",
+          "source": "PDB",
+          "id": "9SFM"
+        }
+      ],
+      "ligand": {
+        "name": "Zn(2+)",
+        "id": "ChEBI:CHEBI:29105"
+      }
+    },
+    {
+      "type": "Binding site",
+      "location": {
+        "start": {
+          "value": 326,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 326,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "featureCrossReferences": [
+        {
+          "database": "ChEBI",
+          "id": "CHEBI:29105"
+        }
+      ],
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0000269",
+          "source": "PubMed",
+          "id": "25108355"
+        },
+        {
+          "evidenceCode": "ECO:0000269",
+          "source": "PubMed",
+          "id": "41565821"
+        },
+        {
+          "evidenceCode": "ECO:0007744",
+          "source": "PDB",
+          "id": "4TZ4"
+        },
+        {
+          "evidenceCode": "ECO:0007744",
+          "source": "PDB",
+          "id": "9OTY"
+        },
+        {
+          "evidenceCode": "ECO:0007744",
+          "source": "PDB",
+          "id": "9OUK"
+        },
+        {
+          "evidenceCode": "ECO:0007744",
+          "source": "PDB",
+          "id": "9OUL"
+        },
+        {
+          "evidenceCode": "ECO:0007744",
+          "source": "PDB",
+          "id": "9SFM"
+        }
+      ],
+      "ligand": {
+        "name": "Zn(2+)",
+        "id": "ChEBI:CHEBI:29105"
+      }
+    },
+    {
+      "type": "Binding site",
+      "location": {
+        "start": {
+          "value": 378,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 378,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "featureCrossReferences": [
+        {
+          "database": "ChEBI",
+          "id": "CHEBI:61918"
+        }
+      ],
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0000269",
+          "source": "PubMed",
+          "id": "25108355"
+        },
+        {
+          "evidenceCode": "ECO:0007744",
+          "source": "PDB",
+          "id": "4TZ4"
+        }
+      ],
+      "ligand": {
+        "name": "(S)-thalidomide",
+        "id": "ChEBI:CHEBI:61918"
+      }
+    },
+    {
+      "type": "Binding site",
+      "location": {
+        "start": {
+          "value": 380,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 380,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "featureCrossReferences": [
+        {
+          "database": "ChEBI",
+          "id": "CHEBI:61918"
+        }
+      ],
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0000269",
+          "source": "PubMed",
+          "id": "25108355"
+        },
+        {
+          "evidenceCode": "ECO:0007744",
+          "source": "PDB",
+          "id": "4TZ4"
+        }
+      ],
+      "ligand": {
+        "name": "(S)-thalidomide",
+        "id": "ChEBI:CHEBI:61918"
+      }
+    },
+    {
+      "type": "Binding site",
+      "location": {
+        "start": {
+          "value": 386,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 386,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "featureCrossReferences": [
+        {
+          "database": "ChEBI",
+          "id": "CHEBI:61918"
+        }
+      ],
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0000269",
+          "source": "PubMed",
+          "id": "25108355"
+        },
+        {
+          "evidenceCode": "ECO:0007744",
+          "source": "PDB",
+          "id": "4TZ4"
+        }
+      ],
+      "ligand": {
+        "name": "(S)-thalidomide",
+        "id": "ChEBI:CHEBI:61918"
+      }
+    },
+    {
+      "type": "Binding site",
+      "location": {
+        "start": {
+          "value": 391,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 391,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "featureCrossReferences": [
+        {
+          "database": "ChEBI",
+          "id": "CHEBI:29105"
+        }
+      ],
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0000269",
+          "source": "PubMed",
+          "id": "25108355"
+        },
+        {
+          "evidenceCode": "ECO:0000269",
+          "source": "PubMed",
+          "id": "41565821"
+        },
+        {
+          "evidenceCode": "ECO:0007744",
+          "source": "PDB",
+          "id": "4TZ4"
+        },
+        {
+          "evidenceCode": "ECO:0007744",
+          "source": "PDB",
+          "id": "9OTY"
+        },
+        {
+          "evidenceCode": "ECO:0007744",
+          "source": "PDB",
+          "id": "9OUK"
+        },
+        {
+          "evidenceCode": "ECO:0007744",
+          "source": "PDB",
+          "id": "9OUL"
+        },
+        {
+          "evidenceCode": "ECO:0007744",
+          "source": "PDB",
+          "id": "9SFM"
+        }
+      ],
+      "ligand": {
+        "name": "Zn(2+)",
+        "id": "ChEBI:CHEBI:29105"
+      }
+    },
+    {
+      "type": "Binding site",
+      "location": {
+        "start": {
+          "value": 394,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 394,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "featureCrossReferences": [
+        {
+          "database": "ChEBI",
+          "id": "CHEBI:29105"
+        }
+      ],
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0000269",
+          "source": "PubMed",
+          "id": "25108355"
+        },
+        {
+          "evidenceCode": "ECO:0000269",
+          "source": "PubMed",
+          "id": "41565821"
+        },
+        {
+          "evidenceCode": "ECO:0007744",
+          "source": "PDB",
+          "id": "4TZ4"
+        },
+        {
+          "evidenceCode": "ECO:0007744",
+          "source": "PDB",
+          "id": "9OTY"
+        },
+        {
+          "evidenceCode": "ECO:0007744",
+          "source": "PDB",
+          "id": "9OUK"
+        },
+        {
+          "evidenceCode": "ECO:0007744",
+          "source": "PDB",
+          "id": "9OUL"
+        },
+        {
+          "evidenceCode": "ECO:0007744",
+          "source": "PDB",
+          "id": "9SFM"
+        }
+      ],
+      "ligand": {
+        "name": "Zn(2+)",
+        "id": "ChEBI:CHEBI:29105"
+      }
+    },
+    {
+      "type": "Modified residue",
+      "location": {
+        "start": {
+          "value": 25,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 25,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "Phosphoserine",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0007744",
+          "source": "PubMed",
+          "id": "23186163"
+        }
+      ]
+    },
+    {
+      "type": "Alternative sequence",
+      "location": {
+        "start": {
+          "value": 23,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 23,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "in isoform 2",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0000303",
+          "source": "PubMed",
+          "id": "15489334"
+        }
+      ],
+      "featureId": "VSP_015209",
+      "alternativeSequence": {}
+    },
+    {
+      "type": "Natural variant",
+      "location": {
+        "start": {
+          "value": 391,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 391,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "in MRT2; dbSNP:rs797045036",
+      "featureCrossReferences": [
+        {
+          "database": "dbSNP",
+          "id": "rs797045036"
+        }
+      ],
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0000269",
+          "source": "PubMed",
+          "id": "28143899"
+        }
+      ],
+      "featureId": "VAR_079409",
+      "alternativeSequence": {
+        "originalSequence": "C",
+        "alternativeSequences": [
+          "R"
+        ]
+      }
+    },
+    {
+      "type": "Mutagenesis",
+      "location": {
+        "start": {
+          "value": 384,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 384,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "Abolishes thalidomide-binding without affecting DCX protein ligase complex activity; when associated with A-386.",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0000269",
+          "source": "PubMed",
+          "id": "20223979"
+        }
+      ],
+      "alternativeSequence": {
+        "originalSequence": "Y",
+        "alternativeSequences": [
+          "A"
+        ]
+      }
+    },
+    {
+      "type": "Mutagenesis",
+      "location": {
+        "start": {
+          "value": 386,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 386,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "Abolishes thalidomide-binding without affecting DCX protein ligase complex activity; when associated with A-384. Abolishes pomalidomide-induced change in substrate specificity and abolishes pomalidomide-induced decrease in cell viability that is brought about by increased degradation of MYC, IRF4 and IKZF3.",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0000269",
+          "source": "PubMed",
+          "id": "20223979"
+        },
+        {
+          "evidenceCode": "ECO:0000269",
+          "source": "PubMed",
+          "id": "25108355"
+        }
+      ],
+      "alternativeSequence": {
+        "originalSequence": "W",
+        "alternativeSequences": [
+          "A"
+        ]
+      }
+    },
+    {
+      "type": "Mutagenesis",
+      "location": {
+        "start": {
+          "value": 419,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 442,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "Fails to rescue increased BK channel activity and decreased probability of neurotransmission in a mouse hippocampal neuron model.",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0000269",
+          "source": "PubMed",
+          "id": "29530986"
+        }
+      ],
+      "alternativeSequence": {}
+    },
+    {
+      "type": "Sequence conflict",
+      "location": {
+        "start": {
+          "value": 229,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 229,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "in Ref. 2; AAH67811",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0000305"
+        }
+      ],
+      "alternativeSequence": {
+        "originalSequence": "K",
+        "alternativeSequences": [
+          "R"
+        ]
+      }
+    },
+    {
+      "type": "Sequence conflict",
+      "location": {
+        "start": {
+          "value": 237,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 237,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "in Ref. 1; BAG35471",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0000305"
+        }
+      ],
+      "alternativeSequence": {
+        "originalSequence": "L",
+        "alternativeSequences": [
+          "P"
+        ]
+      }
+    },
+    {
+      "type": "Sequence conflict",
+      "location": {
+        "start": {
+          "value": 292,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 292,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "in Ref. 1; BAG35471",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0000305"
+        }
+      ],
+      "alternativeSequence": {
+        "originalSequence": "D",
+        "alternativeSequences": [
+          "G"
+        ]
+      }
+    },
+    {
+      "type": "Sequence conflict",
+      "location": {
+        "start": {
+          "value": 330,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 330,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "in Ref. 1; BAG35471",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0000305"
+        }
+      ],
+      "alternativeSequence": {
+        "originalSequence": "E",
+        "alternativeSequences": [
+          "G"
+        ]
+      }
+    },
+    {
+      "type": "Turn",
+      "location": {
+        "start": {
+          "value": 51,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 53,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0007829",
+          "source": "PDB",
+          "id": "4TZ4"
+        }
+      ]
+    },
+    {
+      "type": "Helix",
+      "location": {
+        "start": {
+          "value": 54,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 56,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0007829",
+          "source": "PDB",
+          "id": "9GAO"
+        }
+      ]
+    },
+    {
+      "type": "Helix",
+      "location": {
+        "start": {
+          "value": 58,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 60,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0007829",
+          "source": "PDB",
+          "id": "9GAO"
+        }
+      ]
+    },
+    {
+      "type": "Beta strand",
+      "location": {
+        "start": {
+          "value": 64,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 66,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0007829",
+          "source": "PDB",
+          "id": "9YA9"
+        }
+      ]
+    },
+    {
+      "type": "Beta strand",
+      "location": {
+        "start": {
+          "value": 78,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 83,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0007829",
+          "source": "PDB",
+          "id": "9GAO"
+        }
+      ]
+    },
+    {
+      "type": "Beta strand",
+      "location": {
+        "start": {
+          "value": 96,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 101,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0007829",
+          "source": "PDB",
+          "id": "9GAO"
+        }
+      ]
+    },
+    {
+      "type": "Helix",
+      "location": {
+        "start": {
+          "value": 104,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 114,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0007829",
+          "source": "PDB",
+          "id": "9GAO"
+        }
+      ]
+    },
+    {
+      "type": "Turn",
+      "location": {
+        "start": {
+          "value": 115,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 117,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0007829",
+          "source": "PDB",
+          "id": "9GAO"
+        }
+      ]
+    },
+    {
+      "type": "Beta strand",
+      "location": {
+        "start": {
+          "value": 119,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 127,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0007829",
+          "source": "PDB",
+          "id": "9GAO"
+        }
+      ]
+    },
+    {
+      "type": "Helix",
+      "location": {
+        "start": {
+          "value": 128,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 130,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0007829",
+          "source": "PDB",
+          "id": "9GAO"
+        }
+      ]
+    },
+    {
+      "type": "Beta strand",
+      "location": {
+        "start": {
+          "value": 132,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 149,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0007829",
+          "source": "PDB",
+          "id": "9GAO"
+        }
+      ]
+    },
+    {
+      "type": "Beta strand",
+      "location": {
+        "start": {
+          "value": 152,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 172,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0007829",
+          "source": "PDB",
+          "id": "9GAO"
+        }
+      ]
+    },
+    {
+      "type": "Beta strand",
+      "location": {
+        "start": {
+          "value": 174,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 176,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0007829",
+          "source": "PDB",
+          "id": "9GY3"
+        }
+      ]
+    },
+    {
+      "type": "Beta strand",
+      "location": {
+        "start": {
+          "value": 178,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 184,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0007829",
+          "source": "PDB",
+          "id": "9GAO"
+        }
+      ]
+    },
+    {
+      "type": "Turn",
+      "location": {
+        "start": {
+          "value": 193,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 197,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0007829",
+          "source": "PDB",
+          "id": "9FJX"
+        }
+      ]
+    },
+    {
+      "type": "Helix",
+      "location": {
+        "start": {
+          "value": 200,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 203,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0007829",
+          "source": "PDB",
+          "id": "9FJX"
+        }
+      ]
+    },
+    {
+      "type": "Helix",
+      "location": {
+        "start": {
+          "value": 204,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 206,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0007829",
+          "source": "PDB",
+          "id": "9SAI"
+        }
+      ]
+    },
+    {
+      "type": "Helix",
+      "location": {
+        "start": {
+          "value": 208,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 211,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0007829",
+          "source": "PDB",
+          "id": "9FJX"
+        }
+      ]
+    },
+    {
+      "type": "Beta strand",
+      "location": {
+        "start": {
+          "value": 213,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 215,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0007829",
+          "source": "PDB",
+          "id": "9D0W"
+        }
+      ]
+    },
+    {
+      "type": "Turn",
+      "location": {
+        "start": {
+          "value": 218,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 220,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0007829",
+          "source": "PDB",
+          "id": "8TNQ"
+        }
+      ]
+    },
+    {
+      "type": "Helix",
+      "location": {
+        "start": {
+          "value": 221,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 231,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0007829",
+          "source": "PDB",
+          "id": "9FJX"
+        }
+      ]
+    },
+    {
+      "type": "Helix",
+      "location": {
+        "start": {
+          "value": 233,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 237,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0007829",
+          "source": "PDB",
+          "id": "9FJX"
+        }
+      ]
+    },
+    {
+      "type": "Beta strand",
+      "location": {
+        "start": {
+          "value": 238,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 240,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0007829",
+          "source": "PDB",
+          "id": "9FJX"
+        }
+      ]
+    },
+    {
+      "type": "Helix",
+      "location": {
+        "start": {
+          "value": 242,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 246,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0007829",
+          "source": "PDB",
+          "id": "9FJX"
+        }
+      ]
+    },
+    {
+      "type": "Helix",
+      "location": {
+        "start": {
+          "value": 251,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 264,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0007829",
+          "source": "PDB",
+          "id": "9GAO"
+        }
+      ]
+    },
+    {
+      "type": "Turn",
+      "location": {
+        "start": {
+          "value": 266,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 269,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0007829",
+          "source": "PDB",
+          "id": "9SFM"
+        }
+      ]
+    },
+    {
+      "type": "Helix",
+      "location": {
+        "start": {
+          "value": 270,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 272,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0007829",
+          "source": "PDB",
+          "id": "8RQC"
+        }
+      ]
+    },
+    {
+      "type": "Helix",
+      "location": {
+        "start": {
+          "value": 277,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 287,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0007829",
+          "source": "PDB",
+          "id": "9GAO"
+        }
+      ]
+    },
+    {
+      "type": "Helix",
+      "location": {
+        "start": {
+          "value": 292,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 300,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0007829",
+          "source": "PDB",
+          "id": "9GAO"
+        }
+      ]
+    },
+    {
+      "type": "Helix",
+      "location": {
+        "start": {
+          "value": 304,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 317,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0007829",
+          "source": "PDB",
+          "id": "9GAO"
+        }
+      ]
+    },
+    {
+      "type": "Beta strand",
+      "location": {
+        "start": {
+          "value": 320,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 323,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0007829",
+          "source": "PDB",
+          "id": "9CUO"
+        }
+      ]
+    },
+    {
+      "type": "Turn",
+      "location": {
+        "start": {
+          "value": 324,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 326,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0007829",
+          "source": "PDB",
+          "id": "9CUO"
+        }
+      ]
+    },
+    {
+      "type": "Beta strand",
+      "location": {
+        "start": {
+          "value": 330,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 333,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0007829",
+          "source": "PDB",
+          "id": "9CUO"
+        }
+      ]
+    },
+    {
+      "type": "Helix",
+      "location": {
+        "start": {
+          "value": 334,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 336,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0007829",
+          "source": "PDB",
+          "id": "9CUO"
+        }
+      ]
+    },
+    {
+      "type": "Beta strand",
+      "location": {
+        "start": {
+          "value": 340,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 343,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0007829",
+          "source": "PDB",
+          "id": "9DOM"
+        }
+      ]
+    },
+    {
+      "type": "Beta strand",
+      "location": {
+        "start": {
+          "value": 345,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 350,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0007829",
+          "source": "PDB",
+          "id": "9OHQ"
+        }
+      ]
+    },
+    {
+      "type": "Beta strand",
+      "location": {
+        "start": {
+          "value": 352,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 354,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0007829",
+          "source": "PDB",
+          "id": "8RQA"
+        }
+      ]
+    },
+    {
+      "type": "Beta strand",
+      "location": {
+        "start": {
+          "value": 358,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 363,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0007829",
+          "source": "PDB",
+          "id": "9CUO"
+        }
+      ]
+    },
+    {
+      "type": "Beta strand",
+      "location": {
+        "start": {
+          "value": 367,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 375,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0007829",
+          "source": "PDB",
+          "id": "9CUO"
+        }
+      ]
+    },
+    {
+      "type": "Beta strand",
+      "location": {
+        "start": {
+          "value": 380,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 383,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0007829",
+          "source": "PDB",
+          "id": "9DQD"
+        }
+      ]
+    },
+    {
+      "type": "Beta strand",
+      "location": {
+        "start": {
+          "value": 384,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 391,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0007829",
+          "source": "PDB",
+          "id": "9CUO"
+        }
+      ]
+    },
+    {
+      "type": "Turn",
+      "location": {
+        "start": {
+          "value": 392,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 394,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0007829",
+          "source": "PDB",
+          "id": "9CUO"
+        }
+      ]
+    },
+    {
+      "type": "Beta strand",
+      "location": {
+        "start": {
+          "value": 397,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 406,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0007829",
+          "source": "PDB",
+          "id": "9CUO"
+        }
+      ]
+    },
+    {
+      "type": "Beta strand",
+      "location": {
+        "start": {
+          "value": 409,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 418,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0007829",
+          "source": "PDB",
+          "id": "9CUO"
+        }
+      ]
+    },
+    {
+      "type": "Helix",
+      "location": {
+        "start": {
+          "value": 419,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 421,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0007829",
+          "source": "PDB",
+          "id": "9CUO"
+        }
+      ]
+    },
+    {
+      "type": "Beta strand",
+      "location": {
+        "start": {
+          "value": 422,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 425,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0007829",
+          "source": "PDB",
+          "id": "9CUO"
+        }
+      ]
+    },
+    {
+      "type": "Beta strand",
+      "location": {
+        "start": {
+          "value": 427,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 429,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0007829",
+          "source": "PDB",
+          "id": "5FQD"
+        }
+      ]
+    },
+    {
+      "type": "Beta strand",
+      "location": {
+        "start": {
+          "value": 432,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 434,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0007829",
+          "source": "PDB",
+          "id": "6H0F"
+        }
+      ]
+    }
+  ],
+  "keywords": [
+    {
+      "id": "KW-0002",
+      "category": "Technical term",
+      "name": "3D-structure"
+    },
+    {
+      "id": "KW-0025",
+      "category": "Coding sequence diversity",
+      "name": "Alternative splicing"
+    },
+    {
+      "id": "KW-0963",
+      "category": "Cellular component",
+      "name": "Cytoplasm"
+    },
+    {
+      "id": "KW-0225",
+      "category": "Disease",
+      "name": "Disease variant"
+    },
+    {
+      "id": "KW-0991",
+      "category": "Disease",
+      "name": "Intellectual disability"
+    },
+    {
+      "id": "KW-0472",
+      "category": "Cellular component",
+      "name": "Membrane"
+    },
+    {
+      "id": "KW-0479",
+      "category": "Ligand",
+      "name": "Metal-binding"
+    },
+    {
+      "id": "KW-0539",
+      "category": "Cellular component",
+      "name": "Nucleus"
+    },
+    {
+      "id": "KW-0597",
+      "category": "PTM",
+      "name": "Phosphoprotein"
+    },
+    {
+      "id": "KW-1267",
+      "category": "Technical term",
+      "name": "Proteomics identification"
+    },
+    {
+      "id": "KW-1185",
+      "category": "Technical term",
+      "name": "Reference proteome"
+    },
+    {
+      "id": "KW-0832",
+      "category": "PTM",
+      "name": "Ubl conjugation"
+    },
+    {
+      "id": "KW-0833",
+      "category": "Biological process",
+      "name": "Ubl conjugation pathway"
+    },
+    {
+      "id": "KW-0862",
+      "category": "Ligand",
+      "name": "Zinc"
+    }
+  ],
+  "references": [
+    {
+      "referenceNumber": 1,
+      "citation": {
+        "id": "14702039",
+        "citationType": "journal article",
+        "authors": [
+          "Ota T.",
+          "Suzuki Y.",
+          "Nishikawa T.",
+          "Otsuki T.",
+          "Sugiyama T.",
+          "Irie R.",
+          "Wakamatsu A.",
+          "Hayashi K.",
+          "Sato H.",
+          "Nagai K.",
+          "Kimura K.",
+          "Makita H.",
+          "Sekine M.",
+          "Obayashi M.",
+          "Nishi T.",
+          "Shibahara T.",
+          "Tanaka T.",
+          "Ishii S.",
+          "Yamamoto J.",
+          "Saito K.",
+          "Kawai Y.",
+          "Isono Y.",
+          "Nakamura Y.",
+          "Nagahari K.",
+          "Murakami K.",
+          "Yasuda T.",
+          "Iwayanagi T.",
+          "Wagatsuma M.",
+          "Shiratori A.",
+          "Sudo H.",
+          "Hosoiri T.",
+          "Kaku Y.",
+          "Kodaira H.",
+          "Kondo H.",
+          "Sugawara M.",
+          "Takahashi M.",
+          "Kanda K.",
+          "Yokoi T.",
+          "Furuya T.",
+          "Kikkawa E.",
+          "Omura Y.",
+          "Abe K.",
+          "Kamihara K.",
+          "Katsuta N.",
+          "Sato K.",
+          "Tanikawa M.",
+          "Yamazaki M.",
+          "Ninomiya K.",
+          "Ishibashi T.",
+          "Yamashita H.",
+          "Murakawa K.",
+          "Fujimori K.",
+          "Tanai H.",
+          "Kimata M.",
+          "Watanabe M.",
+          "Hiraoka S.",
+          "Chiba Y.",
+          "Ishida S.",
+          "Ono Y.",
+          "Takiguchi S.",
+          "Watanabe S.",
+          "Yosida M.",
+          "Hotuta T.",
+          "Kusano J.",
+          "Kanehori K.",
+          "Takahashi-Fujii A.",
+          "Hara H.",
+          "Tanase T.-O.",
+          "Nomura Y.",
+          "Togiya S.",
+          "Komai F.",
+          "Hara R.",
+          "Takeuchi K.",
+          "Arita M.",
+          "Imose N.",
+          "Musashino K.",
+          "Yuuki H.",
+          "Oshima A.",
+          "Sasaki N.",
+          "Aotsuka S.",
+          "Yoshikawa Y.",
+          "Matsunawa H.",
+          "Ichihara T.",
+          "Shiohata N.",
+          "Sano S.",
+          "Moriya S.",
+          "Momiyama H.",
+          "Satoh N.",
+          "Takami S.",
+          "Terashima Y.",
+          "Suzuki O.",
+          "Nakagawa S.",
+          "Senoh A.",
+          "Mizoguchi H.",
+          "Goto Y.",
+          "Shimizu F.",
+          "Wakebe H.",
+          "Hishigaki H.",
+          "Watanabe T.",
+          "Sugiyama A.",
+          "Takemoto M.",
+          "Kawakami B.",
+          "Yamazaki M.",
+          "Watanabe K.",
+          "Kumagai A.",
+          "Itakura S.",
+          "Fukuzumi Y.",
+          "Fujimori Y.",
+          "Komiyama M.",
+          "Tashiro H.",
+          "Tanigami A.",
+          "Fujiwara T.",
+          "Ono T.",
+          "Yamada K.",
+          "Fujii Y.",
+          "Ozaki K.",
+          "Hirao M.",
+          "Ohmori Y.",
+          "Kawabata A.",
+          "Hikiji T.",
+          "Kobatake N.",
+          "Inagaki H.",
+          "Ikema Y.",
+          "Okamoto S.",
+          "Okitani R.",
+          "Kawakami T.",
+          "Noguchi S.",
+          "Itoh T.",
+          "Shigeta K.",
+          "Senba T.",
+          "Matsumura K.",
+          "Nakajima Y.",
+          "Mizuno T.",
+          "Morinaga M.",
+          "Sasaki M.",
+          "Togashi T.",
+          "Oyama M.",
+          "Hata H.",
+          "Watanabe M.",
+          "Komatsu T.",
+          "Mizushima-Sugano J.",
+          "Satoh T.",
+          "Shirai Y.",
+          "Takahashi Y.",
+          "Nakagawa K.",
+          "Okumura K.",
+          "Nagase T.",
+          "Nomura N.",
+          "Kikuchi H.",
+          "Masuho Y.",
+          "Yamashita R.",
+          "Nakai K.",
+          "Yada T.",
+          "Nakamura Y.",
+          "Ohara O.",
+          "Isogai T.",
+          "Sugano S."
+        ],
+        "citationCrossReferences": [
+          {
+            "database": "PubMed",
+            "id": "14702039"
+          },
+          {
+            "database": "DOI",
+            "id": "10.1038/ng1285"
+          }
+        ],
+        "title": "Complete sequencing and characterization of 21,243 full-length human cDNAs.",
+        "publicationDate": "2004",
+        "journal": "Nat. Genet.",
+        "firstPage": "40",
+        "lastPage": "45",
+        "volume": "36"
+      },
+      "referencePositions": [
+        "NUCLEOTIDE SEQUENCE [LARGE SCALE MRNA] (ISOFORM 1)"
+      ],
+      "referenceComments": [
+        {
+          "value": "Brain",
+          "type": "TISSUE"
+        }
+      ]
+    },
+    {
+      "referenceNumber": 2,
+      "citation": {
+        "id": "16641997",
+        "citationType": "journal article",
+        "authors": [
+          "Muzny D.M.",
+          "Scherer S.E.",
+          "Kaul R.",
+          "Wang J.",
+          "Yu J.",
+          "Sudbrak R.",
+          "Buhay C.J.",
+          "Chen R.",
+          "Cree A.",
+          "Ding Y.",
+          "Dugan-Rocha S.",
+          "Gill R.",
+          "Gunaratne P.",
+          "Harris R.A.",
+          "Hawes A.C.",
+          "Hernandez J.",
+          "Hodgson A.V.",
+          "Hume J.",
+          "Jackson A.",
+          "Khan Z.M.",
+          "Kovar-Smith C.",
+          "Lewis L.R.",
+          "Lozado R.J.",
+          "Metzker M.L.",
+          "Milosavljevic A.",
+          "Miner G.R.",
+          "Morgan M.B.",
+          "Nazareth L.V.",
+          "Scott G.",
+          "Sodergren E.",
+          "Song X.-Z.",
+          "Steffen D.",
+          "Wei S.",
+          "Wheeler D.A.",
+          "Wright M.W.",
+          "Worley K.C.",
+          "Yuan Y.",
+          "Zhang Z.",
+          "Adams C.Q.",
+          "Ansari-Lari M.A.",
+          "Ayele M.",
+          "Brown M.J.",
+          "Chen G.",
+          "Chen Z.",
+          "Clendenning J.",
+          "Clerc-Blankenburg K.P.",
+          "Chen R.",
+          "Chen Z.",
+          "Davis C.",
+          "Delgado O.",
+          "Dinh H.H.",
+          "Dong W.",
+          "Draper H.",
+          "Ernst S.",
+          "Fu G.",
+          "Gonzalez-Garay M.L.",
+          "Garcia D.K.",
+          "Gillett W.",
+          "Gu J.",
+          "Hao B.",
+          "Haugen E.",
+          "Havlak P.",
+          "He X.",
+          "Hennig S.",
+          "Hu S.",
+          "Huang W.",
+          "Jackson L.R.",
+          "Jacob L.S.",
+          "Kelly S.H.",
+          "Kube M.",
+          "Levy R.",
+          "Li Z.",
+          "Liu B.",
+          "Liu J.",
+          "Liu W.",
+          "Lu J.",
+          "Maheshwari M.",
+          "Nguyen B.-V.",
+          "Okwuonu G.O.",
+          "Palmeiri A.",
+          "Pasternak S.",
+          "Perez L.M.",
+          "Phelps K.A.",
+          "Plopper F.J.",
+          "Qiang B.",
+          "Raymond C.",
+          "Rodriguez R.",
+          "Saenphimmachak C.",
+          "Santibanez J.",
+          "Shen H.",
+          "Shen Y.",
+          "Subramanian S.",
+          "Tabor P.E.",
+          "Verduzco D.",
+          "Waldron L.",
+          "Wang J.",
+          "Wang J.",
+          "Wang Q.",
+          "Williams G.A.",
+          "Wong G.K.-S.",
+          "Yao Z.",
+          "Zhang J.",
+          "Zhang X.",
+          "Zhao G.",
+          "Zhou J.",
+          "Zhou Y.",
+          "Nelson D.",
+          "Lehrach H.",
+          "Reinhardt R.",
+          "Naylor S.L.",
+          "Yang H.",
+          "Olson M.",
+          "Weinstock G.",
+          "Gibbs R.A."
+        ],
+        "citationCrossReferences": [
+          {
+            "database": "PubMed",
+            "id": "16641997"
+          },
+          {
+            "database": "DOI",
+            "id": "10.1038/nature04728"
+          }
+        ],
+        "title": "The DNA sequence, annotation and analysis of human chromosome 3.",
+        "publicationDate": "2006",
+        "journal": "Nature",
+        "firstPage": "1194",
+        "lastPage": "1198",
+        "volume": "440"
+      },
+      "referencePositions": [
+        "NUCLEOTIDE SEQUENCE [LARGE SCALE GENOMIC DNA]"
+      ]
+    },
+    {
+      "referenceNumber": 3,
+      "citation": {
+        "id": "15489334",
+        "citationType": "journal article",
+        "authoringGroup": [
+          "The MGC Project Team"
+        ],
+        "citationCrossReferences": [
+          {
+            "database": "PubMed",
+            "id": "15489334"
+          },
+          {
+            "database": "DOI",
+            "id": "10.1101/gr.2596504"
+          }
+        ],
+        "title": "The status, quality, and expansion of the NIH full-length cDNA project: the Mammalian Gene Collection (MGC).",
+        "publicationDate": "2004",
+        "journal": "Genome Res.",
+        "firstPage": "2121",
+        "lastPage": "2127",
+        "volume": "14"
+      },
+      "referencePositions": [
+        "NUCLEOTIDE SEQUENCE [LARGE SCALE MRNA] (ISOFORMS 1 AND 2)"
+      ],
+      "referenceComments": [
+        {
+          "value": "Brain",
+          "type": "TISSUE"
+        },
+        {
+          "value": "Lung",
+          "type": "TISSUE"
+        }
+      ]
+    },
+    {
+      "referenceNumber": 4,
+      "citation": {
+        "id": "10931946",
+        "citationType": "journal article",
+        "authors": [
+          "Hu R.-M.",
+          "Han Z.-G.",
+          "Song H.-D.",
+          "Peng Y.-D.",
+          "Huang Q.-H.",
+          "Ren S.-X.",
+          "Gu Y.-J.",
+          "Huang C.-H.",
+          "Li Y.-B.",
+          "Jiang C.-L.",
+          "Fu G.",
+          "Zhang Q.-H.",
+          "Gu B.-W.",
+          "Dai M.",
+          "Mao Y.-F.",
+          "Gao G.-F.",
+          "Rong R.",
+          "Ye M.",
+          "Zhou J.",
+          "Xu S.-H.",
+          "Gu J.",
+          "Shi J.-X.",
+          "Jin W.-R.",
+          "Zhang C.-K.",
+          "Wu T.-M.",
+          "Huang G.-Y.",
+          "Chen Z.",
+          "Chen M.-D.",
+          "Chen J.-L."
+        ],
+        "citationCrossReferences": [
+          {
+            "database": "PubMed",
+            "id": "10931946"
+          },
+          {
+            "database": "DOI",
+            "id": "10.1073/pnas.160270997"
+          }
+        ],
+        "title": "Gene expression profiling in the human hypothalamus-pituitary-adrenal axis and full-length cDNA cloning.",
+        "publicationDate": "2000",
+        "journal": "Proc. Natl. Acad. Sci. U.S.A.",
+        "firstPage": "9543",
+        "lastPage": "9548",
+        "volume": "97"
+      },
+      "referencePositions": [
+        "NUCLEOTIDE SEQUENCE [LARGE SCALE MRNA] OF 3-442"
+      ],
+      "referenceComments": [
+        {
+          "value": "Adrenal gland",
+          "type": "TISSUE"
+        }
+      ]
+    },
+    {
+      "referenceNumber": 5,
+      "citation": {
+        "id": "17974005",
+        "citationType": "journal article",
+        "authors": [
+          "Bechtel S.",
+          "Rosenfelder H.",
+          "Duda A.",
+          "Schmidt C.P.",
+          "Ernst U.",
+          "Wellenreuther R.",
+          "Mehrle A.",
+          "Schuster C.",
+          "Bahr A.",
+          "Bloecker H.",
+          "Heubner D.",
+          "Hoerlein A.",
+          "Michel G.",
+          "Wedler H.",
+          "Koehrer K.",
+          "Ottenwaelder B.",
+          "Poustka A.",
+          "Wiemann S.",
+          "Schupp I."
+        ],
+        "citationCrossReferences": [
+          {
+            "database": "PubMed",
+            "id": "17974005"
+          },
+          {
+            "database": "DOI",
+            "id": "10.1186/1471-2164-8-399"
+          }
+        ],
+        "title": "The full-ORF clone resource of the German cDNA consortium.",
+        "publicationDate": "2007",
+        "journal": "BMC Genomics",
+        "firstPage": "399",
+        "lastPage": "399",
+        "volume": "8"
+      },
+      "referencePositions": [
+        "NUCLEOTIDE SEQUENCE [LARGE SCALE MRNA] OF 64-250"
+      ],
+      "referenceComments": [
+        {
+          "value": "Fetal kidney",
+          "type": "TISSUE"
+        }
+      ]
+    },
+    {
+      "referenceNumber": 6,
+      "citation": {
+        "id": "15557513",
+        "citationType": "journal article",
+        "authors": [
+          "Higgins J.J.",
+          "Pucilowska J.",
+          "Lombardi R.Q.",
+          "Rooney J.P."
+        ],
+        "citationCrossReferences": [
+          {
+            "database": "PubMed",
+            "id": "15557513"
+          },
+          {
+            "database": "DOI",
+            "id": "10.1212/01.wnl.0000146196.01316.a2"
+          }
+        ],
+        "title": "A mutation in a novel ATP-dependent Lon protease gene in a kindred with mild mental retardation.",
+        "publicationDate": "2004",
+        "journal": "Neurology",
+        "firstPage": "1927",
+        "lastPage": "1931",
+        "volume": "63"
+      },
+      "referencePositions": [
+        "INVOLVEMENT IN MRT2",
+        "TISSUE SPECIFICITY"
+      ]
+    },
+    {
+      "referenceNumber": 7,
+      "citation": {
+        "id": "17380424",
+        "citationType": "journal article",
+        "authors": [
+          "Xin W.",
+          "Xiaohua N.",
+          "Peilin C.",
+          "Xin C.",
+          "Yaqiong S.",
+          "Qihan W."
+        ],
+        "citationCrossReferences": [
+          {
+            "database": "PubMed",
+            "id": "17380424"
+          },
+          {
+            "database": "DOI",
+            "id": "10.1007/s11033-007-9077-3"
+          }
+        ],
+        "title": "Primary function analysis of human mental retardation related gene CRBN.",
+        "publicationDate": "2008",
+        "journal": "Mol. Biol. Rep.",
+        "firstPage": "251",
+        "lastPage": "256",
+        "volume": "35"
+      },
+      "referencePositions": [
+        "TISSUE SPECIFICITY"
+      ]
+    },
+    {
+      "referenceNumber": 8,
+      "citation": {
+        "id": "18414909",
+        "citationType": "journal article",
+        "authors": [
+          "Higgins J.J.",
+          "Hao J.",
+          "Kosofsky B.E.",
+          "Rajadhyaksha A.M."
+        ],
+        "citationCrossReferences": [
+          {
+            "database": "PubMed",
+            "id": "18414909"
+          },
+          {
+            "database": "DOI",
+            "id": "10.1007/s10048-008-0128-2"
+          }
+        ],
+        "title": "Dysregulation of large-conductance Ca2+-activated K+ channel expression in nonsyndromal mental retardation due to a cereblon p.R419X mutation.",
+        "publicationDate": "2008",
+        "journal": "Neurogenetics",
+        "firstPage": "219",
+        "lastPage": "223",
+        "volume": "9"
+      },
+      "referencePositions": [
+        "FUNCTION"
+      ]
+    },
+    {
+      "referenceNumber": 9,
+      "citation": {
+        "id": "20223979",
+        "citationType": "journal article",
+        "authors": [
+          "Ito T.",
+          "Ando H.",
+          "Suzuki T.",
+          "Ogura T.",
+          "Hotta K.",
+          "Imamura Y.",
+          "Yamaguchi Y.",
+          "Handa H."
+        ],
+        "citationCrossReferences": [
+          {
+            "database": "PubMed",
+            "id": "20223979"
+          },
+          {
+            "database": "DOI",
+            "id": "10.1126/science.1177319"
+          }
+        ],
+        "title": "Identification of a primary target of thalidomide teratogenicity.",
+        "publicationDate": "2010",
+        "journal": "Science",
+        "firstPage": "1345",
+        "lastPage": "1350",
+        "volume": "327"
+      },
+      "referencePositions": [
+        "FUNCTION",
+        "SUBCELLULAR LOCATION",
+        "IDENTIFICATION BY MASS SPECTROMETRY",
+        "IDENTIFICATION IN A DCX COMPLEX WITH DDB1; RBX1 AND CUL4A",
+        "THALIDOMIDE-BINDING",
+        "UBIQUITINATION",
+        "MUTAGENESIS OF TYR-384 AND TRP-386"
+      ]
+    },
+    {
+      "referenceNumber": 10,
+      "citation": {
+        "id": "23186163",
+        "citationType": "journal article",
+        "authors": [
+          "Zhou H.",
+          "Di Palma S.",
+          "Preisinger C.",
+          "Peng M.",
+          "Polat A.N.",
+          "Heck A.J.",
+          "Mohammed S."
+        ],
+        "citationCrossReferences": [
+          {
+            "database": "PubMed",
+            "id": "23186163"
+          },
+          {
+            "database": "DOI",
+            "id": "10.1021/pr300630k"
+          }
+        ],
+        "title": "Toward a comprehensive characterization of a human cancer cell phosphoproteome.",
+        "publicationDate": "2013",
+        "journal": "J. Proteome Res.",
+        "firstPage": "260",
+        "lastPage": "271",
+        "volume": "12"
+      },
+      "referencePositions": [
+        "PHOSPHORYLATION [LARGE SCALE ANALYSIS] AT SER-25",
+        "IDENTIFICATION BY MASS SPECTROMETRY [LARGE SCALE ANALYSIS]"
+      ],
+      "referenceComments": [
+        {
+          "value": "Erythroleukemia",
+          "type": "TISSUE"
+        }
+      ]
+    },
+    {
+      "referenceNumber": 11,
+      "citation": {
+        "id": "24328678",
+        "citationType": "journal article",
+        "authors": [
+          "Gandhi A.K.",
+          "Kang J.",
+          "Havens C.G.",
+          "Conklin T.",
+          "Ning Y.",
+          "Wu L.",
+          "Ito T.",
+          "Ando H.",
+          "Waldman M.F.",
+          "Thakurta A.",
+          "Klippel A.",
+          "Handa H.",
+          "Daniel T.O.",
+          "Schafer P.H.",
+          "Chopra R."
+        ],
+        "citationCrossReferences": [
+          {
+            "database": "PubMed",
+            "id": "24328678"
+          },
+          {
+            "database": "DOI",
+            "id": "10.1111/bjh.12708"
+          }
+        ],
+        "title": "Immunomodulatory agents lenalidomide and pomalidomide co-stimulate T cells by inducing degradation of T cell repressors Ikaros and Aiolos via modulation of the E3 ubiquitin ligase complex CRL4(CRBN.).",
+        "publicationDate": "2014",
+        "journal": "Br. J. Haematol.",
+        "firstPage": "811",
+        "lastPage": "821",
+        "volume": "164"
+      },
+      "referencePositions": [
+        "FUNCTION",
+        "MISCELLANEOUS"
+      ]
+    },
+    {
+      "referenceNumber": 12,
+      "citation": {
+        "id": "25043012",
+        "citationType": "journal article",
+        "authors": [
+          "Fischer E.S.",
+          "Bohm K.",
+          "Lydeard J.R.",
+          "Yang H.",
+          "Stadler M.B.",
+          "Cavadini S.",
+          "Nagel J.",
+          "Serluca F.",
+          "Acker V.",
+          "Lingaraju G.M.",
+          "Tichkule R.B.",
+          "Schebesta M.",
+          "Forrester W.C.",
+          "Schirle M.",
+          "Hassiepen U.",
+          "Ottl J.",
+          "Hild M.",
+          "Beckwith R.E.",
+          "Harper J.W.",
+          "Jenkins J.L.",
+          "Thoma N.H."
+        ],
+        "citationCrossReferences": [
+          {
+            "database": "PubMed",
+            "id": "25043012"
+          },
+          {
+            "database": "DOI",
+            "id": "10.1038/nature13527"
+          }
+        ],
+        "title": "Structure of the DDB1-CRBN E3 ubiquitin ligase in complex with thalidomide.",
+        "publicationDate": "2014",
+        "journal": "Nature",
+        "firstPage": "49",
+        "lastPage": "53",
+        "volume": "512"
+      },
+      "referencePositions": [
+        "FUNCTION",
+        "INTERACTION WITH DDB1",
+        "UBIQUITINATION"
+      ]
+    },
+    {
+      "referenceNumber": 13,
+      "citation": {
+        "id": "26990986",
+        "citationType": "journal article",
+        "authors": [
+          "Nguyen T.V.",
+          "Lee J.E.",
+          "Sweredoski M.J.",
+          "Yang S.J.",
+          "Jeon S.J.",
+          "Harrison J.S.",
+          "Yim J.H.",
+          "Lee S.G.",
+          "Handa H.",
+          "Kuhlman B.",
+          "Jeong J.S.",
+          "Reitsma J.M.",
+          "Park C.S.",
+          "Hess S.",
+          "Deshaies R.J."
+        ],
+        "citationCrossReferences": [
+          {
+            "database": "PubMed",
+            "id": "26990986"
+          },
+          {
+            "database": "DOI",
+            "id": "10.1016/j.molcel.2016.02.032"
+          }
+        ],
+        "title": "Glutamine triggers acetylation-dependent degradation of glutamine synthetase via the thalidomide receptor cereblon.",
+        "publicationDate": "2016",
+        "journal": "Mol. Cell",
+        "firstPage": "809",
+        "lastPage": "820",
+        "volume": "61"
+      },
+      "referencePositions": [
+        "FUNCTION"
+      ]
+    },
+    {
+      "referenceNumber": 14,
+      "citation": {
+        "id": "29530986",
+        "citationType": "journal article",
+        "authors": [
+          "Choi T.Y.",
+          "Lee S.H.",
+          "Kim Y.J.",
+          "Bae J.R.",
+          "Lee K.M.",
+          "Jo Y.",
+          "Kim S.J.",
+          "Lee A.R.",
+          "Choi S.",
+          "Choi L.M.",
+          "Bang S.",
+          "Song M.R.",
+          "Chung J.",
+          "Lee K.J.",
+          "Kim S.H.",
+          "Park C.S.",
+          "Choi S.Y."
+        ],
+        "citationCrossReferences": [
+          {
+            "database": "PubMed",
+            "id": "29530986"
+          },
+          {
+            "database": "DOI",
+            "id": "10.1523/jneurosci.2081-17.2018"
+          }
+        ],
+        "title": "Cereblon Maintains Synaptic and Cognitive Function by Regulating BK Channel.",
+        "publicationDate": "2018",
+        "journal": "J. Neurosci.",
+        "firstPage": "3571",
+        "lastPage": "3583",
+        "volume": "38"
+      },
+      "referencePositions": [
+        "FUNCTION",
+        "MUTAGENESIS OF 419-ARG--LEU-442"
+      ]
+    },
+    {
+      "referenceNumber": 15,
+      "citation": {
+        "id": "33009960",
+        "citationType": "journal article",
+        "authors": [
+          "Lian Q.",
+          "Gao Y.",
+          "Li Q.",
+          "He X.",
+          "Jiang X.",
+          "Pu Z.",
+          "Xu G."
+        ],
+        "citationCrossReferences": [
+          {
+            "database": "PubMed",
+            "id": "33009960"
+          },
+          {
+            "database": "DOI",
+            "id": "10.1007/s10930-020-09918-9"
+          }
+        ],
+        "title": "Cereblon Promotes the Ubiquitination and Proteasomal Degradation of Interleukin Enhancer-Binding Factor 2.",
+        "publicationDate": "2020",
+        "journal": "Protein J.",
+        "firstPage": "411",
+        "lastPage": "421",
+        "volume": "39"
+      },
+      "referencePositions": [
+        "FUNCTION",
+        "INTERACTION WITH ILF2"
+      ]
+    },
+    {
+      "referenceNumber": 16,
+      "citation": {
+        "id": "28143899",
+        "citationType": "journal article",
+        "authors": [
+          "Sheereen A.",
+          "Alaamery M.",
+          "Bawazeer S.",
+          "Al Yafee Y.",
+          "Massadeh S.",
+          "Eyaid W."
+        ],
+        "citationCrossReferences": [
+          {
+            "database": "PubMed",
+            "id": "28143899"
+          },
+          {
+            "database": "DOI",
+            "id": "10.1136/jmedgenet-2016-104117"
+          }
+        ],
+        "title": "A missense mutation in the CRBN gene that segregates with intellectual disability and self-mutilating behaviour in a consanguineous Saudi family.",
+        "publicationDate": "2017",
+        "journal": "J. Med. Genet.",
+        "firstPage": "236",
+        "lastPage": "240",
+        "volume": "54"
+      },
+      "referencePositions": [
+        "INVOLVEMENT IN MRT2",
+        "VARIANT MRT2 ARG-391"
+      ]
+    },
+    {
+      "referenceNumber": 17,
+      "citation": {
+        "id": "31620128",
+        "citationType": "journal article",
+        "authors": [
+          "Kim M.J.",
+          "Min Y.",
+          "Shim J.H.",
+          "Chun E.",
+          "Lee K.Y."
+        ],
+        "citationCrossReferences": [
+          {
+            "database": "PubMed",
+            "id": "31620128"
+          },
+          {
+            "database": "DOI",
+            "id": "10.3389/fimmu.2019.02203"
+          }
+        ],
+        "title": "CRBN Is a Negative Regulator of Bactericidal Activity and Autophagy Activation Through Inhibiting the Ubiquitination of ECSIT and BECN1.",
+        "publicationDate": "2019",
+        "journal": "Front. Immunol.",
+        "firstPage": "2203",
+        "lastPage": "2203",
+        "volume": "10"
+      },
+      "referencePositions": [
+        "FUNCTION",
+        "INTERACTION WITH TRAF6 AND ECSIT"
+      ]
+    },
+    {
+      "referenceNumber": 18,
+      "citation": {
+        "id": "25108355",
+        "citationType": "journal article",
+        "authors": [
+          "Chamberlain P.P.",
+          "Lopez-Girona A.",
+          "Miller K.",
+          "Carmel G.",
+          "Pagarigan B.",
+          "Chie-Leon B.",
+          "Rychak E.",
+          "Corral L.G.",
+          "Ren Y.J.",
+          "Wang M.",
+          "Riley M.",
+          "Delker S.L.",
+          "Ito T.",
+          "Ando H.",
+          "Mori T.",
+          "Hirano Y.",
+          "Handa H.",
+          "Hakoshima T.",
+          "Daniel T.O.",
+          "Cathers B.E."
+        ],
+        "citationCrossReferences": [
+          {
+            "database": "PubMed",
+            "id": "25108355"
+          },
+          {
+            "database": "DOI",
+            "id": "10.1038/nsmb.2874"
+          }
+        ],
+        "title": "Structure of the human cereblon-DDB1-lenalidomide complex reveals basis for responsiveness to thalidomide analogs.",
+        "publicationDate": "2014",
+        "journal": "Nat. Struct. Mol. Biol.",
+        "firstPage": "803",
+        "lastPage": "809",
+        "volume": "21"
+      },
+      "referencePositions": [
+        "X-RAY CRYSTALLOGRAPHY IN COMPLEX WITH DDB1; S-LENALIDOMIDE AND ZINC",
+        "FUNCTION",
+        "INTERACTION WITH DDB1",
+        "DOMAIN",
+        "MUTAGENESIS OF TRP-386",
+        "MISCELLANEOUS"
+      ],
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0007744",
+          "source": "PDB",
+          "id": "4TZ4"
+        }
+      ]
+    },
+    {
+      "referenceNumber": 19,
+      "citation": {
+        "id": "41565821",
+        "citationType": "journal article",
+        "authors": [
+          "Dippon V.N.",
+          "Rizvi Z.",
+          "Choudhry A.E.",
+          "Chung C.W.",
+          "Alkuraya I.F.",
+          "Xu W.",
+          "Tao X.B.",
+          "Jurewicz A.J.",
+          "Schneck J.L.",
+          "Chen W.",
+          "Curnutt N.M.",
+          "Kabir F.",
+          "Chan K.H.",
+          "Queisser M.A.",
+          "Musetti C.",
+          "Dai H.",
+          "Lander G.C.",
+          "Benowitz A.B.",
+          "Woo C.M."
+        ],
+        "citationCrossReferences": [
+          {
+            "database": "PubMed",
+            "id": "41565821"
+          },
+          {
+            "database": "DOI",
+            "id": "10.1038/s41586-025-09994-w"
+          }
+        ],
+        "title": "Identification of an allosteric site on the E3 ligase adapter cereblon.",
+        "publicationDate": "2026",
+        "journal": "Nature",
+        "firstPage": "0",
+        "lastPage": "0",
+        "volume": "0"
+      },
+      "referencePositions": [
+        "STRUCTURE BY ELECTRON MICROSCOPY IN COMPLEXES WITH ZN(2+); DDB1; IKZF1 AND CSNK1A1",
+        "X-RAY CRYSTALLOGRAPHY IN COMPLEX WITH DDB1",
+        "FUNCTION",
+        "PATHWAY",
+        "SUBUNIT",
+        "INTERACTION WITH IKZF1 AND CSNK1A1",
+        "DOMAIN"
+      ],
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0007744",
+          "source": "PDB",
+          "id": "9OTY"
+        },
+        {
+          "evidenceCode": "ECO:0007744",
+          "source": "PDB",
+          "id": "9OUK"
+        },
+        {
+          "evidenceCode": "ECO:0007744",
+          "source": "PDB",
+          "id": "9OUL"
+        },
+        {
+          "evidenceCode": "ECO:0007744",
+          "source": "PDB",
+          "id": "9SFM"
+        }
+      ]
+    }
+  ],
+  "uniProtKBCrossReferences": [
+    {
+      "database": "EMBL",
+      "id": "AK027507",
+      "properties": [
+        {
+          "key": "ProteinId",
+          "value": "BAB55162.1"
+        },
+        {
+          "key": "Status",
+          "value": "-"
+        },
+        {
+          "key": "MoleculeType",
+          "value": "mRNA"
+        }
+      ]
+    },
+    {
+      "database": "EMBL",
+      "id": "AK312577",
+      "properties": [
+        {
+          "key": "ProteinId",
+          "value": "BAG35471.1"
+        },
+        {
+          "key": "Status",
+          "value": "ALT_SEQ"
+        },
+        {
+          "key": "MoleculeType",
+          "value": "mRNA"
+        }
+      ]
+    },
+    {
+      "database": "EMBL",
+      "id": "AC024060",
+      "properties": [
+        {
+          "key": "ProteinId",
+          "value": "-"
+        },
+        {
+          "key": "Status",
+          "value": "NOT_ANNOTATED_CDS"
+        },
+        {
+          "key": "MoleculeType",
+          "value": "Genomic_DNA"
+        }
+      ]
+    },
+    {
+      "database": "EMBL",
+      "id": "BC017419",
+      "properties": [
+        {
+          "key": "ProteinId",
+          "value": "AAH17419.1"
+        },
+        {
+          "key": "Status",
+          "value": "-"
+        },
+        {
+          "key": "MoleculeType",
+          "value": "mRNA"
+        }
+      ]
+    },
+    {
+      "database": "EMBL",
+      "id": "BC067811",
+      "properties": [
+        {
+          "key": "ProteinId",
+          "value": "AAH67811.1"
+        },
+        {
+          "key": "Status",
+          "value": "-"
+        },
+        {
+          "key": "MoleculeType",
+          "value": "mRNA"
+        }
+      ]
+    },
+    {
+      "database": "EMBL",
+      "id": "AF117230",
+      "properties": [
+        {
+          "key": "ProteinId",
+          "value": "AAF17211.1"
+        },
+        {
+          "key": "Status",
+          "value": "ALT_FRAME"
+        },
+        {
+          "key": "MoleculeType",
+          "value": "mRNA"
+        }
+      ]
+    },
+    {
+      "database": "EMBL",
+      "id": "CR627060",
+      "properties": [
+        {
+          "key": "ProteinId",
+          "value": "CAH10361.1"
+        },
+        {
+          "key": "Status",
+          "value": "-"
+        },
+        {
+          "key": "MoleculeType",
+          "value": "mRNA"
+        }
+      ]
+    },
+    {
+      "database": "CCDS",
+      "id": "CCDS2562.1",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ],
+      "isoformId": "Q96SW2-1"
+    },
+    {
+      "database": "CCDS",
+      "id": "CCDS54547.1",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ],
+      "isoformId": "Q96SW2-2"
+    },
+    {
+      "database": "RefSeq",
+      "id": "NP_001166953.1",
+      "properties": [
+        {
+          "key": "NucleotideSequenceId",
+          "value": "NM_001173482.1"
+        }
+      ],
+      "isoformId": "Q96SW2-2"
+    },
+    {
+      "database": "RefSeq",
+      "id": "NP_057386.2",
+      "properties": [
+        {
+          "key": "NucleotideSequenceId",
+          "value": "NM_016302.4"
+        }
+      ],
+      "isoformId": "Q96SW2-1"
+    },
+    {
+      "database": "PDB",
+      "id": "10AY",
+      "properties": [
+        {
+          "key": "Method",
+          "value": "EM"
+        },
+        {
+          "key": "Resolution",
+          "value": "2.90 A"
+        },
+        {
+          "key": "Chains",
+          "value": "B/E=40-442"
+        }
+      ]
+    },
+    {
+      "database": "PDB",
+      "id": "11MR",
+      "properties": [
+        {
+          "key": "Method",
+          "value": "EM"
+        },
+        {
+          "key": "Resolution",
+          "value": "2.60 A"
+        },
+        {
+          "key": "Chains",
+          "value": "B/D=40-442"
+        }
+      ]
+    },
+    {
+      "database": "PDB",
+      "id": "23SR",
+      "properties": [
+        {
+          "key": "Method",
+          "value": "EM"
+        },
+        {
+          "key": "Resolution",
+          "value": "2.85 A"
+        },
+        {
+          "key": "Chains",
+          "value": "B=40-442"
+        }
+      ]
+    },
+    {
+      "database": "PDB",
+      "id": "4M91",
+      "properties": [
+        {
+          "key": "Method",
+          "value": "X-ray"
+        },
+        {
+          "key": "Resolution",
+          "value": "1.10 A"
+        },
+        {
+          "key": "Chains",
+          "value": "B=229-240"
+        }
+      ]
+    },
+    {
+      "database": "PDB",
+      "id": "4TZ4",
+      "properties": [
+        {
+          "key": "Method",
+          "value": "X-ray"
+        },
+        {
+          "key": "Resolution",
+          "value": "3.01 A"
+        },
+        {
+          "key": "Chains",
+          "value": "C=48-428"
+        }
+      ]
+    },
+    {
+      "database": "PDB",
+      "id": "5FQD",
+      "properties": [
+        {
+          "key": "Method",
+          "value": "X-ray"
+        },
+        {
+          "key": "Resolution",
+          "value": "2.45 A"
+        },
+        {
+          "key": "Chains",
+          "value": "B/E=41-442"
+        }
+      ]
+    },
+    {
+      "database": "PDB",
+      "id": "5HXB",
+      "properties": [
+        {
+          "key": "Method",
+          "value": "X-ray"
+        },
+        {
+          "key": "Resolution",
+          "value": "3.60 A"
+        },
+        {
+          "key": "Chains",
+          "value": "C/Z=40-442"
+        }
+      ]
+    },
+    {
+      "database": "PDB",
+      "id": "5V3O",
+      "properties": [
+        {
+          "key": "Method",
+          "value": "X-ray"
+        },
+        {
+          "key": "Resolution",
+          "value": "3.20 A"
+        },
+        {
+          "key": "Chains",
+          "value": "C=40-442"
+        }
+      ]
+    },
+    {
+      "database": "PDB",
+      "id": "6BN7",
+      "properties": [
+        {
+          "key": "Method",
+          "value": "X-ray"
+        },
+        {
+          "key": "Resolution",
+          "value": "3.50 A"
+        },
+        {
+          "key": "Chains",
+          "value": "B=1-442"
+        }
+      ]
+    },
+    {
+      "database": "PDB",
+      "id": "6BN8",
+      "properties": [
+        {
+          "key": "Method",
+          "value": "X-ray"
+        },
+        {
+          "key": "Resolution",
+          "value": "3.99 A"
+        },
+        {
+          "key": "Chains",
+          "value": "B=1-442"
+        }
+      ]
+    },
+    {
+      "database": "PDB",
+      "id": "6BN9",
+      "properties": [
+        {
+          "key": "Method",
+          "value": "X-ray"
+        },
+        {
+          "key": "Resolution",
+          "value": "4.38 A"
+        },
+        {
+          "key": "Chains",
+          "value": "B=1-442"
+        }
+      ]
+    },
+    {
+      "database": "PDB",
+      "id": "6BNB",
+      "properties": [
+        {
+          "key": "Method",
+          "value": "X-ray"
+        },
+        {
+          "key": "Resolution",
+          "value": "6.34 A"
+        },
+        {
+          "key": "Chains",
+          "value": "B=1-442"
+        }
+      ]
+    },
+    {
+      "database": "PDB",
+      "id": "6BOY",
+      "properties": [
+        {
+          "key": "Method",
+          "value": "X-ray"
+        },
+        {
+          "key": "Resolution",
+          "value": "3.33 A"
+        },
+        {
+          "key": "Chains",
+          "value": "B=1-442"
+        }
+      ]
+    },
+    {
+      "database": "PDB",
+      "id": "6H0F",
+      "properties": [
+        {
+          "key": "Method",
+          "value": "X-ray"
+        },
+        {
+          "key": "Resolution",
+          "value": "3.25 A"
+        },
+        {
+          "key": "Chains",
+          "value": "B/E/H/K=36-442"
+        }
+      ]
+    },
+    {
+      "database": "PDB",
+      "id": "6H0G",
+      "properties": [
+        {
+          "key": "Method",
+          "value": "X-ray"
+        },
+        {
+          "key": "Resolution",
+          "value": "4.25 A"
+        },
+        {
+          "key": "Chains",
+          "value": "B/E=41-442"
+        }
+      ]
+    },
+    {
+      "database": "PDB",
+      "id": "6UML",
+      "properties": [
+        {
+          "key": "Method",
+          "value": "X-ray"
+        },
+        {
+          "key": "Resolution",
+          "value": "3.58 A"
+        },
+        {
+          "key": "Chains",
+          "value": "C=40-442"
+        }
+      ]
+    },
+    {
+      "database": "PDB",
+      "id": "6XK9",
+      "properties": [
+        {
+          "key": "Method",
+          "value": "X-ray"
+        },
+        {
+          "key": "Resolution",
+          "value": "3.64 A"
+        },
+        {
+          "key": "Chains",
+          "value": "C/Z=40-442"
+        }
+      ]
+    },
+    {
+      "database": "PDB",
+      "id": "7BQU",
+      "properties": [
+        {
+          "key": "Method",
+          "value": "X-ray"
+        },
+        {
+          "key": "Resolution",
+          "value": "1.90 A"
+        },
+        {
+          "key": "Chains",
+          "value": "A=318-426"
+        }
+      ]
+    },
+    {
+      "database": "PDB",
+      "id": "7BQV",
+      "properties": [
+        {
+          "key": "Method",
+          "value": "X-ray"
+        },
+        {
+          "key": "Resolution",
+          "value": "1.80 A"
+        },
+        {
+          "key": "Chains",
+          "value": "A=318-426"
+        }
+      ]
+    },
+    {
+      "database": "PDB",
+      "id": "7LPS",
+      "properties": [
+        {
+          "key": "Method",
+          "value": "X-ray"
+        },
+        {
+          "key": "Resolution",
+          "value": "3.78 A"
+        },
+        {
+          "key": "Chains",
+          "value": "B/E/H/K=47-436"
+        }
+      ]
+    },
+    {
+      "database": "PDB",
+      "id": "7U8F",
+      "properties": [
+        {
+          "key": "Method",
+          "value": "X-ray"
+        },
+        {
+          "key": "Resolution",
+          "value": "3.15 A"
+        },
+        {
+          "key": "Chains",
+          "value": "A/D=40-442"
+        }
+      ]
+    },
+    {
+      "database": "PDB",
+      "id": "8CVP",
+      "properties": [
+        {
+          "key": "Method",
+          "value": "EM"
+        },
+        {
+          "key": "Resolution",
+          "value": "3.40 A"
+        },
+        {
+          "key": "Chains",
+          "value": "B=1-442"
+        }
+      ]
+    },
+    {
+      "database": "PDB",
+      "id": "8D7U",
+      "properties": [
+        {
+          "key": "Method",
+          "value": "EM"
+        },
+        {
+          "key": "Resolution",
+          "value": "3.10 A"
+        },
+        {
+          "key": "Chains",
+          "value": "B=1-442"
+        }
+      ]
+    },
+    {
+      "database": "PDB",
+      "id": "8D7V",
+      "properties": [
+        {
+          "key": "Method",
+          "value": "EM"
+        },
+        {
+          "key": "Resolution",
+          "value": "3.20 A"
+        },
+        {
+          "key": "Chains",
+          "value": "B=1-442"
+        }
+      ]
+    },
+    {
+      "database": "PDB",
+      "id": "8D7W",
+      "properties": [
+        {
+          "key": "Method",
+          "value": "EM"
+        },
+        {
+          "key": "Resolution",
+          "value": "3.10 A"
+        },
+        {
+          "key": "Chains",
+          "value": "B=1-442"
+        }
+      ]
+    },
+    {
+      "database": "PDB",
+      "id": "8D7X",
+      "properties": [
+        {
+          "key": "Method",
+          "value": "EM"
+        },
+        {
+          "key": "Resolution",
+          "value": "3.40 A"
+        },
+        {
+          "key": "Chains",
+          "value": "B=1-442"
+        }
+      ]
+    },
+    {
+      "database": "PDB",
+      "id": "8D7Y",
+      "properties": [
+        {
+          "key": "Method",
+          "value": "EM"
+        },
+        {
+          "key": "Resolution",
+          "value": "3.40 A"
+        },
+        {
+          "key": "Chains",
+          "value": "B=1-442"
+        }
+      ]
+    },
+    {
+      "database": "PDB",
+      "id": "8D7Z",
+      "properties": [
+        {
+          "key": "Method",
+          "value": "EM"
+        },
+        {
+          "key": "Resolution",
+          "value": "3.10 A"
+        },
+        {
+          "key": "Chains",
+          "value": "B=1-442"
+        }
+      ]
+    },
+    {
+      "database": "PDB",
+      "id": "8D80",
+      "properties": [
+        {
+          "key": "Method",
+          "value": "EM"
+        },
+        {
+          "key": "Resolution",
+          "value": "3.60 A"
+        },
+        {
+          "key": "Chains",
+          "value": "B=1-442"
+        }
+      ]
+    },
+    {
+      "database": "PDB",
+      "id": "8D81",
+      "properties": [
+        {
+          "key": "Method",
+          "value": "EM"
+        },
+        {
+          "key": "Resolution",
+          "value": "3.90 A"
+        },
+        {
+          "key": "Chains",
+          "value": "B=1-442"
+        }
+      ]
+    },
+    {
+      "database": "PDB",
+      "id": "8DEY",
+      "properties": [
+        {
+          "key": "Method",
+          "value": "X-ray"
+        },
+        {
+          "key": "Resolution",
+          "value": "3.70 A"
+        },
+        {
+          "key": "Chains",
+          "value": "A/D=70-442"
+        }
+      ]
+    },
+    {
+      "database": "PDB",
+      "id": "8G66",
+      "properties": [
+        {
+          "key": "Method",
+          "value": "X-ray"
+        },
+        {
+          "key": "Resolution",
+          "value": "3.45 A"
+        },
+        {
+          "key": "Chains",
+          "value": "B/E=41-442"
+        }
+      ]
+    },
+    {
+      "database": "PDB",
+      "id": "8OIZ",
+      "properties": [
+        {
+          "key": "Method",
+          "value": "X-ray"
+        },
+        {
+          "key": "Resolution",
+          "value": "2.50 A"
+        },
+        {
+          "key": "Chains",
+          "value": "B=40-442"
+        }
+      ]
+    },
+    {
+      "database": "PDB",
+      "id": "8OJH",
+      "properties": [
+        {
+          "key": "Method",
+          "value": "X-ray"
+        },
+        {
+          "key": "Resolution",
+          "value": "2.72 A"
+        },
+        {
+          "key": "Chains",
+          "value": "B=40-442"
+        }
+      ]
+    },
+    {
+      "database": "PDB",
+      "id": "8RQ1",
+      "properties": [
+        {
+          "key": "Method",
+          "value": "X-ray"
+        },
+        {
+          "key": "Resolution",
+          "value": "3.11 A"
+        },
+        {
+          "key": "Chains",
+          "value": "A=41-187, A=249-426"
+        }
+      ]
+    },
+    {
+      "database": "PDB",
+      "id": "8RQ8",
+      "properties": [
+        {
+          "key": "Method",
+          "value": "X-ray"
+        },
+        {
+          "key": "Resolution",
+          "value": "2.19 A"
+        },
+        {
+          "key": "Chains",
+          "value": "A=41-187, A=249-426"
+        }
+      ]
+    },
+    {
+      "database": "PDB",
+      "id": "8RQ9",
+      "properties": [
+        {
+          "key": "Method",
+          "value": "X-ray"
+        },
+        {
+          "key": "Resolution",
+          "value": "2.91 A"
+        },
+        {
+          "key": "Chains",
+          "value": "A/C=41-187, A/C=249-426"
+        }
+      ]
+    },
+    {
+      "database": "PDB",
+      "id": "8RQA",
+      "properties": [
+        {
+          "key": "Method",
+          "value": "X-ray"
+        },
+        {
+          "key": "Resolution",
+          "value": "2.50 A"
+        },
+        {
+          "key": "Chains",
+          "value": "A=41-187, A=249-426"
+        }
+      ]
+    },
+    {
+      "database": "PDB",
+      "id": "8RQC",
+      "properties": [
+        {
+          "key": "Method",
+          "value": "X-ray"
+        },
+        {
+          "key": "Resolution",
+          "value": "2.15 A"
+        },
+        {
+          "key": "Chains",
+          "value": "A/D=41-187, A/D=249-426"
+        }
+      ]
+    },
+    {
+      "database": "PDB",
+      "id": "8TNP",
+      "properties": [
+        {
+          "key": "Method",
+          "value": "EM"
+        },
+        {
+          "key": "Resolution",
+          "value": "3.30 A"
+        },
+        {
+          "key": "Chains",
+          "value": "B=1-442"
+        }
+      ]
+    },
+    {
+      "database": "PDB",
+      "id": "8TNQ",
+      "properties": [
+        {
+          "key": "Method",
+          "value": "EM"
+        },
+        {
+          "key": "Resolution",
+          "value": "2.41 A"
+        },
+        {
+          "key": "Chains",
+          "value": "B=1-442"
+        }
+      ]
+    },
+    {
+      "database": "PDB",
+      "id": "8TNR",
+      "properties": [
+        {
+          "key": "Method",
+          "value": "EM"
+        },
+        {
+          "key": "Resolution",
+          "value": "2.50 A"
+        },
+        {
+          "key": "Chains",
+          "value": "B=1-442"
+        }
+      ]
+    },
+    {
+      "database": "PDB",
+      "id": "8TZX",
+      "properties": [
+        {
+          "key": "Method",
+          "value": "X-ray"
+        },
+        {
+          "key": "Resolution",
+          "value": "3.15 A"
+        },
+        {
+          "key": "Chains",
+          "value": "A/D=70-442"
+        }
+      ]
+    },
+    {
+      "database": "PDB",
+      "id": "8U15",
+      "properties": [
+        {
+          "key": "Method",
+          "value": "X-ray"
+        },
+        {
+          "key": "Resolution",
+          "value": "2.95 A"
+        },
+        {
+          "key": "Chains",
+          "value": "A/D=70-442"
+        }
+      ]
+    },
+    {
+      "database": "PDB",
+      "id": "8U16",
+      "properties": [
+        {
+          "key": "Method",
+          "value": "X-ray"
+        },
+        {
+          "key": "Resolution",
+          "value": "2.90 A"
+        },
+        {
+          "key": "Chains",
+          "value": "A/D=70-442"
+        }
+      ]
+    },
+    {
+      "database": "PDB",
+      "id": "8U17",
+      "properties": [
+        {
+          "key": "Method",
+          "value": "X-ray"
+        },
+        {
+          "key": "Resolution",
+          "value": "3.10 A"
+        },
+        {
+          "key": "Chains",
+          "value": "A/D=70-442"
+        }
+      ]
+    },
+    {
+      "database": "PDB",
+      "id": "8UH6",
+      "properties": [
+        {
+          "key": "Method",
+          "value": "EM"
+        },
+        {
+          "key": "Resolution",
+          "value": "3.30 A"
+        },
+        {
+          "key": "Chains",
+          "value": "B=1-442"
+        }
+      ]
+    },
+    {
+      "database": "PDB",
+      "id": "9CUO",
+      "properties": [
+        {
+          "key": "Method",
+          "value": "X-ray"
+        },
+        {
+          "key": "Resolution",
+          "value": "1.60 A"
+        },
+        {
+          "key": "Chains",
+          "value": "A/B/C/D/E/F=319-427"
+        }
+      ]
+    },
+    {
+      "database": "PDB",
+      "id": "9D0W",
+      "properties": [
+        {
+          "key": "Method",
+          "value": "EM"
+        },
+        {
+          "key": "Resolution",
+          "value": "2.95 A"
+        },
+        {
+          "key": "Chains",
+          "value": "B=40-442"
+        }
+      ]
+    },
+    {
+      "database": "PDB",
+      "id": "9D0X",
+      "properties": [
+        {
+          "key": "Method",
+          "value": "EM"
+        },
+        {
+          "key": "Resolution",
+          "value": "2.84 A"
+        },
+        {
+          "key": "Chains",
+          "value": "B=40-442"
+        }
+      ]
+    },
+    {
+      "database": "PDB",
+      "id": "9DJT",
+      "properties": [
+        {
+          "key": "Method",
+          "value": "X-ray"
+        },
+        {
+          "key": "Resolution",
+          "value": "2.95 A"
+        },
+        {
+          "key": "Chains",
+          "value": "A/D=70-442"
+        }
+      ]
+    },
+    {
+      "database": "PDB",
+      "id": "9DJX",
+      "properties": [
+        {
+          "key": "Method",
+          "value": "X-ray"
+        },
+        {
+          "key": "Resolution",
+          "value": "3.35 A"
+        },
+        {
+          "key": "Chains",
+          "value": "A/D=70-442"
+        }
+      ]
+    },
+    {
+      "database": "PDB",
+      "id": "9DOM",
+      "properties": [
+        {
+          "key": "Method",
+          "value": "X-ray"
+        },
+        {
+          "key": "Resolution",
+          "value": "1.69 A"
+        },
+        {
+          "key": "Chains",
+          "value": "A/C/E/G=319-426"
+        }
+      ]
+    },
+    {
+      "database": "PDB",
+      "id": "9DQD",
+      "properties": [
+        {
+          "key": "Method",
+          "value": "EM"
+        },
+        {
+          "key": "Resolution",
+          "value": "3.00 A"
+        },
+        {
+          "key": "Chains",
+          "value": "A=1-442"
+        }
+      ]
+    },
+    {
+      "database": "PDB",
+      "id": "9DUR",
+      "properties": [
+        {
+          "key": "Method",
+          "value": "EM"
+        },
+        {
+          "key": "Resolution",
+          "value": "2.90 A"
+        },
+        {
+          "key": "Chains",
+          "value": "B=1-442"
+        }
+      ]
+    },
+    {
+      "database": "PDB",
+      "id": "9DWV",
+      "properties": [
+        {
+          "key": "Method",
+          "value": "EM"
+        },
+        {
+          "key": "Resolution",
+          "value": "3.50 A"
+        },
+        {
+          "key": "Chains",
+          "value": "B=1-442"
+        }
+      ]
+    },
+    {
+      "database": "PDB",
+      "id": "9DWW",
+      "properties": [
+        {
+          "key": "Method",
+          "value": "EM"
+        },
+        {
+          "key": "Resolution",
+          "value": "3.30 A"
+        },
+        {
+          "key": "Chains",
+          "value": "C=1-442"
+        }
+      ]
+    },
+    {
+      "database": "PDB",
+      "id": "9E2U",
+      "properties": [
+        {
+          "key": "Method",
+          "value": "X-ray"
+        },
+        {
+          "key": "Resolution",
+          "value": "4.11 A"
+        },
+        {
+          "key": "Chains",
+          "value": "B/D/F/H/J/L/N/P=1-442"
+        }
+      ]
+    },
+    {
+      "database": "PDB",
+      "id": "9FJX",
+      "properties": [
+        {
+          "key": "Method",
+          "value": "X-ray"
+        },
+        {
+          "key": "Resolution",
+          "value": "2.00 A"
+        },
+        {
+          "key": "Chains",
+          "value": "B=40-442"
+        }
+      ]
+    },
+    {
+      "database": "PDB",
+      "id": "9GAO",
+      "properties": [
+        {
+          "key": "Method",
+          "value": "X-ray"
+        },
+        {
+          "key": "Resolution",
+          "value": "1.95 A"
+        },
+        {
+          "key": "Chains",
+          "value": "A/C=41-187, A/C=249-426"
+        }
+      ]
+    },
+    {
+      "database": "PDB",
+      "id": "9GY3",
+      "properties": [
+        {
+          "key": "Method",
+          "value": "X-ray"
+        },
+        {
+          "key": "Resolution",
+          "value": "2.50 A"
+        },
+        {
+          "key": "Chains",
+          "value": "A/C=41-187, A/C=249-426"
+        }
+      ]
+    },
+    {
+      "database": "PDB",
+      "id": "9H59",
+      "properties": [
+        {
+          "key": "Method",
+          "value": "EM"
+        },
+        {
+          "key": "Resolution",
+          "value": "3.40 A"
+        },
+        {
+          "key": "Chains",
+          "value": "B=2-442"
+        }
+      ]
+    },
+    {
+      "database": "PDB",
+      "id": "9HNE",
+      "properties": [
+        {
+          "key": "Method",
+          "value": "X-ray"
+        },
+        {
+          "key": "Resolution",
+          "value": "3.90 A"
+        },
+        {
+          "key": "Chains",
+          "value": "C/F=40-442"
+        }
+      ]
+    },
+    {
+      "database": "PDB",
+      "id": "9HPI",
+      "properties": [
+        {
+          "key": "Method",
+          "value": "EM"
+        },
+        {
+          "key": "Resolution",
+          "value": "2.93 A"
+        },
+        {
+          "key": "Chains",
+          "value": "B/C=41-442"
+        }
+      ]
+    },
+    {
+      "database": "PDB",
+      "id": "9HPJ",
+      "properties": [
+        {
+          "key": "Method",
+          "value": "EM"
+        },
+        {
+          "key": "Resolution",
+          "value": "3.10 A"
+        },
+        {
+          "key": "Chains",
+          "value": "B/C=41-442"
+        }
+      ]
+    },
+    {
+      "database": "PDB",
+      "id": "9NFQ",
+      "properties": [
+        {
+          "key": "Method",
+          "value": "X-ray"
+        },
+        {
+          "key": "Resolution",
+          "value": "3.25 A"
+        },
+        {
+          "key": "Chains",
+          "value": "B=1-442"
+        }
+      ]
+    },
+    {
+      "database": "PDB",
+      "id": "9NFR",
+      "properties": [
+        {
+          "key": "Method",
+          "value": "X-ray"
+        },
+        {
+          "key": "Resolution",
+          "value": "3.40 A"
+        },
+        {
+          "key": "Chains",
+          "value": "B=1-442"
+        }
+      ]
+    },
+    {
+      "database": "PDB",
+      "id": "9NGT",
+      "properties": [
+        {
+          "key": "Method",
+          "value": "X-ray"
+        },
+        {
+          "key": "Resolution",
+          "value": "2.95 A"
+        },
+        {
+          "key": "Chains",
+          "value": "B=1-442"
+        }
+      ]
+    },
+    {
+      "database": "PDB",
+      "id": "9NR3",
+      "properties": [
+        {
+          "key": "Method",
+          "value": "X-ray"
+        },
+        {
+          "key": "Resolution",
+          "value": "2.93 A"
+        },
+        {
+          "key": "Chains",
+          "value": "B=41-442"
+        }
+      ]
+    },
+    {
+      "database": "PDB",
+      "id": "9NWS",
+      "properties": [
+        {
+          "key": "Method",
+          "value": "EM"
+        },
+        {
+          "key": "Resolution",
+          "value": "2.70 A"
+        },
+        {
+          "key": "Chains",
+          "value": "B=1-442"
+        }
+      ]
+    },
+    {
+      "database": "PDB",
+      "id": "9NWT",
+      "properties": [
+        {
+          "key": "Method",
+          "value": "EM"
+        },
+        {
+          "key": "Resolution",
+          "value": "2.70 A"
+        },
+        {
+          "key": "Chains",
+          "value": "B=1-442"
+        }
+      ]
+    },
+    {
+      "database": "PDB",
+      "id": "9NYR",
+      "properties": [
+        {
+          "key": "Method",
+          "value": "EM"
+        },
+        {
+          "key": "Resolution",
+          "value": "3.90 A"
+        },
+        {
+          "key": "Chains",
+          "value": "B=40-442"
+        }
+      ]
+    },
+    {
+      "database": "PDB",
+      "id": "9O91",
+      "properties": [
+        {
+          "key": "Method",
+          "value": "X-ray"
+        },
+        {
+          "key": "Resolution",
+          "value": "1.86 A"
+        },
+        {
+          "key": "Chains",
+          "value": "A/C/E/G=318-426"
+        }
+      ]
+    },
+    {
+      "database": "PDB",
+      "id": "9ODR",
+      "properties": [
+        {
+          "key": "Method",
+          "value": "X-ray"
+        },
+        {
+          "key": "Resolution",
+          "value": "2.42 A"
+        },
+        {
+          "key": "Chains",
+          "value": "A/B/C/D=319-426"
+        }
+      ]
+    },
+    {
+      "database": "PDB",
+      "id": "9ODS",
+      "properties": [
+        {
+          "key": "Method",
+          "value": "X-ray"
+        },
+        {
+          "key": "Resolution",
+          "value": "2.61 A"
+        },
+        {
+          "key": "Chains",
+          "value": "A/B/C/D=319-426"
+        }
+      ]
+    },
+    {
+      "database": "PDB",
+      "id": "9OHQ",
+      "properties": [
+        {
+          "key": "Method",
+          "value": "X-ray"
+        },
+        {
+          "key": "Resolution",
+          "value": "1.60 A"
+        },
+        {
+          "key": "Chains",
+          "value": "A/C/E/G=319-426"
+        }
+      ]
+    },
+    {
+      "database": "PDB",
+      "id": "9OHR",
+      "properties": [
+        {
+          "key": "Method",
+          "value": "X-ray"
+        },
+        {
+          "key": "Resolution",
+          "value": "2.34 A"
+        },
+        {
+          "key": "Chains",
+          "value": "A/C/E/G=319-426"
+        }
+      ]
+    },
+    {
+      "database": "PDB",
+      "id": "9OS2",
+      "properties": [
+        {
+          "key": "Method",
+          "value": "EM"
+        },
+        {
+          "key": "Resolution",
+          "value": "2.50 A"
+        },
+        {
+          "key": "Chains",
+          "value": "B=47-424"
+        }
+      ]
+    },
+    {
+      "database": "PDB",
+      "id": "9OTY",
+      "properties": [
+        {
+          "key": "Method",
+          "value": "EM"
+        },
+        {
+          "key": "Resolution",
+          "value": "3.00 A"
+        },
+        {
+          "key": "Chains",
+          "value": "B=46-427"
+        }
+      ]
+    },
+    {
+      "database": "PDB",
+      "id": "9OUK",
+      "properties": [
+        {
+          "key": "Method",
+          "value": "EM"
+        },
+        {
+          "key": "Resolution",
+          "value": "2.69 A"
+        },
+        {
+          "key": "Chains",
+          "value": "B=1-442"
+        }
+      ]
+    },
+    {
+      "database": "PDB",
+      "id": "9OUL",
+      "properties": [
+        {
+          "key": "Method",
+          "value": "EM"
+        },
+        {
+          "key": "Resolution",
+          "value": "2.97 A"
+        },
+        {
+          "key": "Chains",
+          "value": "C=1-427"
+        }
+      ]
+    },
+    {
+      "database": "PDB",
+      "id": "9Q03",
+      "properties": [
+        {
+          "key": "Method",
+          "value": "EM"
+        },
+        {
+          "key": "Resolution",
+          "value": "3.15 A"
+        },
+        {
+          "key": "Chains",
+          "value": "C=1-442"
+        }
+      ]
+    },
+    {
+      "database": "PDB",
+      "id": "9Q22",
+      "properties": [
+        {
+          "key": "Method",
+          "value": "X-ray"
+        },
+        {
+          "key": "Resolution",
+          "value": "3.41 A"
+        },
+        {
+          "key": "Chains",
+          "value": "B=41-442"
+        }
+      ]
+    },
+    {
+      "database": "PDB",
+      "id": "9Q2D",
+      "properties": [
+        {
+          "key": "Method",
+          "value": "EM"
+        },
+        {
+          "key": "Resolution",
+          "value": "2.94 A"
+        },
+        {
+          "key": "Chains",
+          "value": "B=1-442"
+        }
+      ]
+    },
+    {
+      "database": "PDB",
+      "id": "9Q33",
+      "properties": [
+        {
+          "key": "Method",
+          "value": "EM"
+        },
+        {
+          "key": "Resolution",
+          "value": "3.20 A"
+        },
+        {
+          "key": "Chains",
+          "value": "B=1-442"
+        }
+      ]
+    },
+    {
+      "database": "PDB",
+      "id": "9SAF",
+      "properties": [
+        {
+          "key": "Method",
+          "value": "EM"
+        },
+        {
+          "key": "Resolution",
+          "value": "2.55 A"
+        },
+        {
+          "key": "Chains",
+          "value": "B=2-442"
+        }
+      ]
+    },
+    {
+      "database": "PDB",
+      "id": "9SAI",
+      "properties": [
+        {
+          "key": "Method",
+          "value": "EM"
+        },
+        {
+          "key": "Resolution",
+          "value": "2.66 A"
+        },
+        {
+          "key": "Chains",
+          "value": "B=2-442"
+        }
+      ]
+    },
+    {
+      "database": "PDB",
+      "id": "9SFM",
+      "properties": [
+        {
+          "key": "Method",
+          "value": "X-ray"
+        },
+        {
+          "key": "Resolution",
+          "value": "2.39 A"
+        },
+        {
+          "key": "Chains",
+          "value": "B=46-427"
+        }
+      ]
+    },
+    {
+      "database": "PDB",
+      "id": "9SQ4",
+      "properties": [
+        {
+          "key": "Method",
+          "value": "EM"
+        },
+        {
+          "key": "Resolution",
+          "value": "3.49 A"
+        },
+        {
+          "key": "Chains",
+          "value": "B=1-442"
+        }
+      ]
+    },
+    {
+      "database": "PDB",
+      "id": "9SQ5",
+      "properties": [
+        {
+          "key": "Method",
+          "value": "EM"
+        },
+        {
+          "key": "Resolution",
+          "value": "3.68 A"
+        },
+        {
+          "key": "Chains",
+          "value": "B=1-442"
+        }
+      ]
+    },
+    {
+      "database": "PDB",
+      "id": "9SQ6",
+      "properties": [
+        {
+          "key": "Method",
+          "value": "EM"
+        },
+        {
+          "key": "Resolution",
+          "value": "3.64 A"
+        },
+        {
+          "key": "Chains",
+          "value": "B=1-442"
+        }
+      ]
+    },
+    {
+      "database": "PDB",
+      "id": "9UUM",
+      "properties": [
+        {
+          "key": "Method",
+          "value": "EM"
+        },
+        {
+          "key": "Resolution",
+          "value": "3.41 A"
+        },
+        {
+          "key": "Chains",
+          "value": "C=41-442"
+        }
+      ]
+    },
+    {
+      "database": "PDB",
+      "id": "9V0A",
+      "properties": [
+        {
+          "key": "Method",
+          "value": "EM"
+        },
+        {
+          "key": "Resolution",
+          "value": "3.69 A"
+        },
+        {
+          "key": "Chains",
+          "value": "C=41-442"
+        }
+      ]
+    },
+    {
+      "database": "PDB",
+      "id": "9V0B",
+      "properties": [
+        {
+          "key": "Method",
+          "value": "EM"
+        },
+        {
+          "key": "Resolution",
+          "value": "3.54 A"
+        },
+        {
+          "key": "Chains",
+          "value": "C=41-442"
+        }
+      ]
+    },
+    {
+      "database": "PDB",
+      "id": "9V0F",
+      "properties": [
+        {
+          "key": "Method",
+          "value": "EM"
+        },
+        {
+          "key": "Resolution",
+          "value": "3.71 A"
+        },
+        {
+          "key": "Chains",
+          "value": "C=41-442"
+        }
+      ]
+    },
+    {
+      "database": "PDB",
+      "id": "9W2F",
+      "properties": [
+        {
+          "key": "Method",
+          "value": "EM"
+        },
+        {
+          "key": "Resolution",
+          "value": "3.40 A"
+        },
+        {
+          "key": "Chains",
+          "value": "B=45-425"
+        }
+      ]
+    },
+    {
+      "database": "PDB",
+      "id": "9Y7D",
+      "properties": [
+        {
+          "key": "Method",
+          "value": "EM"
+        },
+        {
+          "key": "Resolution",
+          "value": "3.26 A"
+        },
+        {
+          "key": "Chains",
+          "value": "B=40-442"
+        }
+      ]
+    },
+    {
+      "database": "PDB",
+      "id": "9YA9",
+      "properties": [
+        {
+          "key": "Method",
+          "value": "EM"
+        },
+        {
+          "key": "Resolution",
+          "value": "3.09 A"
+        },
+        {
+          "key": "Chains",
+          "value": "C=1-442"
+        }
+      ]
+    },
+    {
+      "database": "AlphaFoldDB",
+      "id": "Q96SW2",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "EMDB",
+      "id": "EMD-27012",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "EMDB",
+      "id": "EMD-27234",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "EMDB",
+      "id": "EMD-27235",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "EMDB",
+      "id": "EMD-27236",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "EMDB",
+      "id": "EMD-27237",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "EMDB",
+      "id": "EMD-27238",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "EMDB",
+      "id": "EMD-27239",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "EMDB",
+      "id": "EMD-27240",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "EMDB",
+      "id": "EMD-27241",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "EMDB",
+      "id": "EMD-27242",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "EMDB",
+      "id": "EMD-41423",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "EMDB",
+      "id": "EMD-41424",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "EMDB",
+      "id": "EMD-41425",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "EMDB",
+      "id": "EMD-41777",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "EMDB",
+      "id": "EMD-41778",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "EMDB",
+      "id": "EMD-41779",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "EMDB",
+      "id": "EMD-42247",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "EMDB",
+      "id": "EMD-46464",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "EMDB",
+      "id": "EMD-46465",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "EMDB",
+      "id": "EMD-47111",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "EMDB",
+      "id": "EMD-47174",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "EMDB",
+      "id": "EMD-47268",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "EMDB",
+      "id": "EMD-47269",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "EMDB",
+      "id": "EMD-49892",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "EMDB",
+      "id": "EMD-49893",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "EMDB",
+      "id": "EMD-49942",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "EMDB",
+      "id": "EMD-51881",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "EMDB",
+      "id": "EMD-52330",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "EMDB",
+      "id": "EMD-52331",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "EMDB",
+      "id": "EMD-54690",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "EMDB",
+      "id": "EMD-54691",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "EMDB",
+      "id": "EMD-55106",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "EMDB",
+      "id": "EMD-55107",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "EMDB",
+      "id": "EMD-55108",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "EMDB",
+      "id": "EMD-64512",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "EMDB",
+      "id": "EMD-64659",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "EMDB",
+      "id": "EMD-64660",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "EMDB",
+      "id": "EMD-64663",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "EMDB",
+      "id": "EMD-65569",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "EMDB",
+      "id": "EMD-69221",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "EMDB",
+      "id": "EMD-69482",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "EMDB",
+      "id": "EMD-69484",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "EMDB",
+      "id": "EMD-69485",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "EMDB",
+      "id": "EMD-70776",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "EMDB",
+      "id": "EMD-70777",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "EMDB",
+      "id": "EMD-70778",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "EMDB",
+      "id": "EMD-70781",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "EMDB",
+      "id": "EMD-70782",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "EMDB",
+      "id": "EMD-70783",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "EMDB",
+      "id": "EMD-70784",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "EMDB",
+      "id": "EMD-70788",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "EMDB",
+      "id": "EMD-70789",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "EMDB",
+      "id": "EMD-70790",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "EMDB",
+      "id": "EMD-70791",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "EMDB",
+      "id": "EMD-70795",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "EMDB",
+      "id": "EMD-70796",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "EMDB",
+      "id": "EMD-70799",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "EMDB",
+      "id": "EMD-70801",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "EMDB",
+      "id": "EMD-70802",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "EMDB",
+      "id": "EMD-70803",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "EMDB",
+      "id": "EMD-70804",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "EMDB",
+      "id": "EMD-70827",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "EMDB",
+      "id": "EMD-70835",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "EMDB",
+      "id": "EMD-70836",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "EMDB",
+      "id": "EMD-70862",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "EMDB",
+      "id": "EMD-70865",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "EMDB",
+      "id": "EMD-70866",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "EMDB",
+      "id": "EMD-70867",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "EMDB",
+      "id": "EMD-70868",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "EMDB",
+      "id": "EMD-70869",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "EMDB",
+      "id": "EMD-70870",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "EMDB",
+      "id": "EMD-72086",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "EMDB",
+      "id": "EMD-72160",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "EMDB",
+      "id": "EMD-72178",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "EMDB",
+      "id": "EMD-72209",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "EMDB",
+      "id": "EMD-72215",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "EMDB",
+      "id": "EMD-72653",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "EMDB",
+      "id": "EMD-72725",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "EMDB",
+      "id": "EMD-75038",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "EMDB",
+      "id": "EMD-75840",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "SMR",
+      "id": "Q96SW2",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "BioGRID",
+      "id": "119360",
+      "properties": [
+        {
+          "key": "Interactions",
+          "value": "293"
+        }
+      ]
+    },
+    {
+      "database": "ComplexPortal",
+      "id": "CPX-2759",
+      "properties": [
+        {
+          "key": "EntryName",
+          "value": "CRL4-CRBN E3 ubiquitin ligase complex, CUL4A variant"
+        }
+      ]
+    },
+    {
+      "database": "ComplexPortal",
+      "id": "CPX-2762",
+      "properties": [
+        {
+          "key": "EntryName",
+          "value": "CRL4-CRBN E3 ubiquitin ligase complex, CUL4B variant"
+        }
+      ]
+    },
+    {
+      "database": "CORUM",
+      "id": "Q96SW2",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "DIP",
+      "id": "DIP-53521N",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "FunCoup",
+      "id": "Q96SW2",
+      "properties": [
+        {
+          "key": "Number of interactors",
+          "value": "4077"
+        }
+      ]
+    },
+    {
+      "database": "IntAct",
+      "id": "Q96SW2",
+      "properties": [
+        {
+          "key": "Interactions",
+          "value": "45"
+        }
+      ]
+    },
+    {
+      "database": "STRING",
+      "id": "9606.ENSP00000231948",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "BindingDB",
+      "id": "Q96SW2",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "ChEMBL",
+      "id": "CHEMBL3763008",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "DrugBank",
+      "id": "DB14857",
+      "properties": [
+        {
+          "key": "GenericName",
+          "value": "Avadomide"
+        }
+      ]
+    },
+    {
+      "database": "DrugBank",
+      "id": "DB12101",
+      "properties": [
+        {
+          "key": "GenericName",
+          "value": "Iberdomide"
+        }
+      ]
+    },
+    {
+      "database": "DrugBank",
+      "id": "DB00480",
+      "properties": [
+        {
+          "key": "GenericName",
+          "value": "Lenalidomide"
+        }
+      ]
+    },
+    {
+      "database": "DrugBank",
+      "id": "DB08910",
+      "properties": [
+        {
+          "key": "GenericName",
+          "value": "Pomalidomide"
+        }
+      ]
+    },
+    {
+      "database": "DrugBank",
+      "id": "DB01041",
+      "properties": [
+        {
+          "key": "GenericName",
+          "value": "Thalidomide"
+        }
+      ]
+    },
+    {
+      "database": "DrugCentral",
+      "id": "Q96SW2",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "GuidetoPHARMACOLOGY",
+      "id": "3086",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "TCDB",
+      "id": "8.A.162.1.1",
+      "properties": [
+        {
+          "key": "FamilyName",
+          "value": "the cereblon (crbn) family"
+        }
+      ]
+    },
+    {
+      "database": "GlyGen",
+      "id": "Q96SW2",
+      "properties": [
+        {
+          "key": "glycosylation",
+          "value": "1 site, 1 N-linked glycan (1 site)"
+        }
+      ]
+    },
+    {
+      "database": "iPTMnet",
+      "id": "Q96SW2",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "PhosphoSitePlus",
+      "id": "Q96SW2",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "BioMuta",
+      "id": "CRBN",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "DMDM",
+      "id": "73918916",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "jPOST",
+      "id": "Q96SW2",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "MassIVE",
+      "id": "Q96SW2",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "PaxDb",
+      "id": "9606-ENSP00000231948",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "PeptideAtlas",
+      "id": "Q96SW2",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "ProteomicsDB",
+      "id": "78157",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ],
+      "isoformId": "Q96SW2-1"
+    },
+    {
+      "database": "ProteomicsDB",
+      "id": "78158",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ],
+      "isoformId": "Q96SW2-2"
+    },
+    {
+      "database": "Pumba",
+      "id": "Q96SW2",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "Antibodypedia",
+      "id": "25089",
+      "properties": [
+        {
+          "key": "antibodies",
+          "value": "187 antibodies from 32 providers"
+        }
+      ]
+    },
+    {
+      "database": "DNASU",
+      "id": "51185",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "Ensembl",
+      "id": "ENST00000231948.9",
+      "properties": [
+        {
+          "key": "ProteinId",
+          "value": "ENSP00000231948.4"
+        },
+        {
+          "key": "GeneId",
+          "value": "ENSG00000113851.17"
+        }
+      ],
+      "isoformId": "Q96SW2-1"
+    },
+    {
+      "database": "Ensembl",
+      "id": "ENST00000432408.6",
+      "properties": [
+        {
+          "key": "ProteinId",
+          "value": "ENSP00000412499.2"
+        },
+        {
+          "key": "GeneId",
+          "value": "ENSG00000113851.17"
+        }
+      ],
+      "isoformId": "Q96SW2-2"
+    },
+    {
+      "database": "GeneID",
+      "id": "51185",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "KEGG",
+      "id": "hsa:51185",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "MANE-Select",
+      "id": "ENST00000231948.9",
+      "properties": [
+        {
+          "key": "ProteinId",
+          "value": "ENSP00000231948.4"
+        },
+        {
+          "key": "RefSeqNucleotideId",
+          "value": "NM_016302.4"
+        },
+        {
+          "key": "RefSeqProteinId",
+          "value": "NP_057386.2"
+        }
+      ]
+    },
+    {
+      "database": "UCSC",
+      "id": "uc003bpq.4",
+      "properties": [
+        {
+          "key": "OrganismName",
+          "value": "human"
+        }
+      ],
+      "isoformId": "Q96SW2-1"
+    },
+    {
+      "database": "AGR",
+      "id": "HGNC:30185",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "CIViC",
+      "id": "51185",
+      "properties": [
+        {
+          "key": "Number of evidences",
+          "value": "1 evidence item across 2 molecular profiles"
+        }
+      ]
+    },
+    {
+      "database": "ClinPGx",
+      "id": "PA134926851",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "CTD",
+      "id": "51185",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "DisGeNET",
+      "id": "51185",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "GeneCards",
+      "id": "CRBN",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "HGNC",
+      "id": "HGNC:30185",
+      "properties": [
+        {
+          "key": "GeneName",
+          "value": "CRBN"
+        }
+      ]
+    },
+    {
+      "database": "HPA",
+      "id": "ENSG00000113851",
+      "properties": [
+        {
+          "key": "ExpressionPatterns",
+          "value": "Low tissue specificity"
+        }
+      ]
+    },
+    {
+      "database": "MalaCards",
+      "id": "CRBN",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "MIM",
+      "id": "607417",
+      "properties": [
+        {
+          "key": "Type",
+          "value": "phenotype"
+        }
+      ]
+    },
+    {
+      "database": "MIM",
+      "id": "609262",
+      "properties": [
+        {
+          "key": "Type",
+          "value": "gene"
+        }
+      ]
+    },
+    {
+      "database": "OpenTargets",
+      "id": "ENSG00000113851",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "Orphanet",
+      "id": "88616",
+      "properties": [
+        {
+          "key": "Disease",
+          "value": "Autosomal recessive non-syndromic intellectual disability"
+        }
+      ]
+    },
+    {
+      "database": "VEuPathDB",
+      "id": "HostDB:ENSG00000113851",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "eggNOG",
+      "id": "KOG1400",
+      "properties": [
+        {
+          "key": "ToxonomicScope",
+          "value": "Eukaryota"
+        }
+      ]
+    },
+    {
+      "database": "GeneTree",
+      "id": "ENSGT00390000016404",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "HOGENOM",
+      "id": "CLU_025648_1_1_1",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "InParanoid",
+      "id": "Q96SW2",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "OMA",
+      "id": "AANYTWW",
+      "properties": [
+        {
+          "key": "Fingerprint",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "OrthoDB",
+      "id": "267517at2759",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "PAN-GO",
+      "id": "Q96SW2",
+      "properties": [
+        {
+          "key": "Number of GO annotations",
+          "value": "5 GO annotations based on evolutionary models"
+        }
+      ]
+    },
+    {
+      "database": "PhylomeDB",
+      "id": "Q96SW2",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "PathwayCommons",
+      "id": "Q96SW2",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "Reactome",
+      "id": "R-HSA-9679191",
+      "properties": [
+        {
+          "key": "PathwayName",
+          "value": "Potential therapeutics for SARS"
+        }
+      ]
+    },
+    {
+      "database": "SignaLink",
+      "id": "Q96SW2",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "SIGNOR",
+      "id": "Q96SW2",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "UniPathway",
+      "id": "UPA00143",
+      "properties": [
+        {
+          "key": "RectionId",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "Agora",
+      "id": "ENSG00000113851",
+      "properties": [
+        {
+          "key": "NominatedTarget",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "BioGRID-ORCS",
+      "id": "51185",
+      "properties": [
+        {
+          "key": "hits",
+          "value": "35 hits in 1204 CRISPR screens"
+        }
+      ]
+    },
+    {
+      "database": "ChiTaRS",
+      "id": "CRBN",
+      "properties": [
+        {
+          "key": "OrganismName",
+          "value": "human"
+        }
+      ]
+    },
+    {
+      "database": "EvolutionaryTrace",
+      "id": "Q96SW2",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "GeneWiki",
+      "id": "Cereblon",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "GenomeRNAi",
+      "id": "51185",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "Pharos",
+      "id": "Q96SW2",
+      "properties": [
+        {
+          "key": "DevelopmentLevel",
+          "value": "Tclin"
+        }
+      ]
+    },
+    {
+      "database": "PRO",
+      "id": "PR:Q96SW2",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "Proteomes",
+      "id": "UP000005640",
+      "properties": [
+        {
+          "key": "Component",
+          "value": "Chromosome 3"
+        }
+      ]
+    },
+    {
+      "database": "RNAct",
+      "id": "Q96SW2",
+      "properties": [
+        {
+          "key": "moleculeType",
+          "value": "protein"
+        }
+      ]
+    },
+    {
+      "database": "Bgee",
+      "id": "ENSG00000113851",
+      "properties": [
+        {
+          "key": "ExpressionPatterns",
+          "value": "Expressed in calcaneal tendon and 202 other cell types or tissues"
+        }
+      ]
+    },
+    {
+      "database": "ExpressionAtlas",
+      "id": "Q96SW2",
+      "properties": [
+        {
+          "key": "ExpressionPatterns",
+          "value": "baseline and differential"
+        }
+      ]
+    },
+    {
+      "database": "GO",
+      "id": "GO:0031464",
+      "properties": [
+        {
+          "key": "GoTerm",
+          "value": "C:Cul4A-RING E3 ubiquitin ligase complex"
+        },
+        {
+          "key": "GoEvidenceType",
+          "value": "IDA:UniProtKB"
+        }
+      ],
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0000314",
+          "source": "PubMed",
+          "id": "20223979"
+        }
+      ]
+    },
+    {
+      "database": "GO",
+      "id": "GO:0031465",
+      "properties": [
+        {
+          "key": "GoTerm",
+          "value": "C:Cul4B-RING E3 ubiquitin ligase complex"
+        },
+        {
+          "key": "GoEvidenceType",
+          "value": "NAS:ComplexPortal"
+        }
+      ],
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0000303",
+          "source": "PubMed",
+          "id": "25108355"
+        }
+      ]
+    },
+    {
+      "database": "GO",
+      "id": "GO:0005737",
+      "properties": [
+        {
+          "key": "GoTerm",
+          "value": "C:cytoplasm"
+        },
+        {
+          "key": "GoEvidenceType",
+          "value": "IDA:UniProtKB"
+        }
+      ],
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0000314",
+          "source": "PubMed",
+          "id": "20223979"
+        }
+      ]
+    },
+    {
+      "database": "GO",
+      "id": "GO:0005829",
+      "properties": [
+        {
+          "key": "GoTerm",
+          "value": "C:cytosol"
+        },
+        {
+          "key": "GoEvidenceType",
+          "value": "TAS:Reactome"
+        }
+      ]
+    },
+    {
+      "database": "GO",
+      "id": "GO:0016020",
+      "properties": [
+        {
+          "key": "GoTerm",
+          "value": "C:membrane"
+        },
+        {
+          "key": "GoEvidenceType",
+          "value": "IEA:UniProtKB-SubCell"
+        }
+      ]
+    },
+    {
+      "database": "GO",
+      "id": "GO:0005634",
+      "properties": [
+        {
+          "key": "GoTerm",
+          "value": "C:nucleus"
+        },
+        {
+          "key": "GoEvidenceType",
+          "value": "IDA:UniProtKB"
+        }
+      ],
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0000314",
+          "source": "PubMed",
+          "id": "20223979"
+        }
+      ]
+    },
+    {
+      "database": "GO",
+      "id": "GO:0048471",
+      "properties": [
+        {
+          "key": "GoTerm",
+          "value": "C:perinuclear region of cytoplasm"
+        },
+        {
+          "key": "GoEvidenceType",
+          "value": "IEA:Ensembl"
+        }
+      ]
+    },
+    {
+      "database": "GO",
+      "id": "GO:0044325",
+      "properties": [
+        {
+          "key": "GoTerm",
+          "value": "F:transmembrane transporter binding"
+        },
+        {
+          "key": "GoEvidenceType",
+          "value": "IEA:Ensembl"
+        }
+      ]
+    },
+    {
+      "database": "GO",
+      "id": "GO:1990756",
+      "properties": [
+        {
+          "key": "GoTerm",
+          "value": "F:ubiquitin-like ligase-substrate adaptor activity"
+        },
+        {
+          "key": "GoEvidenceType",
+          "value": "IDA:GO_Central"
+        }
+      ],
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0000314",
+          "source": "PubMed",
+          "id": "20223979"
+        }
+      ]
+    },
+    {
+      "database": "GO",
+      "id": "GO:0035641",
+      "properties": [
+        {
+          "key": "GoTerm",
+          "value": "P:locomotory exploration behavior"
+        },
+        {
+          "key": "GoEvidenceType",
+          "value": "IEA:Ensembl"
+        }
+      ]
+    },
+    {
+      "database": "GO",
+      "id": "GO:0034766",
+      "properties": [
+        {
+          "key": "GoTerm",
+          "value": "P:negative regulation of monoatomic ion transmembrane transport"
+        },
+        {
+          "key": "GoEvidenceType",
+          "value": "IEA:Ensembl"
+        }
+      ]
+    },
+    {
+      "database": "GO",
+      "id": "GO:0031333",
+      "properties": [
+        {
+          "key": "GoTerm",
+          "value": "P:negative regulation of protein-containing complex assembly"
+        },
+        {
+          "key": "GoEvidenceType",
+          "value": "IEA:Ensembl"
+        }
+      ]
+    },
+    {
+      "database": "GO",
+      "id": "GO:0031334",
+      "properties": [
+        {
+          "key": "GoTerm",
+          "value": "P:positive regulation of protein-containing complex assembly"
+        },
+        {
+          "key": "GoEvidenceType",
+          "value": "IEA:Ensembl"
+        }
+      ]
+    },
+    {
+      "database": "GO",
+      "id": "GO:0030177",
+      "properties": [
+        {
+          "key": "GoTerm",
+          "value": "P:positive regulation of Wnt signaling pathway"
+        },
+        {
+          "key": "GoEvidenceType",
+          "value": "IMP:FlyBase"
+        }
+      ],
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0000315",
+          "source": "PubMed",
+          "id": "34489457"
+        }
+      ]
+    },
+    {
+      "database": "GO",
+      "id": "GO:0043161",
+      "properties": [
+        {
+          "key": "GoTerm",
+          "value": "P:proteasome-mediated ubiquitin-dependent protein catabolic process"
+        },
+        {
+          "key": "GoEvidenceType",
+          "value": "IMP:UniProtKB"
+        }
+      ],
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0000315",
+          "source": "PubMed",
+          "id": "20223979"
+        }
+      ]
+    },
+    {
+      "database": "GO",
+      "id": "GO:0016567",
+      "properties": [
+        {
+          "key": "GoTerm",
+          "value": "P:protein ubiquitination"
+        },
+        {
+          "key": "GoEvidenceType",
+          "value": "IMP:UniProtKB"
+        }
+      ],
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0000315",
+          "source": "PubMed",
+          "id": "20223979"
+        }
+      ]
+    },
+    {
+      "database": "CDD",
+      "id": "cd15777",
+      "properties": [
+        {
+          "key": "EntryName",
+          "value": "CRBN_C_like"
+        },
+        {
+          "key": "MatchStatus",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "database": "FunFam",
+      "id": "1.20.58.1480:FF:000004",
+      "properties": [
+        {
+          "key": "EntryName",
+          "value": "Cereblon, isoform CRA_c"
+        },
+        {
+          "key": "MatchStatus",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "database": "FunFam",
+      "id": "2.30.130.40:FF:000002",
+      "properties": [
+        {
+          "key": "EntryName",
+          "value": "Cereblon, isoform CRA_c"
+        },
+        {
+          "key": "MatchStatus",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "database": "FunFam",
+      "id": "2.170.150.20:FF:000007",
+      "properties": [
+        {
+          "key": "EntryName",
+          "value": "Protein cereblon"
+        },
+        {
+          "key": "MatchStatus",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "database": "Gene3D",
+      "id": "1.20.58.1480",
+      "properties": [
+        {
+          "key": "EntryName",
+          "value": "-"
+        },
+        {
+          "key": "MatchStatus",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "database": "Gene3D",
+      "id": "2.30.130.40",
+      "properties": [
+        {
+          "key": "EntryName",
+          "value": "LON domain-like"
+        },
+        {
+          "key": "MatchStatus",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "database": "Gene3D",
+      "id": "2.170.150.20",
+      "properties": [
+        {
+          "key": "EntryName",
+          "value": "Peptide methionine sulfoxide reductase"
+        },
+        {
+          "key": "MatchStatus",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "database": "InterPro",
+      "id": "IPR034750",
+      "properties": [
+        {
+          "key": "EntryName",
+          "value": "CULT"
+        }
+      ]
+    },
+    {
+      "database": "InterPro",
+      "id": "IPR003111",
+      "properties": [
+        {
+          "key": "EntryName",
+          "value": "Lon_prtase_N"
+        }
+      ]
+    },
+    {
+      "database": "InterPro",
+      "id": "IPR046336",
+      "properties": [
+        {
+          "key": "EntryName",
+          "value": "Lon_prtase_N_sf"
+        }
+      ]
+    },
+    {
+      "database": "InterPro",
+      "id": "IPR015947",
+      "properties": [
+        {
+          "key": "EntryName",
+          "value": "PUA-like_sf"
+        }
+      ]
+    },
+    {
+      "database": "InterPro",
+      "id": "IPR004910",
+      "properties": [
+        {
+          "key": "EntryName",
+          "value": "Yippee/Mis18/Cereblon"
+        }
+      ]
+    },
+    {
+      "database": "PANTHER",
+      "id": "PTHR14255",
+      "properties": [
+        {
+          "key": "EntryName",
+          "value": "CEREBLON"
+        },
+        {
+          "key": "MatchStatus",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "database": "PANTHER",
+      "id": "PTHR14255:SF4",
+      "properties": [
+        {
+          "key": "EntryName",
+          "value": "PROTEIN CEREBLON"
+        },
+        {
+          "key": "MatchStatus",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "database": "Pfam",
+      "id": "PF02190",
+      "properties": [
+        {
+          "key": "EntryName",
+          "value": "LON_substr_bdg"
+        },
+        {
+          "key": "MatchStatus",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "database": "Pfam",
+      "id": "PF03226",
+      "properties": [
+        {
+          "key": "EntryName",
+          "value": "Yippee-Mis18"
+        },
+        {
+          "key": "MatchStatus",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "database": "SMART",
+      "id": "SM00464",
+      "properties": [
+        {
+          "key": "EntryName",
+          "value": "LON"
+        },
+        {
+          "key": "MatchStatus",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "database": "SUPFAM",
+      "id": "SSF88697",
+      "properties": [
+        {
+          "key": "EntryName",
+          "value": "PUA domain-like"
+        },
+        {
+          "key": "MatchStatus",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "database": "PROSITE",
+      "id": "PS51788",
+      "properties": [
+        {
+          "key": "EntryName",
+          "value": "CULT"
+        },
+        {
+          "key": "MatchStatus",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "database": "PROSITE",
+      "id": "PS51787",
+      "properties": [
+        {
+          "key": "EntryName",
+          "value": "LON_N"
+        },
+        {
+          "key": "MatchStatus",
+          "value": "1"
+        }
+      ]
+    }
+  ],
+  "sequence": {
+    "value": "MAGEGDQQDAAHNMGNHLPLLPAESEEEDEMEVEDQDSKEAKKPNIINFDTSLPTSHTYLGADMEEFHGRTLHDDDSCQVIPVLPQVMMILIPGQTLPLQLFHPQEVSMVRNLIQKDRTFAVLAYSNVQEREAQFGTTAEIYAYREEQDFGIEIVKVKAIGRQRFKVLELRTQSDGIQQAKVQILPECVLPSTMSAVQLESLNKCQIFPSKPVSREDQCSYKWWQKYQKRKFHCANLTSWPRWLYSLYDAETLMDRIKKQLREWDENLKDDSLPSNPIDFSYRVAACLPIDDVLRIQLLKIGSAIQRLRCELDIMNKCTSLCCKQCQETEITTKNEIFSLSLCGPMAAYVNPHGYVHETLTVYKACNLNLIGRPSTEHSWFPGYAWTVAQCKICASHIGWKFTATKKDMSPQKFWGLTRSALLPTIPDTEDEISPDKVILCL",
+    "length": 442,
+    "molWeight": 50546,
+    "crc64": "90DF77D98A8BEAA8",
+    "md5": "6322EFB1BD9F9859167C6800B30ED7EA"
+  },
+  "extraAttributes": {
+    "countByCommentType": {
+      "FUNCTION": 1,
+      "PATHWAY": 1,
+      "SUBUNIT": 1,
+      "INTERACTION": 10,
+      "SUBCELLULAR LOCATION": 1,
+      "ALTERNATIVE PRODUCTS": 2,
+      "TISSUE SPECIFICITY": 1,
+      "DOMAIN": 1,
+      "PTM": 1,
+      "DISEASE": 1,
+      "MISCELLANEOUS": 1,
+      "SIMILARITY": 1,
+      "CAUTION": 1,
+      "SEQUENCE CAUTION": 3,
+      "WEB RESOURCE": 1
+    },
+    "countByFeatureType": {
+      "Chain": 1,
+      "Domain": 2,
+      "Region": 1,
+      "Compositional bias": 1,
+      "Binding site": 7,
+      "Modified residue": 1,
+      "Alternative sequence": 1,
+      "Natural variant": 1,
+      "Mutagenesis": 3,
+      "Sequence conflict": 4,
+      "Turn": 7,
+      "Helix": 17,
+      "Beta strand": 24
+    },
+    "uniParcId": "UPI000006E62A"
+  }
+}

@@ -1,0 +1,150 @@
+{
+  "data": {
+    "entries": [
+      {
+        "rcsb_id": "6NJS",
+        "struct": {
+          "title": "Stat3 Core in complex with compound SD36"
+        },
+        "rcsb_entry_info": {
+          "resolution_combined": [
+            2.7
+          ]
+        },
+        "exptl": [
+          {
+            "method": "X-RAY DIFFRACTION"
+          }
+        ]
+      },
+      {
+        "rcsb_id": "6NUQ",
+        "struct": {
+          "title": "Stat3 Core in complex with compound SI109"
+        },
+        "rcsb_entry_info": {
+          "resolution_combined": [
+            3.15
+          ]
+        },
+        "exptl": [
+          {
+            "method": "X-RAY DIFFRACTION"
+          }
+        ]
+      },
+      {
+        "rcsb_id": "1BF5",
+        "struct": {
+          "title": "TYROSINE PHOSPHORYLATED STAT-1/DNA COMPLEX"
+        },
+        "rcsb_entry_info": {
+          "resolution_combined": [
+            2.9
+          ]
+        },
+        "exptl": [
+          {
+            "method": "X-RAY DIFFRACTION"
+          }
+        ]
+      },
+      {
+        "rcsb_id": "1Y1U",
+        "struct": {
+          "title": "Structure of unphosphorylated STAT5a"
+        },
+        "rcsb_entry_info": {
+          "resolution_combined": [
+            3.21
+          ]
+        },
+        "exptl": [
+          {
+            "method": "X-RAY DIFFRACTION"
+          }
+        ]
+      },
+      {
+        "rcsb_id": "4CI1",
+        "struct": {
+          "title": "Structure of the DDB1-CRBN E3 ubiquitin ligase bound to thalidomide"
+        },
+        "rcsb_entry_info": {
+          "resolution_combined": [
+            2.98
+          ]
+        },
+        "exptl": [
+          {
+            "method": "X-RAY DIFFRACTION"
+          }
+        ]
+      },
+      {
+        "rcsb_id": "5FQD",
+        "struct": {
+          "title": "Structural basis of Lenalidomide induced CK1a degradation by the crl4crbn ubiquitin ligase"
+        },
+        "rcsb_entry_info": {
+          "resolution_combined": [
+            2.45
+          ]
+        },
+        "exptl": [
+          {
+            "method": "X-RAY DIFFRACTION"
+          }
+        ]
+      },
+      {
+        "rcsb_id": "4W9H",
+        "struct": {
+          "title": "pVHL:EloB:EloC in complex with (2S,4R)-1-((S)-2-acetamido-3,3-dimethylbutanoyl)-4-hydroxy-N-(4-(4-methylthiazol-5-yl)benzyl)pyrrolidine-2-carboxamide (ligand 7)"
+        },
+        "rcsb_entry_info": {
+          "resolution_combined": [
+            2.1
+          ]
+        },
+        "exptl": [
+          {
+            "method": "X-RAY DIFFRACTION"
+          }
+        ]
+      },
+      {
+        "rcsb_id": "5T35",
+        "struct": {
+          "title": "The PROTAC MZ1 in complex with the second bromodomain of Brd4 and pVHL:ElonginC:ElonginB"
+        },
+        "rcsb_entry_info": {
+          "resolution_combined": [
+            2.7
+          ]
+        },
+        "exptl": [
+          {
+            "method": "X-RAY DIFFRACTION"
+          }
+        ]
+      },
+      {
+        "rcsb_id": "2YXJ",
+        "struct": {
+          "title": "Crystal structure of Bcl-xL in complex with ABT-737"
+        },
+        "rcsb_entry_info": {
+          "resolution_combined": [
+            2.2
+          ]
+        },
+        "exptl": [
+          {
+            "method": "X-RAY DIFFRACTION"
+          }
+        ]
+      }
+    ]
+  }
+}

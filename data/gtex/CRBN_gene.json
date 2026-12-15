@@ -1,0 +1,27 @@
+{
+  "data": [
+    {
+      "chromosome": "chr3",
+      "dataSource": "HAVANA",
+      "description": "cereblon [Source:HGNC Symbol;Acc:HGNC:30185]",
+      "end": 3179727,
+      "entrezGeneId": 51185,
+      "gencodeId": "ENSG00000113851.16",
+      "gencodeVersion": "v39",
+      "geneStatus": "",
+      "geneSymbol": "CRBN",
+      "geneSymbolUpper": "CRBN",
+      "geneType": "protein coding",
+      "genomeBuild": "GRCh38/hg38",
+      "start": 3144711,
+      "strand": "-",
+      "tss": 3179727
+    }
+  ],
+  "paging_info": {
+    "numberOfPages": 1,
+    "page": 0,
+    "maxItemsPerPage": 250,
+    "totalNumberOfItems": 1
+  }
+}

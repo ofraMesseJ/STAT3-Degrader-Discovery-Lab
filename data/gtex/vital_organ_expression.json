@@ -1,0 +1,74 @@
+{
+  "STAT3": {
+    "Heart_Left_Ventricle": 37.4426,
+    "Brain_Cortex": 20.2428,
+    "Liver": 75.8996,
+    "Kidney_Cortex": 45.9203,
+    "Lung": 160.229,
+    "Whole_Blood": 101.59
+  },
+  "STAT1": {
+    "Heart_Left_Ventricle": 8.2045,
+    "Brain_Cortex": 12.2471,
+    "Liver": 13.1331,
+    "Kidney_Cortex": 18.7469,
+    "Lung": 44.7653,
+    "Whole_Blood": 25.041
+  },
+  "STAT5A": {
+    "Heart_Left_Ventricle": 6.4596,
+    "Brain_Cortex": 2.8239,
+    "Liver": 4.6798,
+    "Kidney_Cortex": 11.882,
+    "Lung": 42.3649,
+    "Whole_Blood": 46.3339
+  },
+  "STAT5B": {
+    "Heart_Left_Ventricle": 14.4817,
+    "Brain_Cortex": 26.2646,
+    "Liver": 18.6053,
+    "Kidney_Cortex": 25.0608,
+    "Lung": 75.3237,
+    "Whole_Blood": 162.919
+  },
+  "CRBN": {
+    "Heart_Left_Ventricle": 10.0965,
+    "Brain_Cortex": 20.219,
+    "Liver": 9.5712,
+    "Kidney_Cortex": 10.3482,
+    "Lung": 28.2529,
+    "Whole_Blood": 10.0875
+  },
+  "VHL": {
+    "Heart_Left_Ventricle": 4.7036,
+    "Brain_Cortex": 13.964,
+    "Liver": 11.3364,
+    "Kidney_Cortex": 10.2208,
+    "Lung": 25.1554,
+    "Whole_Blood": 22.5703
+  },
+  "BCL2L1": {
+    "Heart_Left_Ventricle": 32.5877,
+    "Brain_Cortex": 57.9015,
+    "Liver": 42.2664,
+    "Kidney_Cortex": 74.2477,
+    "Lung": 142.676,
+    "Whole_Blood": 159.682
+  },
+  "GSPT1": {
+    "Heart_Left_Ventricle": 16.872,
+    "Brain_Cortex": 19.5307,
+    "Liver": 15.0607,
+    "Kidney_Cortex": 17.4966,
+    "Lung": 44.3947,
+    "Whole_Blood": 28.0947
+  },
+  "IKZF1": {
+    "Heart_Left_Ventricle": 0.246,
+    "Brain_Cortex": 0.2749,
+    "Liver": 0.8946,
+    "Kidney_Cortex": 0.5031,
+    "Lung": 11.376,
+    "Whole_Blood": 36.1667
+  }
+}

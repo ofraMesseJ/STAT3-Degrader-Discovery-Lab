@@ -1,0 +1,18 @@
+{
+  "job_id": "MON-12-GPU-SWEEP",
+  "mon_id": "MON-12",
+  "job_type": "parameter_sweep",
+  "status": "completed",
+  "input_sha256": "d7b734e8c481740962af05cecde4503dbc9fc75d6359feec68c17f602d444669",
+  "metrics": {
+    "backend": "numpy_cpu",
+    "n_batches": 8,
+    "n_samples_per_batch": 4096,
+    "global_min_objective": -0.242938,
+    "mean_objective": 1.272098
+  },
+  "device": "cpu",
+  "completed_utc": "2026-12-15T15:33:28Z",
+  "output_sha256": "09ac7e7afdc22bfa1f3eb5ee5106c45f0fecf08f9726ec578f7fdab7bce7905a",
+  "error": null
+}

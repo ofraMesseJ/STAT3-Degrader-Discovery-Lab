@@ -1,0 +1,27 @@
+{
+  "data": [
+    {
+      "chromosome": "chr3",
+      "dataSource": "HAVANA",
+      "description": "von Hippel-Lindau tumor suppressor [Source:HGNC Symbol;Acc:HGNC:12687]",
+      "end": 10153667,
+      "entrezGeneId": 7428,
+      "gencodeId": "ENSG00000134086.8",
+      "gencodeVersion": "v39",
+      "geneStatus": "",
+      "geneSymbol": "VHL",
+      "geneSymbolUpper": "VHL",
+      "geneType": "protein coding",
+      "genomeBuild": "GRCh38/hg38",
+      "start": 10141778,
+      "strand": "+",
+      "tss": 10141778
+    }
+  ],
+  "paging_info": {
+    "numberOfPages": 1,
+    "page": 0,
+    "maxItemsPerPage": 250,
+    "totalNumberOfItems": 1
+  }
+}

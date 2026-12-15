@@ -1,0 +1,4638 @@
+{
+  "version": "6.9",
+  "hitCount": 145,
+  "nextCursorMark": "AoIIQQu76Cg1NjM4MzUzMA==",
+  "nextPageUrl": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28%22STAT3%22+AND+%22SH2%22%29+AND+%28%22PROTAC%22+OR+%22degrader%22+OR+%22SD-36%22%29+AND+%28%22CRBN%22+OR+%22VHL%22%29&cursorMark=AoIIQQu76Cg1NjM4MzUzMA%3D%3D&resultType=core&pageSize=15&format=json",
+  "request": {
+    "queryString": "(\"STAT3\" AND \"SH2\") AND (\"PROTAC\" OR \"degrader\" OR \"SD-36\") AND (\"CRBN\" OR \"VHL\")",
+    "resultType": "core",
+    "cursorMark": "*",
+    "pageSize": 15,
+    "sort": "",
+    "synonym": false
+  },
+  "resultList": {
+    "result": [
+      {
+        "id": "42958559",
+        "source": "MED",
+        "pmid": "42958559",
+        "pmcid": "PMC13721402",
+        "fullTextIdList": {
+          "fullTextId": [
+            "PMC13721402"
+          ]
+        },
+        "doi": "10.1186/s40364-026-01032-9",
+        "title": "Targeted protein degradation in cancer: strategies for undruggable targets and progress towards clinical translation.",
+        "authorString": "Tang J, Cheng Z, Xie T, Zhuang Y, Hu H, Li C, Wang H, Feng C, Tu C.",
+        "authorList": {
+          "author": [
+            {
+              "fullName": "Tang J",
+              "lastName": "Tang",
+              "firstName": "Jinxin",
+              "initials": "J",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Orthopedics, the Second Xiangya Hospital, Central South University, Changsha, Hunan, 410011, China."
+                  },
+                  {
+                    "affiliation": "National Clinical Research Center for Mental Disorders, and National Center for Mental Disorders, The Second Xiangya Hospital of Central South University, Changsha, Hunan, 410011, China."
+                  },
+                  {
+                    "affiliation": "Hunan Key Laboratory of Tumor Models and Individualized Medicine, The Second Xiangya Hospital, Changsha, Hunan, 410011, China."
+                  },
+                  {
+                    "affiliation": "Hunan Engineering Research Center of AI Medical Equipment, The Second Xiangya Hospital of Central South University, Changsha, Hunan, 410011, China."
+                  },
+                  {
+                    "affiliation": "Xiangya School of Medicine, Central South University, Changsha, Hunan, 410008, China."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Cheng Z",
+              "lastName": "Cheng",
+              "firstName": "Zehao",
+              "initials": "Z",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Orthopedics, the Second Xiangya Hospital, Central South University, Changsha, Hunan, 410011, China."
+                  },
+                  {
+                    "affiliation": "Xiangya School of Medicine, Central South University, Changsha, Hunan, 410008, China."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Xie T",
+              "lastName": "Xie",
+              "firstName": "Tiancheng",
+              "initials": "T",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Orthopedics, the Second Xiangya Hospital, Central South University, Changsha, Hunan, 410011, China."
+                  },
+                  {
+                    "affiliation": "Xiangya School of Medicine, Central South University, Changsha, Hunan, 410008, China."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Zhuang Y",
+              "lastName": "Zhuang",
+              "firstName": "Yan",
+              "initials": "Y",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Xiangya School of Medicine, Central South University, Changsha, Hunan, 410008, China."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Hu H",
+              "lastName": "Hu",
+              "firstName": "Hongkun",
+              "initials": "H",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Orthopedics, the Second Xiangya Hospital, Central South University, Changsha, Hunan, 410011, China."
+                  },
+                  {
+                    "affiliation": "Hunan Key Laboratory of Tumor Models and Individualized Medicine, The Second Xiangya Hospital, Changsha, Hunan, 410011, China."
+                  },
+                  {
+                    "affiliation": "Hunan Engineering Research Center of AI Medical Equipment, The Second Xiangya Hospital of Central South University, Changsha, Hunan, 410011, China."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Li C",
+              "lastName": "Li",
+              "firstName": "Chenbei",
+              "initials": "C",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Orthopedics, the Second Xiangya Hospital, Central South University, Changsha, Hunan, 410011, China."
+                  },
+                  {
+                    "affiliation": "Hunan Key Laboratory of Tumor Models and Individualized Medicine, The Second Xiangya Hospital, Changsha, Hunan, 410011, China."
+                  },
+                  {
+                    "affiliation": "Hunan Engineering Research Center of AI Medical Equipment, The Second Xiangya Hospital of Central South University, Changsha, Hunan, 410011, China."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Wang H",
+              "lastName": "Wang",
+              "firstName": "Hua",
+              "initials": "H",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Orthopedics, the Second Xiangya Hospital, Central South University, Changsha, Hunan, 410011, China."
+                  },
+                  {
+                    "affiliation": "National Clinical Research Center for Mental Disorders, and National Center for Mental Disorders, The Second Xiangya Hospital of Central South University, Changsha, Hunan, 410011, China."
+                  },
+                  {
+                    "affiliation": "Hunan Key Laboratory of Tumor Models and Individualized Medicine, The Second Xiangya Hospital, Changsha, Hunan, 410011, China."
+                  },
+                  {
+                    "affiliation": "Hunan Engineering Research Center of AI Medical Equipment, The Second Xiangya Hospital of Central South University, Changsha, Hunan, 410011, China."
+                  },
+                  {
+                    "affiliation": "Xiangya School of Medicine, Central South University, Changsha, Hunan, 410008, China."
+                  },
+                  {
+                    "affiliation": "FuRong Laboratory, Changsha, Hunan, 410078, China."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Feng C",
+              "lastName": "Feng",
+              "firstName": "Chengyao",
+              "initials": "C",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Orthopedics, the Second Xiangya Hospital, Central South University, Changsha, Hunan, 410011, China."
+                  },
+                  {
+                    "affiliation": "Hunan Key Laboratory of Tumor Models and Individualized Medicine, The Second Xiangya Hospital, Changsha, Hunan, 410011, China."
+                  },
+                  {
+                    "affiliation": "Hunan Engineering Research Center of AI Medical Equipment, The Second Xiangya Hospital of Central South University, Changsha, Hunan, 410011, China."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Tu C",
+              "lastName": "Tu",
+              "firstName": "Chao",
+              "initials": "C",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Orthopedics, the Second Xiangya Hospital, Central South University, Changsha, Hunan, 410011, China. tuchao@csu.edu.cn."
+                  },
+                  {
+                    "affiliation": "National Clinical Research Center for Mental Disorders, and National Center for Mental Disorders, The Second Xiangya Hospital of Central South University, Changsha, Hunan, 410011, China. tuchao@csu.edu.cn."
+                  },
+                  {
+                    "affiliation": "Hunan Key Laboratory of Tumor Models and Individualized Medicine, The Second Xiangya Hospital, Changsha, Hunan, 410011, China. tuchao@csu.edu.cn."
+                  },
+                  {
+                    "affiliation": "Hunan Engineering Research Center of AI Medical Equipment, The Second Xiangya Hospital of Central South University, Changsha, Hunan, 410011, China. tuchao@csu.edu.cn."
+                  },
+                  {
+                    "affiliation": "Xiangya School of Medicine, Central South University, Changsha, Hunan, 410008, China. tuchao@csu.edu.cn."
+                  },
+                  {
+                    "affiliation": "FuRong Laboratory, Changsha, Hunan, 410078, China. tuchao@csu.edu.cn."
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "dataLinksTagsList": {
+          "dataLinkstag": [
+            "supporting_data"
+          ]
+        },
+        "journalInfo": {
+          "issue": "1",
+          "volume": "14",
+          "journalIssueId": 4276415,
+          "dateOfPublication": "2026 Oct",
+          "monthOfPublication": 10,
+          "yearOfPublication": 2026,
+          "journal": {
+            "medlineAbbreviation": "Biomark Res",
+            "title": "Biomarker research",
+            "essn": "2050-7771",
+            "issn": "2050-7771",
+            "nlmid": "101607860",
+            "isoabbreviation": "Biomark Res"
+          },
+          "printPublicationDate": "2026-10-01"
+        },
+        "pubYear": "2026",
+        "pageInfo": "153",
+        "abstractText": "Targeted protein degradation (TPD) has significantly influenced cancer therapy by enabling the targeting of traditionally undruggable oncogenic drivers such as transcription factors, chromatin remodelers, and mediators of protein-protein interactions, overcoming limitations of conventional inhibitors. This approach harnesses endogenous cellular machinery, specifically the ubiquitin-proteasome system and lysosomal pathways, to achieve precise and efficient elimination of pathogenic proteins. Currently, one degradation-based agent, vepdegestrant, has been approved by FDA, while most agents remain in Phase I or II evaluation, representing significant progress in addressing previously intractable targets in cancers. Nevertheless, a substantial number of disease-relevant proteins remain challenging to modulate effectively. This review focuses on undruggable targets in cancer and distinguishes three target categories: 1) Structurally undruggable targets; 2) Formerly undruggable, now inhibitor-accessible but degradation offers a mechanistic advantage; 3) Non-enzymatic targets. We highlight recent advances in the development of TPD strategies against these elusive targets to a cutoff of 30 September 2026, with the aim of providing a more systematic theoretical foundation for the broader application of the developing TPD in cancer therapeutics.",
+        "affiliation": "Department of Orthopedics, the Second Xiangya Hospital, Central South University, Changsha, Hunan, 410011, China.",
+        "publicationStatus": "epublish",
+        "language": "eng",
+        "pubModel": "Electronic",
+        "pubTypeList": {
+          "pubType": [
+            "review-article",
+            "Review",
+            "Journal Article"
+          ]
+        },
+        "keywordList": {
+          "keyword": [
+            "Cancer",
+            "Targeted Therapy",
+            "Targeted Protein Degradation",
+            "Undruggable Protein"
+          ]
+        },
+        "fullTextUrlList": {
+          "fullTextUrl": [
+            {
+              "availability": "Subscription required",
+              "availabilityCode": "S",
+              "documentStyle": "doi",
+              "site": "DOI",
+              "url": "https://doi.org/10.1186/s40364-026-01032-9"
+            },
+            {
+              "availability": "Open access",
+              "availabilityCode": "OA",
+              "documentStyle": "html",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC13721402"
+            },
+            {
+              "availability": "Open access",
+              "availabilityCode": "OA",
+              "documentStyle": "pdf",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC13721402?pdf=render"
+            }
+          ]
+        },
+        "isOpenAccess": "Y",
+        "inEPMC": "Y",
+        "inPMC": "Y",
+        "citedByCount": 0,
+        "hasReferences": "Y",
+        "hasTextMinedTerms": "Y",
+        "hasDbCrossReferences": "N",
+        "hasPDF": "Y",
+        "hasBook": "N",
+        "hasSuppl": "N",
+        "hasLabsLinks": "N",
+        "hasData": "Y",
+        "license": "cc by-nc-nd",
+        "authMan": "N",
+        "epmcAuthMan": "N",
+        "nihAuthMan": "N",
+        "hasTMAccessionNumbers": "Y",
+        "tmAccessionTypeList": {
+          "accessionType": [
+            "nct",
+            "doi"
+          ]
+        },
+        "dateOfCompletion": "2026-10-30",
+        "dateOfCreation": "2026-10-30",
+        "dateOfRevision": "2026-11-01",
+        "electronicPublicationDate": "2026-10-28",
+        "firstPublicationDate": "2026-10-28",
+        "firstIndexDate": "2026-10-30",
+        "fullTextReceivedDate": "2026-10-31",
+        "hasEvaluations": "N"
+      },
+      {
+        "id": "42775229",
+        "source": "MED",
+        "pmid": "42775229",
+        "pmcid": "PMC13595565",
+        "fullTextIdList": {
+          "fullTextId": [
+            "PMC13595565"
+          ]
+        },
+        "doi": "10.3389/fimmu.2026.1935909",
+        "title": "Targeted protein degradation dismantles undruggable targets to reverse immune evasion and therapy resistance in cancer.",
+        "authorString": "Zhang F, Wang Q, Li M, Wang T, Lei P, Huang T, Wu Z.",
+        "authorList": {
+          "author": [
+            {
+              "fullName": "Zhang F",
+              "lastName": "Zhang",
+              "firstName": "Furong",
+              "initials": "F",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Breast and Thyroid Surgery, Union Hospital, Tongji Medical College, Huazhong University of Science and Technology, Wuhan, China."
+                  },
+                  {
+                    "affiliation": "Department of Immunology, School of Basic Medicine, Tongji Medical College, Huazhong University of Science and Technology, Wuhan, China."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Wang Q",
+              "lastName": "Wang",
+              "firstName": "Qianheng",
+              "initials": "Q",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Breast and Thyroid Surgery, Union Hospital, Tongji Medical College, Huazhong University of Science and Technology, Wuhan, China."
+                  },
+                  {
+                    "affiliation": "Department of Immunology, School of Basic Medicine, Tongji Medical College, Huazhong University of Science and Technology, Wuhan, China."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Li M",
+              "lastName": "Li",
+              "firstName": "Mingxuan",
+              "initials": "M",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Immunology, School of Basic Medicine, Tongji Medical College, Huazhong University of Science and Technology, Wuhan, China."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Wang T",
+              "lastName": "Wang",
+              "firstName": "Tingting",
+              "initials": "T",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Immunology, School of Basic Medicine, Tongji Medical College, Huazhong University of Science and Technology, Wuhan, China."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Lei P",
+              "lastName": "Lei",
+              "firstName": "Ping",
+              "initials": "P",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Immunology, School of Basic Medicine, Tongji Medical College, Huazhong University of Science and Technology, Wuhan, China."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Huang T",
+              "lastName": "Huang",
+              "firstName": "Tao",
+              "initials": "T",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Breast and Thyroid Surgery, Union Hospital, Tongji Medical College, Huazhong University of Science and Technology, Wuhan, China."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Wu Z",
+              "lastName": "Wu",
+              "firstName": "Zhenghao",
+              "initials": "Z",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Breast and Thyroid Surgery, Union Hospital, Tongji Medical College, Huazhong University of Science and Technology, Wuhan, China."
+                  },
+                  {
+                    "affiliation": "Department of Immunology, School of Basic Medicine, Tongji Medical College, Huazhong University of Science and Technology, Wuhan, China."
+                  },
+                  {
+                    "affiliation": "Guangdong Provincial Key Laboratory of Malignant Tumour Epigenetics and Gene Regulation, Guangdong-Hong Kong Joint Laboratory for ribonucleic acid (RNA) Medicine, Breast Tumour Center, Sun Yat-sen Memorial Hospital, Sun Yat-sen University, Guangzhou, China."
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "dataLinksTagsList": {
+          "dataLinkstag": [
+            "altmetrics",
+            "supporting_data"
+          ]
+        },
+        "journalInfo": {
+          "volume": "17",
+          "journalIssueId": 4103356,
+          "dateOfPublication": "2026 ",
+          "monthOfPublication": 0,
+          "yearOfPublication": 2026,
+          "journal": {
+            "medlineAbbreviation": "Front Immunol",
+            "title": "Frontiers in immunology",
+            "essn": "1664-3224",
+            "issn": "1664-3224",
+            "nlmid": "101560960",
+            "isoabbreviation": "Front Immunol"
+          },
+          "printPublicationDate": "2026-01-01"
+        },
+        "pubYear": "2026",
+        "pageInfo": "1935909",
+        "abstractText": "Targeted protein degradation (TPD) harnesses endogenous proteolytic machineries-the ubiquitin-proteasome system and lysosomal pathways-to selectively eliminate disease-causing proteins that are refractory to conventional inhibition. In cancer immunotherapy, TPD dismantles critical immunosuppressive nodes across extracellular, membrane and intracellular compartments, reprogramming the tumor microenvironment from an immunologically 'cold' to a 'hot' state. This Review examines the molecular engineering principles of bifunctional degraders and summarizes clinical progress demonstrating synergy with immune checkpoint blockade and adoptive cell therapy. We discuss how catalytic protein elimination overcomes primary immune evasion and adaptive resistance driven by compensatory signaling, target mutation and metabolic rewiring. Finally, we outline translational roadblocks in cell-specific delivery, therapeutic window optimization and on-target/off-tissue toxicity mitigation, and propose engineering strategies to advance the clinical implementation of targeted protein degradation in immuno-oncology.",
+        "affiliation": "Department of Breast and Thyroid Surgery, Union Hospital, Tongji Medical College, Huazhong University of Science and Technology, Wuhan, China.",
+        "publicationStatus": "epublish",
+        "language": "eng",
+        "pubModel": "Electronic-eCollection",
+        "pubTypeList": {
+          "pubType": [
+            "review-article",
+            "Review",
+            "Journal Article"
+          ]
+        },
+        "meshHeadingList": {
+          "meshHeading": [
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Animals"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Humans"
+            },
+            {
+              "majorTopic_YN": "Y",
+              "descriptorName": "Neoplasms",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "IM",
+                    "qualifierName": "immunology"
+                  },
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "ME",
+                    "qualifierName": "metabolism"
+                  },
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "TH",
+                    "qualifierName": "therapy"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Proteasome Endopeptidase Complex",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "ME",
+                    "qualifierName": "metabolism"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Immunotherapy",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "MT",
+                    "qualifierName": "methods"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "Y",
+              "descriptorName": "Tumor Escape",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "DE",
+                    "qualifierName": "drug effects"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "Y",
+              "descriptorName": "Drug Resistance, Neoplasm"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Immune Evasion"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Molecular Targeted Therapy"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Tumor Microenvironment",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "IM",
+                    "qualifierName": "immunology"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Proteolysis",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "DE",
+                    "qualifierName": "drug effects"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Proteolysis Targeting Chimera"
+            }
+          ]
+        },
+        "keywordList": {
+          "keyword": [
+            "Cancer",
+            "Immune Evasion",
+            "Therapy Resistance",
+            "Targeted Protein Degradation",
+            "Undruggable Targets"
+          ]
+        },
+        "chemicalList": {
+          "chemical": [
+            {
+              "name": "Proteasome Endopeptidase Complex",
+              "registryNumber": "EC 3.4.25.1"
+            },
+            {
+              "name": "Proteolysis Targeting Chimera",
+              "registryNumber": "0"
+            }
+          ]
+        },
+        "subsetList": {
+          "subset": [
+            {
+              "code": "IM",
+              "name": "Index Medicus"
+            }
+          ]
+        },
+        "fullTextUrlList": {
+          "fullTextUrl": [
+            {
+              "availability": "Subscription required",
+              "availabilityCode": "S",
+              "documentStyle": "doi",
+              "site": "DOI",
+              "url": "https://doi.org/10.3389/fimmu.2026.1935909"
+            },
+            {
+              "availability": "Open access",
+              "availabilityCode": "OA",
+              "documentStyle": "html",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC13595565"
+            },
+            {
+              "availability": "Open access",
+              "availabilityCode": "OA",
+              "documentStyle": "pdf",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC13595565?pdf=render"
+            }
+          ]
+        },
+        "isOpenAccess": "Y",
+        "inEPMC": "Y",
+        "inPMC": "Y",
+        "citedByCount": 0,
+        "hasReferences": "Y",
+        "hasTextMinedTerms": "Y",
+        "hasDbCrossReferences": "N",
+        "hasPDF": "Y",
+        "hasBook": "N",
+        "hasSuppl": "N",
+        "hasLabsLinks": "Y",
+        "hasData": "Y",
+        "license": "cc by",
+        "authMan": "N",
+        "epmcAuthMan": "N",
+        "nihAuthMan": "N",
+        "hasTMAccessionNumbers": "Y",
+        "tmAccessionTypeList": {
+          "accessionType": [
+            "nct"
+          ]
+        },
+        "dateOfCompletion": "2026-09-23",
+        "dateOfCreation": "2026-09-23",
+        "dateOfRevision": "2026-09-24",
+        "electronicPublicationDate": "2026-09-08",
+        "firstPublicationDate": "2026-09-08",
+        "firstIndexDate": "2026-09-24",
+        "fullTextReceivedDate": "2026-09-25",
+        "hasEvaluations": "N"
+      },
+      {
+        "id": "41750393",
+        "source": "MED",
+        "pmid": "41750393",
+        "pmcid": "PMC12937832",
+        "fullTextIdList": {
+          "fullTextId": [
+            "PMC12937832"
+          ]
+        },
+        "doi": "10.3390/biom16020325",
+        "title": "Targeted Protein Degradation in Cancer: PROTACs, New Targets, and Clinical Mechanisms.",
+        "authorString": "Faryal B, Ul Abideen Z, Irfan M, Ahmed H, Jalilov F, Abduraximova L, Ashraf GA.",
+        "authorList": {
+          "author": [
+            {
+              "fullName": "Faryal B",
+              "lastName": "Faryal",
+              "firstName": "Bushra",
+              "initials": "B",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0009-0005-6813-9249"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Precision Medicine, University of Campania \"Luigi Vanvitelli\", 80138 Naples, Italy."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Ul Abideen Z",
+              "lastName": "Ul Abideen",
+              "firstName": "Zain",
+              "initials": "Z",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0009-0006-6815-514X"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Biosciences, COMSATS University Islamabad, Islamabad 45550, Pakistan."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Irfan M",
+              "lastName": "Irfan",
+              "firstName": "Muhammad",
+              "initials": "M",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0009-0001-1265-2765"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Biosciences, COMSATS University Islamabad, Islamabad 45550, Pakistan."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Ahmed H",
+              "lastName": "Ahmed",
+              "firstName": "Haseeb",
+              "initials": "H",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Biosciences, COMSATS University Islamabad, Islamabad 45550, Pakistan."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Jalilov F",
+              "lastName": "Jalilov",
+              "firstName": "Fazliddin",
+              "initials": "F",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "The Department of Pharmaceutical and Chemistry, Alfraganus University, Tashkent 100190, Uzbekistan."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Abduraximova L",
+              "lastName": "Abduraximova",
+              "firstName": "Lola",
+              "initials": "L",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Kimyo International University in Tashkent, Shota Rustaveli str. 156, Tashkent 100121, Uzbekistan."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Ashraf GA",
+              "lastName": "Ashraf",
+              "firstName": "Ghulam Abbas",
+              "initials": "GA",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0001-9839-4121"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Low Dimensional Materials Research Center, Khazar University, Baku AZ1096, Azerbaijan."
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "authorIdList": {
+          "authorId": [
+            {
+              "type": "ORCID",
+              "value": "0000-0001-9839-4121"
+            },
+            {
+              "type": "ORCID",
+              "value": "0009-0001-1265-2765"
+            },
+            {
+              "type": "ORCID",
+              "value": "0009-0005-6813-9249"
+            },
+            {
+              "type": "ORCID",
+              "value": "0009-0006-6815-514X"
+            }
+          ]
+        },
+        "dataLinksTagsList": {
+          "dataLinkstag": [
+            "supporting_data"
+          ]
+        },
+        "journalInfo": {
+          "issue": "2",
+          "volume": "16",
+          "journalIssueId": 4120870,
+          "dateOfPublication": "2026 Feb",
+          "monthOfPublication": 2,
+          "yearOfPublication": 2026,
+          "journal": {
+            "medlineAbbreviation": "Biomolecules",
+            "title": "Biomolecules",
+            "essn": "2218-273X",
+            "issn": "2218-273X",
+            "nlmid": "101596414",
+            "isoabbreviation": "Biomolecules"
+          },
+          "printPublicationDate": "2026-02-01"
+        },
+        "pubYear": "2026",
+        "pageInfo": "325",
+        "abstractText": "The onset of proteolysis targeting chimeras (PROTACs) has reshaped the entire context of targeted cancer therapy by offering a novel approach for the selective degradation of disease-causing proteins, overcoming the limitations of traditional occupancy-driven inhibition. This heterobifunctional technology recruits endogenous E3 ubiquitin ligases to mark proteins of interest (POI) for proteosomal degradation via the ubiquitin-proteasome system (UPS). Unlike conventional inhibitors, PROTACs function catalytically and can target previously \"<i>undruggable proteins</i>\", such as transcription factors, scaffold proteins, and non-enzymatic regulators, offering potential to overcome acquired resistance and achieve potent efficacy at sub-stoichiometric doses. The review explores the latest innovations in PROTAC design, including E3 ligase selection, linker chemistry, and ligand optimization, while highlighting promising preclinical and clinical candidates against oncogenic drivers, anti-apoptotic factors (BCL-xL), and nuclear hormone receptors. Furthermore, we critically examine key translational challenges, such as pharmacokinetics, off-target effects, and resistance mechanisms, and discuss viable solutions, including dual E3 ligase engagement, novel modalities like AUTACs/ATTECs, LYTACs, and AI-driven design. As the field rapidly evolves from foundational to clinical application, PROTACs are redefining therapeutic possibilities, offering a robust, flexible, and scalable framework for the future of precision oncology.",
+        "affiliation": "Department of Precision Medicine, University of Campania \"Luigi Vanvitelli\", 80138 Naples, Italy.",
+        "publicationStatus": "epublish",
+        "language": "eng",
+        "pubModel": "Electronic",
+        "pubTypeList": {
+          "pubType": [
+            "review-article",
+            "Review",
+            "Journal Article"
+          ]
+        },
+        "meshHeadingList": {
+          "meshHeading": [
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Animals"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Humans"
+            },
+            {
+              "majorTopic_YN": "Y",
+              "descriptorName": "Neoplasms",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "DT",
+                    "qualifierName": "drug therapy"
+                  },
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "ME",
+                    "qualifierName": "metabolism"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Proteasome Endopeptidase Complex",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "ME",
+                    "qualifierName": "metabolism"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Ubiquitin-Protein Ligases",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "ME",
+                    "qualifierName": "metabolism"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "Y",
+              "descriptorName": "Antineoplastic Agents",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "PD",
+                    "qualifierName": "pharmacology"
+                  },
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "TU",
+                    "qualifierName": "therapeutic use"
+                  },
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "CH",
+                    "qualifierName": "chemistry"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Molecular Targeted Therapy"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Proteolysis",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "DE",
+                    "qualifierName": "drug effects"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Proteolysis Targeting Chimera"
+            }
+          ]
+        },
+        "keywordList": {
+          "keyword": [
+            "Cancer",
+            "E3 ubiquitin ligase",
+            "Targeted Protein Degradation",
+            "Protacs",
+            "Next-Generation Cancer Therapeutics"
+          ]
+        },
+        "chemicalList": {
+          "chemical": [
+            {
+              "name": "Antineoplastic Agents",
+              "registryNumber": "0"
+            },
+            {
+              "name": "Proteasome Endopeptidase Complex",
+              "registryNumber": "EC 3.4.25.1"
+            },
+            {
+              "name": "Ubiquitin-Protein Ligases",
+              "registryNumber": "EC 2.3.2.27"
+            },
+            {
+              "name": "Proteolysis Targeting Chimera",
+              "registryNumber": "0"
+            }
+          ]
+        },
+        "subsetList": {
+          "subset": [
+            {
+              "code": "IM",
+              "name": "Index Medicus"
+            }
+          ]
+        },
+        "fullTextUrlList": {
+          "fullTextUrl": [
+            {
+              "availability": "Subscription required",
+              "availabilityCode": "S",
+              "documentStyle": "doi",
+              "site": "DOI",
+              "url": "https://doi.org/10.3390/biom16020325"
+            },
+            {
+              "availability": "Open access",
+              "availabilityCode": "OA",
+              "documentStyle": "html",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC12937832"
+            },
+            {
+              "availability": "Open access",
+              "availabilityCode": "OA",
+              "documentStyle": "pdf",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC12937832?pdf=render"
+            }
+          ]
+        },
+        "isOpenAccess": "Y",
+        "inEPMC": "Y",
+        "inPMC": "Y",
+        "citedByCount": 17,
+        "hasReferences": "Y",
+        "hasTextMinedTerms": "Y",
+        "hasDbCrossReferences": "N",
+        "hasPDF": "Y",
+        "hasBook": "N",
+        "hasSuppl": "N",
+        "hasLabsLinks": "N",
+        "hasData": "Y",
+        "license": "cc by",
+        "authMan": "N",
+        "epmcAuthMan": "N",
+        "nihAuthMan": "N",
+        "hasTMAccessionNumbers": "Y",
+        "tmAccessionTypeList": {
+          "accessionType": [
+            "nct",
+            "doi"
+          ]
+        },
+        "dateOfCompletion": "2026-07-09",
+        "dateOfCreation": "2026-02-27",
+        "dateOfRevision": "2026-09-26",
+        "electronicPublicationDate": "2026-02-19",
+        "firstPublicationDate": "2026-02-19",
+        "firstIndexDate": "2026-02-27",
+        "fullTextReceivedDate": "2026-02-27",
+        "hasEvaluations": "N"
+      },
+      {
+        "id": "42125064",
+        "source": "MED",
+        "pmid": "42125064",
+        "pmcid": "PMC13159260",
+        "fullTextIdList": {
+          "fullTextId": [
+            "PMC13159260"
+          ]
+        },
+        "doi": "10.3762/bjoc.22.49",
+        "title": "Advantages of PROTACs in achieving selective degradation of homologous protein families.",
+        "authorString": "Yang L, Mao X, Zhang J, Shu J, Huang W, Dong X, Chen Y, Wu M.",
+        "authorList": {
+          "author": [
+            {
+              "fullName": "Yang L",
+              "lastName": "Yang",
+              "firstName": "Luxi",
+              "initials": "L",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Affiliated Yongkang First People's Hospital, School of Pharmaceutical Sciences, Hangzhou Medical College, Zhejiang, Hangzhou, 311399, China."
+                  },
+                  {
+                    "affiliation": "Center of Safety Evaluation and Research, Hangzhou Medical College, Hangzhou 310053, China."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Mao X",
+              "lastName": "Mao",
+              "firstName": "Xinfei",
+              "initials": "X",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "College of Pharmaceutical Sciences, Zhejiang University, Hangzhou, 310058, China."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Zhang J",
+              "lastName": "Zhang",
+              "firstName": "Jingyi",
+              "initials": "J",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Affiliated Yongkang First People's Hospital, School of Pharmaceutical Sciences, Hangzhou Medical College, Zhejiang, Hangzhou, 311399, China."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Shu J",
+              "lastName": "Shu",
+              "firstName": "Jing",
+              "initials": "J",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Affiliated Yongkang First People's Hospital, School of Pharmaceutical Sciences, Hangzhou Medical College, Zhejiang, Hangzhou, 311399, China."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Huang W",
+              "lastName": "Huang",
+              "firstName": "Wenhai",
+              "initials": "W",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Affiliated Yongkang First People's Hospital, School of Pharmaceutical Sciences, Hangzhou Medical College, Zhejiang, Hangzhou, 311399, China."
+                  },
+                  {
+                    "affiliation": "Center of Safety Evaluation and Research, Hangzhou Medical College, Hangzhou 310053, China."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Dong X",
+              "lastName": "Dong",
+              "firstName": "Xiaowu",
+              "initials": "X",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "College of Pharmaceutical Sciences, Zhejiang University, Hangzhou, 310058, China."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Chen Y",
+              "lastName": "Chen",
+              "firstName": "Yinqiao",
+              "initials": "Y",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Affiliated Yongkang First People's Hospital, School of Pharmaceutical Sciences, Hangzhou Medical College, Zhejiang, Hangzhou, 311399, China."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Wu M",
+              "lastName": "Wu",
+              "firstName": "Mingfei",
+              "initials": "M",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-5051-5788"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Affiliated Yongkang First People's Hospital, School of Pharmaceutical Sciences, Hangzhou Medical College, Zhejiang, Hangzhou, 311399, China."
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "authorIdList": {
+          "authorId": [
+            {
+              "type": "ORCID",
+              "value": "0000-0002-5051-5788"
+            }
+          ]
+        },
+        "dataLinksTagsList": {
+          "dataLinkstag": [
+            "supporting_data"
+          ]
+        },
+        "journalInfo": {
+          "volume": "22",
+          "journalIssueId": 4087046,
+          "dateOfPublication": "2026 ",
+          "monthOfPublication": 0,
+          "yearOfPublication": 2026,
+          "journal": {
+            "medlineAbbreviation": "Beilstein J Org Chem",
+            "title": "Beilstein journal of organic chemistry",
+            "essn": "1860-5397",
+            "issn": "1860-5397",
+            "nlmid": "101250746",
+            "isoabbreviation": "Beilstein J Org Chem"
+          },
+          "printPublicationDate": "2026-01-01"
+        },
+        "pubYear": "2026",
+        "pageInfo": "628-661",
+        "abstractText": "Proteolysis-targeting chimeras (PROTACs) have emerged as a promising therapeutic modality and now represent an important addition to the toolkit of medicinal chemists. Compared with conventional small-molecule inhibitors, PROTACs exhibit notable advantages, particularly in achieving selectivity within highly homologous proteins. The ability to discriminate among members of such families holds broad implications for future disease treatment. In this review, we primarily summarize the advantages of PROTACs in conferring selectivity toward highly homologous proteins. This focus will provide a feasible strategy for developing PROTACs that selectively target highly homologous proteins and will ultimately support future therapeutic applications.",
+        "affiliation": "Affiliated Yongkang First People's Hospital, School of Pharmaceutical Sciences, Hangzhou Medical College, Zhejiang, Hangzhou, 311399, China.",
+        "publicationStatus": "epublish",
+        "language": "eng",
+        "pubModel": "Electronic-eCollection",
+        "pubTypeList": {
+          "pubType": [
+            "review-article",
+            "Review",
+            "Journal Article"
+          ]
+        },
+        "grantsList": {
+          "grant": [
+            {
+              "agency": "National Natural Science Foundation of China",
+              "grantId": "No. 82504580",
+              "orderIn": 0
+            },
+            {
+              "agency": "Jinhua Science and Technology Project",
+              "grantId": "2023-3-060",
+              "orderIn": 0
+            }
+          ]
+        },
+        "keywordList": {
+          "keyword": [
+            "Ubiquitination",
+            "Selectivity",
+            "Protein–protein Interaction",
+            "Protac",
+            "Homologous Protein"
+          ]
+        },
+        "fullTextUrlList": {
+          "fullTextUrl": [
+            {
+              "availability": "Subscription required",
+              "availabilityCode": "S",
+              "documentStyle": "doi",
+              "site": "DOI",
+              "url": "https://doi.org/10.3762/bjoc.22.49"
+            },
+            {
+              "availability": "Open access",
+              "availabilityCode": "OA",
+              "documentStyle": "html",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC13159260"
+            },
+            {
+              "availability": "Open access",
+              "availabilityCode": "OA",
+              "documentStyle": "pdf",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC13159260?pdf=render"
+            }
+          ]
+        },
+        "isOpenAccess": "Y",
+        "inEPMC": "Y",
+        "inPMC": "Y",
+        "citedByCount": 3,
+        "hasReferences": "Y",
+        "hasTextMinedTerms": "Y",
+        "hasDbCrossReferences": "N",
+        "hasPDF": "Y",
+        "hasBook": "N",
+        "hasSuppl": "N",
+        "hasLabsLinks": "N",
+        "hasData": "Y",
+        "license": "cc by",
+        "authMan": "N",
+        "epmcAuthMan": "N",
+        "nihAuthMan": "N",
+        "hasTMAccessionNumbers": "Y",
+        "tmAccessionTypeList": {
+          "accessionType": [
+            "doi"
+          ]
+        },
+        "dateOfCompletion": "2026-05-13",
+        "dateOfCreation": "2026-05-13",
+        "dateOfRevision": "2026-08-13",
+        "electronicPublicationDate": "2026-04-27",
+        "firstPublicationDate": "2026-04-27",
+        "firstIndexDate": "2026-05-15",
+        "fullTextReceivedDate": "2026-05-20",
+        "hasEvaluations": "N"
+      },
+      {
+        "id": "42422020",
+        "source": "MED",
+        "pmid": "42422020",
+        "pmcid": "PMC13343441",
+        "fullTextIdList": {
+          "fullTextId": [
+            "PMC13343441"
+          ]
+        },
+        "doi": "10.1016/j.xinn.2026.101359",
+        "title": "PROTAC-mediated regulation of programmed cell death: From molecular mechanisms to therapeutic breakthroughs.",
+        "authorString": "Huang H, Deng A, Pan F, Lu Y, Chen L, Cao J, Tang Q, Liu Y, Wu Y, Du J, Li Y, Tong X.",
+        "authorList": {
+          "author": [
+            {
+              "fullName": "Huang H",
+              "lastName": "Huang",
+              "firstName": "Hangqi",
+              "initials": "H",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Laboratory Medicine Center, Department of Clinical Laboratory, Zhejiang Provincial People's Hospital (Affiliated People's Hospital), Hangzhou Medical College, Hangzhou, Zhejiang 310014, China."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Deng A",
+              "lastName": "Deng",
+              "firstName": "Aoli",
+              "initials": "A",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Laboratory Medicine Center, Department of Clinical Laboratory, Zhejiang Provincial People's Hospital (Affiliated People's Hospital), Hangzhou Medical College, Hangzhou, Zhejiang 310014, China."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Pan F",
+              "lastName": "Pan",
+              "firstName": "Feifan",
+              "initials": "F",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Laboratory Medicine Center, Department of Clinical Laboratory, Zhejiang Provincial People's Hospital (Affiliated People's Hospital), Hangzhou Medical College, Hangzhou, Zhejiang 310014, China."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Lu Y",
+              "lastName": "Lu",
+              "firstName": "Yajuan",
+              "initials": "Y",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Laboratory Medicine Center, Department of Clinical Laboratory, Zhejiang Provincial People's Hospital (Affiliated People's Hospital), Hangzhou Medical College, Hangzhou, Zhejiang 310014, China."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Chen L",
+              "lastName": "Chen",
+              "firstName": "Lulu",
+              "initials": "L",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Laboratory Medicine Center, Department of Clinical Laboratory, Zhejiang Provincial People's Hospital (Affiliated People's Hospital), Hangzhou Medical College, Hangzhou, Zhejiang 310014, China."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Cao J",
+              "lastName": "Cao",
+              "firstName": "Jinghao",
+              "initials": "J",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Laboratory Medicine Center, Department of Clinical Laboratory, Zhejiang Provincial People's Hospital (Affiliated People's Hospital), Hangzhou Medical College, Hangzhou, Zhejiang 310014, China."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Tang Q",
+              "lastName": "Tang",
+              "firstName": "Qin",
+              "initials": "Q",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Laboratory Medicine Center, Department of Clinical Laboratory, Zhejiang Provincial People's Hospital (Affiliated People's Hospital), Hangzhou Medical College, Hangzhou, Zhejiang 310014, China."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Liu Y",
+              "lastName": "Liu",
+              "firstName": "Yingchao",
+              "initials": "Y",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Laboratory Medicine Center, Department of Clinical Laboratory, Zhejiang Provincial People's Hospital (Affiliated People's Hospital), Hangzhou Medical College, Hangzhou, Zhejiang 310014, China."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Wu Y",
+              "lastName": "Wu",
+              "firstName": "Yunyi",
+              "initials": "Y",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Laboratory Medicine Center, Department of Clinical Laboratory, Zhejiang Provincial People's Hospital (Affiliated People's Hospital), Hangzhou Medical College, Hangzhou, Zhejiang 310014, China."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Du J",
+              "lastName": "Du",
+              "firstName": "Jing",
+              "initials": "J",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0001-7519-8531"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Laboratory Medicine Center, Department of Clinical Laboratory, Zhejiang Provincial People's Hospital (Affiliated People's Hospital), Hangzhou Medical College, Hangzhou, Zhejiang 310014, China."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Li Y",
+              "lastName": "Li",
+              "firstName": "Yanchun",
+              "initials": "Y",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Clinical Laboratory, Affiliated Hangzhou First People's Hospital, School of Medicine, Westlake University, Hangzhou, Zhejiang 310006, China."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Tong X",
+              "lastName": "Tong",
+              "firstName": "Xiangmin",
+              "initials": "X",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Clinical Laboratory, Affiliated Hangzhou First People's Hospital, School of Medicine, Westlake University, Hangzhou, Zhejiang 310006, China."
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "authorIdList": {
+          "authorId": [
+            {
+              "type": "ORCID",
+              "value": "0000-0001-7519-8531"
+            }
+          ]
+        },
+        "dataLinksTagsList": {
+          "dataLinkstag": [
+            "altmetrics",
+            "supporting_data"
+          ]
+        },
+        "journalInfo": {
+          "issue": "7",
+          "volume": "7",
+          "journalIssueId": 4228669,
+          "dateOfPublication": "2026 Jul",
+          "monthOfPublication": 7,
+          "yearOfPublication": 2026,
+          "journal": {
+            "medlineAbbreviation": "Innovation (Camb)",
+            "title": "Innovation (Cambridge (Mass.))",
+            "essn": "2666-6758",
+            "issn": "2666-6758",
+            "nlmid": "101771342",
+            "isoabbreviation": "Innovation (Camb)"
+          },
+          "printPublicationDate": "2026-07-01"
+        },
+        "pubYear": "2026",
+        "pageInfo": "101359",
+        "abstractText": "Proteolysis-targeting chimeras (PROTACs) represent a revolutionary therapeutic strategy that achieves selective protein degradation through the ubiquitin-proteasome system, offering transformative potential for modulating programmed cell death (PCD) pathways. This review comprehensively examines the central role of PROTACs in regulating critical PCD mechanisms, including ferroptosis induction via GPX4 degradation, pyroptosis regulation through stimulator of interferon genes (STING) targeting, necroptosis modulation by MLKL/RIPK1 degradation, apoptosis activation through BCL-2/MDM2 elimination, and autophagy regulation via dual ubiquitin-proteasome and lysosomal pathways. These approaches effectively address the limitations of traditionally \"undruggable\" targets while demonstrating unique mechanistic properties and clinical promise. Currently, over 30 PROTAC candidates have entered clinical trials, including the estrogen receptor (ER) degrader ARV-471 for breast cancer and the IRAK4 degrader KT-474 for inflammatory diseases, both showing remarkable efficacy in overcoming drug resistance. While challenges remain in delivery systems, E3 ligase selectivity, and toxicity management, innovative technologies, such as nanocarriers, covalent PROTACs, and novel E3 ligases (e.g., RNF114) are advancing PROTAC applications in oncology, neurodegenerative disorders, and immune-related diseases. Future research will focus on optimizing molecular design, expanding the E3 ligase repertoire, and developing combination therapies. These efforts will establish PROTACs as groundbreaking solutions for intractable diseases, with their precise control of PCD pathways opening new therapeutic avenues. The technology's ability to selectively modulate cell death mechanisms positions it as a transformative approach in precision medicine.",
+        "affiliation": "Laboratory Medicine Center, Department of Clinical Laboratory, Zhejiang Provincial People's Hospital (Affiliated People's Hospital), Hangzhou Medical College, Hangzhou, Zhejiang 310014, China.",
+        "publicationStatus": "epublish",
+        "language": "eng",
+        "pubModel": "Electronic-eCollection",
+        "pubTypeList": {
+          "pubType": [
+            "review-article",
+            "Review",
+            "Journal Article"
+          ]
+        },
+        "grantsList": {
+          "grant": [
+            {
+              "agency": "Medical Science and Technology Project of Zhejiang Province",
+              "grantId": "2023RC131",
+              "orderIn": 0
+            },
+            {
+              "agency": "National Natural Science Foundation of China",
+              "grantId": "82202429",
+              "orderIn": 0
+            },
+            {
+              "agency": "Natural Science Foundation of Zhejiang Province",
+              "grantId": "LBY23H080001",
+              "orderIn": 0
+            },
+            {
+              "agency": "Medical Science and Technology Project of Zhejiang Province",
+              "grantId": "2022KY236",
+              "orderIn": 0
+            }
+          ]
+        },
+        "keywordList": {
+          "keyword": [
+            "Programmed cell death",
+            "ubiquitin-proteasome system",
+            "Targeted Protein Degradation",
+            "Undruggable Targets",
+            "Protacs"
+          ]
+        },
+        "fullTextUrlList": {
+          "fullTextUrl": [
+            {
+              "availability": "Subscription required",
+              "availabilityCode": "S",
+              "documentStyle": "doi",
+              "site": "DOI",
+              "url": "https://doi.org/10.1016/j.xinn.2026.101359"
+            },
+            {
+              "availability": "Open access",
+              "availabilityCode": "OA",
+              "documentStyle": "html",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC13343441"
+            },
+            {
+              "availability": "Open access",
+              "availabilityCode": "OA",
+              "documentStyle": "pdf",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC13343441?pdf=render"
+            }
+          ]
+        },
+        "isOpenAccess": "Y",
+        "inEPMC": "Y",
+        "inPMC": "Y",
+        "citedByCount": 1,
+        "hasReferences": "Y",
+        "hasTextMinedTerms": "Y",
+        "hasDbCrossReferences": "N",
+        "hasPDF": "Y",
+        "hasBook": "N",
+        "hasSuppl": "N",
+        "hasLabsLinks": "Y",
+        "hasData": "Y",
+        "license": "cc by-nc-nd",
+        "authMan": "N",
+        "epmcAuthMan": "N",
+        "nihAuthMan": "N",
+        "hasTMAccessionNumbers": "Y",
+        "tmAccessionTypeList": {
+          "accessionType": [
+            "gen",
+            "nct",
+            "doi"
+          ]
+        },
+        "dateOfCompletion": "2026-07-09",
+        "dateOfCreation": "2026-07-09",
+        "dateOfRevision": "2026-08-13",
+        "electronicPublicationDate": "2026-03-28",
+        "firstPublicationDate": "2026-03-28",
+        "firstIndexDate": "2026-07-09",
+        "fullTextReceivedDate": "2026-09-03",
+        "hasEvaluations": "N"
+      },
+      {
+        "id": "41345706",
+        "source": "MED",
+        "pmid": "41345706",
+        "pmcid": "PMC12784628",
+        "fullTextIdList": {
+          "fullTextId": [
+            "PMC12784628"
+          ]
+        },
+        "doi": "10.1186/s13045-025-01765-4",
+        "title": "Recent advances in targeting protein degradation for tumor immunotherapy.",
+        "authorString": "Li S, Jin Y, Wu H, Yuan H, Zhao J.",
+        "authorList": {
+          "author": [
+            {
+              "fullName": "Li S",
+              "lastName": "Li",
+              "firstName": "Shuai",
+              "initials": "S",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Clinical Laboratory Center, Central Hospital of Dalian University of Technology, Dalian, China."
+                  },
+                  {
+                    "affiliation": "The First Affiliated Hospital of Dalian Medical University, Dalian, China."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Jin Y",
+              "lastName": "Jin",
+              "firstName": "Yushan",
+              "initials": "Y",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Clinical Laboratory Center, Central Hospital of Dalian University of Technology, Dalian, China."
+                  },
+                  {
+                    "affiliation": "College of Laboratory Medicine, Dalian Medical University, Dalian, China."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Wu H",
+              "lastName": "Wu",
+              "firstName": "Huanhuan",
+              "initials": "H",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0009-0002-8391-6171"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Clinical Laboratory Center, Central Hospital of Dalian University of Technology, Dalian, China."
+                  },
+                  {
+                    "affiliation": "College of Laboratory Medicine, Dalian Medical University, Dalian, China."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Yuan H",
+              "lastName": "Yuan",
+              "firstName": "Hong",
+              "initials": "H",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Clinical Laboratory Center, Central Hospital of Dalian University of Technology, Dalian, China. yuanhonglab@163.com."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Zhao J",
+              "lastName": "Zhao",
+              "firstName": "Jingyuan",
+              "initials": "J",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Clinical Laboratory Center, Central Hospital of Dalian University of Technology, Dalian, China. zhaojingyuanlab@outlook.com."
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "authorIdList": {
+          "authorId": [
+            {
+              "type": "ORCID",
+              "value": "0009-0002-8391-6171"
+            }
+          ]
+        },
+        "dataLinksTagsList": {
+          "dataLinkstag": [
+            "supporting_data"
+          ]
+        },
+        "journalInfo": {
+          "issue": "1",
+          "volume": "19",
+          "journalIssueId": 4088998,
+          "dateOfPublication": "2025 Dec",
+          "monthOfPublication": 12,
+          "yearOfPublication": 2025,
+          "journal": {
+            "medlineAbbreviation": "J Hematol Oncol",
+            "title": "Journal of hematology & oncology",
+            "essn": "1756-8722",
+            "issn": "1756-8722",
+            "nlmid": "101468937",
+            "isoabbreviation": "J Hematol Oncol"
+          },
+          "printPublicationDate": "2025-12-01"
+        },
+        "pubYear": "2025",
+        "pageInfo": "5",
+        "abstractText": "Immunotherapy has revolutionized the landscape of cancer treatment, yet its efficacy is often limited by drug resistance, the immunosuppressive tumor microenvironment (TME), and the \"undruggable\" nature of key immunoregulatory proteins. Targeted protein degradation (TPD) technology, which harnesses cellular degradation machinery to eliminate disease-associated proteins, is emerging as a transformative strategy in the field of tumor immunotherapy. This review systematically summarizes recent advances in various TPD strategies-based on both the ubiquitin-proteasome system (UPS) and the lysosomal pathway, such as proteolysis-targeting chimera (PROTAC), molecular glues, lysosome-targeting chimera (LYTAC), and antibody-based PROTAC (AbTAC)-within the context of cancer immunotherapy. We emphasize how TPD molecules can directly degrade key target proteins, including immune checkpoints, to alleviate immunosuppression, as well as clear critical immunomodulatory factors within the TME, thereby synergistically reversing immunosuppression and enhancing antitumor immunity. Furthermore, this article discusses the rational design, preclinical validation, and clinical translation trends of TPD-based immunotherapeutic agents. Despite encouraging progress, challenges such as tissue selectivity, off-target effects, and delivery efficiency remain to be addressed. Finally, we envision future directions for advancing the application of TPD technology in cancer immunotherapy.",
+        "affiliation": "Clinical Laboratory Center, Central Hospital of Dalian University of Technology, Dalian, China.",
+        "publicationStatus": "epublish",
+        "language": "eng",
+        "pubModel": "Electronic",
+        "pubTypeList": {
+          "pubType": [
+            "review-article",
+            "Review",
+            "Journal Article"
+          ]
+        },
+        "meshHeadingList": {
+          "meshHeading": [
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Lysosomes",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "ME",
+                    "qualifierName": "metabolism"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Animals"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Humans"
+            },
+            {
+              "majorTopic_YN": "Y",
+              "descriptorName": "Neoplasms",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "IM",
+                    "qualifierName": "immunology"
+                  },
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "ME",
+                    "qualifierName": "metabolism"
+                  },
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "TH",
+                    "qualifierName": "therapy"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Proteasome Endopeptidase Complex",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "ME",
+                    "qualifierName": "metabolism"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "Y",
+              "descriptorName": "Immunotherapy",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "MT",
+                    "qualifierName": "methods"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Tumor Microenvironment",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "DE",
+                    "qualifierName": "drug effects"
+                  },
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "IM",
+                    "qualifierName": "immunology"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "Y",
+              "descriptorName": "Proteolysis",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "DE",
+                    "qualifierName": "drug effects"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "chemicalList": {
+          "chemical": [
+            {
+              "name": "Proteasome Endopeptidase Complex",
+              "registryNumber": "EC 3.4.25.1"
+            }
+          ]
+        },
+        "subsetList": {
+          "subset": [
+            {
+              "code": "IM",
+              "name": "Index Medicus"
+            }
+          ]
+        },
+        "fullTextUrlList": {
+          "fullTextUrl": [
+            {
+              "availability": "Subscription required",
+              "availabilityCode": "S",
+              "documentStyle": "doi",
+              "site": "DOI",
+              "url": "https://doi.org/10.1186/s13045-025-01765-4"
+            },
+            {
+              "availability": "Open access",
+              "availabilityCode": "OA",
+              "documentStyle": "html",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC12784628"
+            },
+            {
+              "availability": "Open access",
+              "availabilityCode": "OA",
+              "documentStyle": "pdf",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC12784628?pdf=render"
+            }
+          ]
+        },
+        "isOpenAccess": "Y",
+        "inEPMC": "Y",
+        "inPMC": "Y",
+        "citedByCount": 9,
+        "hasReferences": "Y",
+        "hasTextMinedTerms": "Y",
+        "hasDbCrossReferences": "N",
+        "hasPDF": "Y",
+        "hasBook": "N",
+        "hasSuppl": "N",
+        "hasLabsLinks": "N",
+        "hasData": "Y",
+        "license": "cc by-nc-nd",
+        "authMan": "N",
+        "epmcAuthMan": "N",
+        "nihAuthMan": "N",
+        "hasTMAccessionNumbers": "Y",
+        "tmAccessionTypeList": {
+          "accessionType": [
+            "gen",
+            "nct",
+            "doi"
+          ]
+        },
+        "dateOfCompletion": "2026-01-09",
+        "dateOfCreation": "2025-12-04",
+        "dateOfRevision": "2026-11-04",
+        "electronicPublicationDate": "2025-12-05",
+        "firstPublicationDate": "2025-12-05",
+        "firstIndexDate": "2025-12-05",
+        "fullTextReceivedDate": "2026-01-10",
+        "hasEvaluations": "N"
+      },
+      {
+        "id": "42133863",
+        "source": "MED",
+        "pmid": "42133863",
+        "pmcid": "PMC13220276",
+        "fullTextIdList": {
+          "fullTextId": [
+            "PMC13220276"
+          ]
+        },
+        "doi": "10.1021/acs.chemrev.5c00800",
+        "title": "Methods to Study the Molecular Mechanism and Drive the Design of Protein Degraders.",
+        "authorString": "Crowe C, Ciulli A.",
+        "authorList": {
+          "author": [
+            {
+              "fullName": "Crowe C",
+              "lastName": "Crowe",
+              "firstName": "Charlotte",
+              "initials": "C",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0003-2068-8255"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Centre for Targeted Protein Degradation, School of Life Sciences, University of Dundee, 1 James Lindsay Place, Dundee DD1 5JJ, U.K."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Ciulli A",
+              "lastName": "Ciulli",
+              "firstName": "Alessio",
+              "initials": "A",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-8654-1670"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Centre for Targeted Protein Degradation, School of Life Sciences, University of Dundee, 1 James Lindsay Place, Dundee DD1 5JJ, U.K."
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "authorIdList": {
+          "authorId": [
+            {
+              "type": "ORCID",
+              "value": "0000-0002-8654-1670"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0003-2068-8255"
+            }
+          ]
+        },
+        "dataLinksTagsList": {
+          "dataLinkstag": [
+            "altmetrics",
+            "supporting_data"
+          ]
+        },
+        "journalInfo": {
+          "issue": "10",
+          "volume": "126",
+          "journalIssueId": 4202510,
+          "dateOfPublication": "2026 May",
+          "monthOfPublication": 5,
+          "yearOfPublication": 2026,
+          "journal": {
+            "medlineAbbreviation": "Chem Rev",
+            "title": "Chemical reviews",
+            "essn": "1520-6890",
+            "issn": "0009-2665",
+            "nlmid": "2985134R",
+            "isoabbreviation": "Chem Rev"
+          },
+          "printPublicationDate": "2026-05-01"
+        },
+        "pubYear": "2026",
+        "pageInfo": "5755-5791",
+        "abstractText": "Small-molecule degraders eliminate disease-driving proteins by hijacking the ubiquitin-proteasome system. To achieve cellular activity, protein degraders must perform a series of consecutive steps involving cell permeability, binary target engagement, and formation of a ternary complex with the target protein and a ubiquitin E3 ligase, followed by protein ubiquitination, culminating with protein degradation. Monitoring each mechanistic step of a degraders' mode of action is important to confirm its <i>bona fide</i> cellular activity and guide rational design and optimization. In this review, we offer an overview of how degraders work and outline the key parameters and associated methods to study each step of the mechanism. We compare and contrast biophysical and cellular <i>in vitro</i> assays and provide a concise framework for prioritizing and mapping them to decision stages. We also discuss the main factors affecting degrader's cellular performance and principles that have emerged to guide drug design.",
+        "affiliation": "Centre for Targeted Protein Degradation, School of Life Sciences, University of Dundee, 1 James Lindsay Place, Dundee DD1 5JJ, U.K.",
+        "publicationStatus": "ppublish",
+        "language": "eng",
+        "pubModel": "Print-Electronic",
+        "pubTypeList": {
+          "pubType": [
+            "review-article",
+            "Review",
+            "Journal Article"
+          ]
+        },
+        "grantsList": {
+          "grant": [
+            {
+              "agency": "Medical Research Council",
+              "acronym": "MRC_",
+              "grantId": "MR/R015791/1",
+              "orderIn": 0
+            },
+            {
+              "agency": "McGill University",
+              "orderIn": 0
+            },
+            {
+              "agency": "Innovative Medicines Initiative",
+              "grantId": "875510",
+              "orderIn": 0
+            },
+            {
+              "agency": "Michael J. Fox Foundation for Parkinson&apos;s Research",
+              "orderIn": 0
+            },
+            {
+              "agency": "European Federation of Pharmaceutical Industries and Associations",
+              "orderIn": 0
+            },
+            {
+              "agency": "Institut National Du Cancer",
+              "orderIn": 0
+            },
+            {
+              "agency": "Ontario Institute for Cancer Research",
+              "orderIn": 0
+            },
+            {
+              "agency": "Diamond Light Source",
+              "orderIn": 0
+            },
+            {
+              "agency": "European Research Council",
+              "orderIn": 0
+            },
+            {
+              "agency": "Kungliga Tekniska H?gskolan",
+              "orderIn": 0
+            },
+            {
+              "agency": "Stichting Kinderen Kankervrij",
+              "orderIn": 0
+            },
+            {
+              "agency": "Cancer Research UK",
+              "acronym": "CRUK_",
+              "grantId": "CGCATF-2023/100013",
+              "orderIn": 0
+            }
+          ]
+        },
+        "meshHeadingList": {
+          "meshHeading": [
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Animals"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Humans"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Proteasome Endopeptidase Complex",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "ME",
+                    "qualifierName": "metabolism"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Ubiquitin-Protein Ligases",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "ME",
+                    "qualifierName": "metabolism"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "Y",
+              "descriptorName": "Proteins",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "ME",
+                    "qualifierName": "metabolism"
+                  },
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "CH",
+                    "qualifierName": "chemistry"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Ubiquitin",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "ME",
+                    "qualifierName": "metabolism"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "Y",
+              "descriptorName": "Drug Design"
+            },
+            {
+              "majorTopic_YN": "Y",
+              "descriptorName": "Small Molecule Libraries",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "PD",
+                    "qualifierName": "pharmacology"
+                  },
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "CH",
+                    "qualifierName": "chemistry"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Ubiquitination",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "DE",
+                    "qualifierName": "drug effects"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "Y",
+              "descriptorName": "Proteolysis",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "DE",
+                    "qualifierName": "drug effects"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "chemicalList": {
+          "chemical": [
+            {
+              "name": "Proteins",
+              "registryNumber": "0"
+            },
+            {
+              "name": "Proteasome Endopeptidase Complex",
+              "registryNumber": "EC 3.4.25.1"
+            },
+            {
+              "name": "Ubiquitin",
+              "registryNumber": "0"
+            },
+            {
+              "name": "Small Molecule Libraries",
+              "registryNumber": "0"
+            },
+            {
+              "name": "Ubiquitin-Protein Ligases",
+              "registryNumber": "EC 2.3.2.27"
+            }
+          ]
+        },
+        "subsetList": {
+          "subset": [
+            {
+              "code": "IM",
+              "name": "Index Medicus"
+            }
+          ]
+        },
+        "fullTextUrlList": {
+          "fullTextUrl": [
+            {
+              "availability": "Subscription required",
+              "availabilityCode": "S",
+              "documentStyle": "doi",
+              "site": "DOI",
+              "url": "https://doi.org/10.1021/acs.chemrev.5c00800"
+            },
+            {
+              "availability": "Open access",
+              "availabilityCode": "OA",
+              "documentStyle": "html",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC13220276"
+            },
+            {
+              "availability": "Open access",
+              "availabilityCode": "OA",
+              "documentStyle": "pdf",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC13220276?pdf=render"
+            }
+          ]
+        },
+        "isOpenAccess": "Y",
+        "inEPMC": "Y",
+        "inPMC": "Y",
+        "citedByCount": 4,
+        "hasReferences": "Y",
+        "hasTextMinedTerms": "Y",
+        "hasDbCrossReferences": "N",
+        "hasPDF": "Y",
+        "hasBook": "N",
+        "hasSuppl": "N",
+        "hasLabsLinks": "Y",
+        "hasData": "Y",
+        "license": "cc by",
+        "authMan": "N",
+        "epmcAuthMan": "N",
+        "nihAuthMan": "N",
+        "hasTMAccessionNumbers": "Y",
+        "tmAccessionTypeList": {
+          "accessionType": [
+            "doi"
+          ]
+        },
+        "dateOfCompletion": "2026-07-16",
+        "dateOfCreation": "2026-05-14",
+        "dateOfRevision": "2026-09-26",
+        "electronicPublicationDate": "2026-05-14",
+        "firstPublicationDate": "2026-05-14",
+        "firstIndexDate": "2026-05-15",
+        "fullTextReceivedDate": "2026-06-02",
+        "hasEvaluations": "N"
+      },
+      {
+        "id": "41988372",
+        "source": "MED",
+        "pmid": "41988372",
+        "pmcid": "PMC13077502",
+        "fullTextIdList": {
+          "fullTextId": [
+            "PMC13077502"
+          ]
+        },
+        "doi": "10.1021/acsptsci.5c00730",
+        "title": "Mechanisms and Design Principles of Proteolysis-Targeting Chimeras and Their Emerging Applications.",
+        "authorString": "Knoll N, Neamati N, Üren A.",
+        "authorList": {
+          "author": [
+            {
+              "fullName": "Knoll N",
+              "lastName": "Knoll",
+              "firstName": "Nikola",
+              "initials": "N",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0009-0006-6188-0082"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Lombardi Comprehensive Cancer Center, Georgetown University, Washington, District of Columbia 20007, United States."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Neamati N",
+              "lastName": "Neamati",
+              "firstName": "Nouri",
+              "initials": "N",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0003-3291-7131"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Medicinal Chemistry, College of Pharmacy and Rogel Cancer Center, University of Michigan, Ann Arbor, Michigan 48109, United States."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Üren A",
+              "lastName": "Üren",
+              "firstName": "Aykut",
+              "initials": "A",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-2033-1216"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Lombardi Comprehensive Cancer Center, Georgetown University, Washington, District of Columbia 20007, United States."
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "authorIdList": {
+          "authorId": [
+            {
+              "type": "ORCID",
+              "value": "0000-0002-2033-1216"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0003-3291-7131"
+            },
+            {
+              "type": "ORCID",
+              "value": "0009-0006-6188-0082"
+            }
+          ]
+        },
+        "dataLinksTagsList": {
+          "dataLinkstag": [
+            "supporting_data"
+          ]
+        },
+        "journalInfo": {
+          "issue": "4",
+          "volume": "9",
+          "journalIssueId": 4180221,
+          "dateOfPublication": "2026 Apr",
+          "monthOfPublication": 4,
+          "yearOfPublication": 2026,
+          "journal": {
+            "medlineAbbreviation": "ACS Pharmacol Transl Sci",
+            "title": "ACS pharmacology & translational science",
+            "essn": "2575-9108",
+            "issn": "2575-9108",
+            "nlmid": "101721411",
+            "isoabbreviation": "ACS Pharmacol Transl Sci"
+          },
+          "printPublicationDate": "2026-04-01"
+        },
+        "pubYear": "2026",
+        "pageInfo": "784-814",
+        "abstractText": "The ubiquitin-proteasome system (UPS) comprises an important cellular process that regulates protein homeostasis by selectively degrading misfolded or damaged proteins, as well as those with short half-lives. Proteins are targeted for proteasomal degradation via a multistep cascade of E1-E2-E3 enzymes that catalyze the polyubiquitination of substrate proteins, which can be recognized by the proteasome and degraded into smaller peptides. Targeted protein degradation is a technology that takes advantage of the UPS for selectively channeling proteins of interest (POI) for proteasomal degradation using compounds that facilitate the interaction of an E3 ligase with the POI as a neo-substrate. This review focuses on the main principles of designing proteolysis-targeting chimeras (PROTACs). The advantages and limitations of PROTAC use as a research tool in the laboratory or as novel therapeutics in clinical trials are also discussed. Initially described in 2001, PROTACs have since revolutionized the drug discovery field and comprise a novel therapeutic modality that expands the druggable proteome via a unique mechanism of action. More than 30 PROTACs have entered clinical trials, and early clinical success of PROTACs targeting well-characterized disease drivers inspired the field to move toward targeting proteins that were previously considered \"undruggable\" with conventional drug design, such as transcription factors. Over the last two decades since its discovery, the PROTAC technology has gained tremendous excitement in both basic research and drug discovery and could soon become a key therapeutic modality. PROTACs can potentially make a significant impact on the survival and quality of life of patients suffering from different diseases.",
+        "affiliation": "Lombardi Comprehensive Cancer Center, Georgetown University, Washington, District of Columbia 20007, United States.",
+        "publicationStatus": "epublish",
+        "language": "eng",
+        "pubModel": "Electronic-eCollection",
+        "pubTypeList": {
+          "pubType": [
+            "review-article",
+            "Review",
+            "Journal Article"
+          ]
+        },
+        "keywordList": {
+          "keyword": [
+            "Transcription factors",
+            "Targeted Therapy",
+            "Targeted Protein Degradation",
+            "Protacs"
+          ]
+        },
+        "fullTextUrlList": {
+          "fullTextUrl": [
+            {
+              "availability": "Subscription required",
+              "availabilityCode": "S",
+              "documentStyle": "doi",
+              "site": "DOI",
+              "url": "https://doi.org/10.1021/acsptsci.5c00730"
+            },
+            {
+              "availability": "Open access",
+              "availabilityCode": "OA",
+              "documentStyle": "html",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC13077502"
+            },
+            {
+              "availability": "Open access",
+              "availabilityCode": "OA",
+              "documentStyle": "pdf",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC13077502?pdf=render"
+            }
+          ]
+        },
+        "isOpenAccess": "Y",
+        "inEPMC": "Y",
+        "inPMC": "Y",
+        "citedByCount": 3,
+        "hasReferences": "Y",
+        "hasTextMinedTerms": "Y",
+        "hasDbCrossReferences": "N",
+        "hasPDF": "Y",
+        "hasBook": "N",
+        "hasSuppl": "N",
+        "hasLabsLinks": "N",
+        "hasData": "Y",
+        "license": "cc by",
+        "authMan": "N",
+        "epmcAuthMan": "N",
+        "nihAuthMan": "N",
+        "hasTMAccessionNumbers": "Y",
+        "tmAccessionTypeList": {
+          "accessionType": [
+            "gen",
+            "nct",
+            "doi"
+          ]
+        },
+        "dateOfCompletion": "2026-04-16",
+        "dateOfCreation": "2026-04-16",
+        "dateOfRevision": "2026-08-13",
+        "electronicPublicationDate": "2026-03-16",
+        "firstPublicationDate": "2026-03-16",
+        "firstIndexDate": "2026-04-17",
+        "fullTextReceivedDate": "2026-04-20",
+        "hasEvaluations": "N"
+      },
+      {
+        "id": "41302504",
+        "source": "MED",
+        "pmid": "41302504",
+        "pmcid": "PMC12655289",
+        "fullTextIdList": {
+          "fullTextId": [
+            "PMC12655289"
+          ]
+        },
+        "doi": "10.3390/molecules30224449",
+        "title": "Targeting Protein Tyrosine Phosphatases via PROteolysis-TArgeting Chimeras (PROTACs): Current Developments and Prospects.",
+        "authorString": "Maccari R.",
+        "authorList": {
+          "author": [
+            {
+              "fullName": "Maccari R",
+              "lastName": "Maccari",
+              "firstName": "Rosanna",
+              "initials": "R",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0001-7561-737X"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Chemical, Biological, Pharmaceutical and Environmental Sciences, University of Messina, Viale F. Stagno d'Alcontres 31, 98166 Messina, Italy."
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "authorIdList": {
+          "authorId": [
+            {
+              "type": "ORCID",
+              "value": "0000-0001-7561-737X"
+            }
+          ]
+        },
+        "dataLinksTagsList": {
+          "dataLinkstag": [
+            "supporting_data"
+          ]
+        },
+        "journalInfo": {
+          "issue": "22",
+          "volume": "30",
+          "journalIssueId": 4047029,
+          "dateOfPublication": "2025 Nov",
+          "monthOfPublication": 11,
+          "yearOfPublication": 2025,
+          "journal": {
+            "medlineAbbreviation": "Molecules",
+            "title": "Molecules (Basel, Switzerland)",
+            "essn": "1420-3049",
+            "issn": "1420-3049",
+            "nlmid": "100964009",
+            "isoabbreviation": "Molecules"
+          },
+          "printPublicationDate": "2025-11-01"
+        },
+        "pubYear": "2025",
+        "pageInfo": "4449",
+        "abstractText": "Protein tyrosine phosphatases (PTPs) are prominent enzymes which play pivotal roles in the regulation of multifarious cellular functions. Dysregulations of several PTPs have well-documented implications in the pathogenesis of various human diseases, including diabetes, cancer, and neurodegenerative and inflammatory disorders. Therefore, PTPs are considered attractive targets for therapeutic intervention. However, the development of novel drugs targeting these enzymes has encountered several difficulties. Currently, it has become clear that improving PTP druggability can be an attainable goal, through different medicinal chemistry approaches. Besides the development of allosteric inhibitors of PTPs, the design of PROteolysis-TArgeting Chimeras (PROTACs) has emerged as a promising strategy capable of providing a useful alternative mechanism to control these enzymes through their targeted degradation. Although the development of PROTACs directed to PTPs is still in its infancy, the results so far available are promising; this perspective study focuses on this class of potential novel drugs, highlighting advantages and challenging aspects to consider for future progress.",
+        "affiliation": "Department of Chemical, Biological, Pharmaceutical and Environmental Sciences, University of Messina, Viale F. Stagno d'Alcontres 31, 98166 Messina, Italy.",
+        "publicationStatus": "epublish",
+        "language": "eng",
+        "pubModel": "Electronic",
+        "pubTypeList": {
+          "pubType": [
+            "other",
+            "Review",
+            "Journal Article"
+          ]
+        },
+        "meshHeadingList": {
+          "meshHeading": [
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Humans"
+            },
+            {
+              "majorTopic_YN": "Y",
+              "descriptorName": "Enzyme Inhibitors",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "CS",
+                    "qualifierName": "chemical synthesis"
+                  },
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "PD",
+                    "qualifierName": "pharmacology"
+                  },
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "CH",
+                    "qualifierName": "chemistry"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Allosteric Regulation",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "DE",
+                    "qualifierName": "drug effects"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Allosteric Site"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Drug Design"
+            },
+            {
+              "majorTopic_YN": "Y",
+              "descriptorName": "Protein Tyrosine Phosphatases",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "AI",
+                    "qualifierName": "antagonists & inhibitors"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "Y",
+              "descriptorName": "Molecular Targeted Therapy"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Proteolysis"
+            },
+            {
+              "majorTopic_YN": "Y",
+              "descriptorName": "Drug Development"
+            },
+            {
+              "majorTopic_YN": "Y",
+              "descriptorName": "Proteolysis Targeting Chimera",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "CS",
+                    "qualifierName": "chemical synthesis"
+                  },
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "PD",
+                    "qualifierName": "pharmacology"
+                  },
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "CH",
+                    "qualifierName": "chemistry"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "keywordList": {
+          "keyword": [
+            "Cancer",
+            "Diabetes",
+            "Protein Tyrosine Phosphatases",
+            "Targeted Protein Degradation",
+            "Protacs"
+          ]
+        },
+        "chemicalList": {
+          "chemical": [
+            {
+              "name": "Enzyme Inhibitors",
+              "registryNumber": "0"
+            },
+            {
+              "name": "Protein Tyrosine Phosphatases",
+              "registryNumber": "EC 3.1.3.48"
+            },
+            {
+              "name": "Proteolysis Targeting Chimera",
+              "registryNumber": "0"
+            }
+          ]
+        },
+        "subsetList": {
+          "subset": [
+            {
+              "code": "IM",
+              "name": "Index Medicus"
+            }
+          ]
+        },
+        "fullTextUrlList": {
+          "fullTextUrl": [
+            {
+              "availability": "Subscription required",
+              "availabilityCode": "S",
+              "documentStyle": "doi",
+              "site": "DOI",
+              "url": "https://doi.org/10.3390/molecules30224449"
+            },
+            {
+              "availability": "Open access",
+              "availabilityCode": "OA",
+              "documentStyle": "html",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC12655289"
+            },
+            {
+              "availability": "Open access",
+              "availabilityCode": "OA",
+              "documentStyle": "pdf",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC12655289?pdf=render"
+            }
+          ]
+        },
+        "isOpenAccess": "Y",
+        "inEPMC": "Y",
+        "inPMC": "Y",
+        "citedByCount": 0,
+        "hasReferences": "Y",
+        "hasTextMinedTerms": "Y",
+        "hasDbCrossReferences": "N",
+        "hasPDF": "Y",
+        "hasBook": "N",
+        "hasSuppl": "N",
+        "hasLabsLinks": "N",
+        "hasData": "Y",
+        "license": "cc by",
+        "authMan": "N",
+        "epmcAuthMan": "N",
+        "nihAuthMan": "N",
+        "hasTMAccessionNumbers": "Y",
+        "tmAccessionTypeList": {
+          "accessionType": [
+            "nct",
+            "pdb"
+          ]
+        },
+        "dateOfCompletion": "2026-04-09",
+        "dateOfCreation": "2025-11-27",
+        "dateOfRevision": "2026-04-09",
+        "electronicPublicationDate": "2025-11-18",
+        "firstPublicationDate": "2025-11-18",
+        "firstIndexDate": "2025-11-27",
+        "fullTextReceivedDate": "2025-12-22",
+        "hasEvaluations": "N"
+      },
+      {
+        "id": "42570925",
+        "source": "MED",
+        "pmid": "42570925",
+        "pmcid": "PMC13454982",
+        "fullTextIdList": {
+          "fullTextId": [
+            "PMC13454982"
+          ]
+        },
+        "doi": "10.1016/j.tips.2026.07.004",
+        "title": "STAT3 signaling inhibitors for cancer treatment.",
+        "authorString": "Akinsola R, Xian J, Turkson J.",
+        "authorList": {
+          "author": [
+            {
+              "fullName": "Akinsola R",
+              "lastName": "Akinsola",
+              "firstName": "Rasaq",
+              "initials": "R",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Medicine, Cedars-Sinai Medical Center, 8700 Beverly Boulevard, Los Angeles, CA 90048, USA; Cancer Biology Program, Cedars-Sinai Cancer, 8700 Beverly Boulevard, Los Angeles, CA 90048, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Xian J",
+              "lastName": "Xian",
+              "firstName": "Jing",
+              "initials": "J",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Medicine, Cedars-Sinai Medical Center, 8700 Beverly Boulevard, Los Angeles, CA 90048, USA; Cancer Biology Program, Cedars-Sinai Cancer, 8700 Beverly Boulevard, Los Angeles, CA 90048, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Turkson J",
+              "lastName": "Turkson",
+              "firstName": "James",
+              "initials": "J",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Medicine, Cedars-Sinai Medical Center, 8700 Beverly Boulevard, Los Angeles, CA 90048, USA; Cancer Biology Program, Cedars-Sinai Cancer, 8700 Beverly Boulevard, Los Angeles, CA 90048, USA. Electronic address: james.turkson@csmc.edu."
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "dataLinksTagsList": {
+          "dataLinkstag": [
+            "altmetrics",
+            "supporting_data"
+          ]
+        },
+        "journalInfo": {
+          "issue": "9",
+          "volume": "47",
+          "journalIssueId": 4257864,
+          "dateOfPublication": "2026 Sep",
+          "monthOfPublication": 9,
+          "yearOfPublication": 2026,
+          "journal": {
+            "medlineAbbreviation": "Trends Pharmacol Sci",
+            "title": "Trends in pharmacological sciences",
+            "essn": "1873-3735",
+            "issn": "0165-6147",
+            "nlmid": "7906158",
+            "isoabbreviation": "Trends Pharmacol Sci"
+          },
+          "printPublicationDate": "2026-09-01"
+        },
+        "pubYear": "2026",
+        "pageInfo": "959-978",
+        "abstractText": "Pharmacological targeting of Signal Transducer and Activator of Transcription 3 (STAT3) in cancer has demonstrable antitumor efficacy. However, suitably potent, efficacious, and safe STAT3 inhibitors are scarce, and only a handful have entered clinical trials, limiting our knowledge of the extent of clinical benefit. Outcomes of recently completed trials in advanced cancers range from improved overall survival and complete responses in a cohort of patients with phosphotyrosine STAT3 positivity to partial responses and progressive disease in unselected patients. Advancements in oligonucleotide technologies and the integration of E3 ligase-specific proteolysis-targeting chimeras and molecular glue protein degrader strategies are accelerating the transition of STAT3 inhibitors into clinical testing. This review examines recent STAT3-targeted modalities and their preclinical and clinical activities. It concludes by underscoring the value of biomarker-informed approaches to optimize patient outcomes, combination therapies to improve clinical benefits, and artificial intelligence/machine learning tools to accelerate development.",
+        "affiliation": "Department of Medicine, Cedars-Sinai Medical Center, 8700 Beverly Boulevard, Los Angeles, CA 90048, USA; Cancer Biology Program, Cedars-Sinai Cancer, 8700 Beverly Boulevard, Los Angeles, CA 90048, USA.",
+        "publicationStatus": "ppublish",
+        "language": "eng",
+        "pubModel": "Print-Electronic",
+        "pubTypeList": {
+          "pubType": [
+            "research-article",
+            "Review",
+            "Journal Article"
+          ]
+        },
+        "grantsList": {
+          "grant": [
+            {
+              "agency": "National Institutes of Health",
+              "orderIn": 0
+            },
+            {
+              "agency": "NCI NIH HHS",
+              "acronym": "CA",
+              "grantId": "R01 CA283313",
+              "orderIn": 0
+            },
+            {
+              "agency": "National Cancer Institute",
+              "grantId": "R01CA283313",
+              "orderIn": 0
+            }
+          ]
+        },
+        "meshHeadingList": {
+          "meshHeading": [
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Animals"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Humans"
+            },
+            {
+              "majorTopic_YN": "Y",
+              "descriptorName": "Neoplasms",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "DT",
+                    "qualifierName": "drug therapy"
+                  },
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "ME",
+                    "qualifierName": "metabolism"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "Y",
+              "descriptorName": "Antineoplastic Agents",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "PD",
+                    "qualifierName": "pharmacology"
+                  },
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "TU",
+                    "qualifierName": "therapeutic use"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Signal Transduction",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "DE",
+                    "qualifierName": "drug effects"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "Y",
+              "descriptorName": "STAT3 Transcription Factor",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "AI",
+                    "qualifierName": "antagonists & inhibitors"
+                  },
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "ME",
+                    "qualifierName": "metabolism"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "keywordList": {
+          "keyword": [
+            "Cancer",
+            "Therapy",
+            "Antitumor efficacy",
+            "Stat3",
+            "drug discovery",
+            "Inhibitory Modalities"
+          ]
+        },
+        "chemicalList": {
+          "chemical": [
+            {
+              "name": "Antineoplastic Agents",
+              "registryNumber": "0"
+            },
+            {
+              "name": "STAT3 Transcription Factor",
+              "registryNumber": "0"
+            },
+            {
+              "name": "STAT3 protein, human",
+              "registryNumber": "0"
+            }
+          ]
+        },
+        "subsetList": {
+          "subset": [
+            {
+              "code": "IM",
+              "name": "Index Medicus"
+            }
+          ]
+        },
+        "fullTextUrlList": {
+          "fullTextUrl": [
+            {
+              "availability": "Subscription required",
+              "availabilityCode": "S",
+              "documentStyle": "doi",
+              "site": "DOI",
+              "url": "https://doi.org/10.1016/j.tips.2026.07.004"
+            },
+            {
+              "availability": "Free",
+              "availabilityCode": "F",
+              "documentStyle": "html",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC13454982"
+            },
+            {
+              "availability": "Free",
+              "availabilityCode": "F",
+              "documentStyle": "pdf",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC13454982?pdf=render"
+            },
+            {
+              "availability": "Free",
+              "availabilityCode": "F",
+              "documentStyle": "doi",
+              "site": "DOI",
+              "url": "https://doi.org/10.1016/j.tips.2026.07.004"
+            }
+          ]
+        },
+        "isOpenAccess": "N",
+        "inEPMC": "Y",
+        "inPMC": "Y",
+        "citedByCount": 0,
+        "hasReferences": "Y",
+        "hasTextMinedTerms": "Y",
+        "hasDbCrossReferences": "N",
+        "hasPDF": "Y",
+        "hasBook": "N",
+        "hasSuppl": "N",
+        "hasLabsLinks": "Y",
+        "hasData": "Y",
+        "authMan": "Y",
+        "epmcAuthMan": "N",
+        "nihAuthMan": "Y",
+        "manuscriptId": "NIHMS2197252",
+        "hasTMAccessionNumbers": "Y",
+        "tmAccessionTypeList": {
+          "accessionType": [
+            "nct",
+            "doi"
+          ]
+        },
+        "dateOfCompletion": "2026-09-03",
+        "dateOfCreation": "2026-08-08",
+        "dateOfRevision": "2026-09-23",
+        "electronicPublicationDate": "2026-08-08",
+        "firstPublicationDate": "2026-08-08",
+        "firstIndexDate": "2026-08-13",
+        "fullTextReceivedDate": "2026-09-09",
+        "hasEvaluations": "N"
+      },
+      {
+        "id": "41362117",
+        "source": "MED",
+        "pmid": "41362117",
+        "pmcid": "PMC12686766",
+        "fullTextIdList": {
+          "fullTextId": [
+            "PMC12686766"
+          ]
+        },
+        "doi": "10.1002/ddr.70192",
+        "title": "Next-Generation Proteolysis-Targeting Chimeras in Precision Oncology: Multifunctional Designs, Emerging Modalities, and Translational Prospects in Targeted Protein Degradation.",
+        "authorString": "Nafie MS, Diab MK, Yassen ASA, Elshamy AM, El Tohamy MR, Tawfik HO, Fahmy SA.",
+        "authorList": {
+          "author": [
+            {
+              "fullName": "Nafie MS",
+              "lastName": "Nafie",
+              "firstName": "Mohamed S",
+              "initials": "MS",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0003-4454-6390"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Chemistry, College of Sciences, University of Sharjah, Sharjah, United Arab Emirates."
+                  },
+                  {
+                    "affiliation": "Bioinformatics and Functional Genomics Research Group, Research Institute of Sciences and Engineering (RISE), University of Sharjah, Sharjah, United Arab Emirates."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Diab MK",
+              "lastName": "Diab",
+              "firstName": "Mohamed K",
+              "initials": "MK",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0001-7879-1357"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Pest Physiology Department, Plant Protection Research Institute, Agricultural Research Center, Giza, Egypt."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Yassen ASA",
+              "lastName": "Yassen",
+              "firstName": "Asmaa S A",
+              "initials": "ASA",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Medicinal Chemistry, Faculty of Pharmacy, Galala University, Egypt."
+                  },
+                  {
+                    "affiliation": "Pharmaceutical Organic Chemistry Department, Faculty of Pharmacy, Suez Canal University, Ismailia, Egypt."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Elshamy AM",
+              "lastName": "Elshamy",
+              "firstName": "Amany M",
+              "initials": "AM",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0001-9525-6241"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Medical Laboratory Science Department, School of Allied Health Sciences, Badr University in Cairo (BUC), Badr City, Egypt."
+                  },
+                  {
+                    "affiliation": "The Faculty of Healthcare Technology, Saxony Egypt University for Applied Science & Technology (SEU), Badr City, Egypt."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "El Tohamy MR",
+              "lastName": "El Tohamy",
+              "firstName": "Mohamed R",
+              "initials": "MR",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Medical Laboratory Science Department, School of Allied Health Sciences, Badr University in Cairo (BUC), Badr City, Egypt."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Tawfik HO",
+              "lastName": "Tawfik",
+              "firstName": "Haytham O",
+              "initials": "HO",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0001-6455-5716"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Pharmaceutical Chemistry, Faculty of Pharmacy, Tanta University, Tanta, Egypt."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Fahmy SA",
+              "lastName": "Fahmy",
+              "firstName": "Sherif Ashraf",
+              "initials": "SA",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0003-3056-8281"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Pharmacy, Institute of Pharmaceutics and Biopharmaceutics, Marburg University, Marburg, Germany."
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "authorIdList": {
+          "authorId": [
+            {
+              "type": "ORCID",
+              "value": "0000-0001-6455-5716"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0001-7879-1357"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0001-9525-6241"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0003-3056-8281"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0003-4454-6390"
+            },
+            {
+              "type": "ORCID",
+              "value": "0009-0005-2188-8402"
+            }
+          ]
+        },
+        "dataLinksTagsList": {
+          "dataLinkstag": [
+            "altmetrics",
+            "supporting_data"
+          ]
+        },
+        "journalInfo": {
+          "issue": "8",
+          "volume": "86",
+          "journalIssueId": 4049924,
+          "dateOfPublication": "2025 Dec",
+          "monthOfPublication": 12,
+          "yearOfPublication": 2025,
+          "journal": {
+            "medlineAbbreviation": "Drug Dev Res",
+            "title": "Drug development research",
+            "essn": "1098-2299",
+            "issn": "0272-4391",
+            "nlmid": "8204468",
+            "isoabbreviation": "Drug Dev Res"
+          },
+          "printPublicationDate": "2025-12-01"
+        },
+        "pubYear": "2025",
+        "pageInfo": "e70192",
+        "abstractText": "Proteolysis-targeting chimeras (PROTACs)-mediated protein degradation has been recently developed as a game-changing approach in oncology drug development. It represents a paradigm shift from traditional enzyme inhibition to selective protein degradation. PROTACs are different from regular small-molecule inhibitors because they are heterobifunctional compounds that use the ubiquitin-proteasome system to breakdown disease-causing oncogenic proteins. This review discusses the next generation of PROTAC platforms that innovate beyond traditional designs, such as dual-targeting PROTACS that present a novel mode of action, transcription factor-targeting PROTACs (TF-PROTACs), phosphorylation-dependent PROTACs (PhosphoTACs), and phosphorylation binding chimeras (PhosTACs). In kinase degradation, PROTACs have shown promise in addressing resistance mechanisms and carcinogenic drivers. Despite these advancements, issues with clinical pharmacokinetics, E3 ligase tissue selectivity, and subcellular localization persist. Additionally, the development of bio-responsive and spatially controlled PROTAC systems, such as photocaged and folate-caged PROTACs, was fully discussed, which achieves maximal precision in tumor selectivity. Furthermore, ARV-110 and ARV-471, as two representative PROTACs, have entered clinical trials, suggesting their potentially broader application. Accordingly, this review provides a critical overview of the design rationales, molecular mechanisms of action, therapeutic utilities, and synthetic issues associated with these innovative modalities, focusing on on their translational implication and pharmacokinetic limitations, as well as potential future clinical applications.",
+        "affiliation": "Department of Chemistry, College of Sciences, University of Sharjah, Sharjah, United Arab Emirates.",
+        "publicationStatus": "ppublish",
+        "language": "eng",
+        "pubModel": "Print",
+        "pubTypeList": {
+          "pubType": [
+            "review-article",
+            "Review",
+            "Journal Article"
+          ]
+        },
+        "grantsList": {
+          "grant": [
+            {
+              "agency": "Dr Mohamed S. Nafie appreciates the Seed Research Project No. (24021440154) funded by the Research and Graduate Studies at the University of Sharjah, United Arab Emirates. Dr. Sherif Ashraf Fahmy acknowledges the financial support and sponsorship received from the Alexander von Humboldt Foundation, Germany. Open Access funding was provided by the Open Access Publishing Fund of Marburg University to Dr. Sherif Ashraf Fahmy.",
+              "orderIn": 0
+            }
+          ]
+        },
+        "meshHeadingList": {
+          "meshHeading": [
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Animals"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Humans"
+            },
+            {
+              "majorTopic_YN": "Y",
+              "descriptorName": "Neoplasms",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "DT",
+                    "qualifierName": "drug therapy"
+                  },
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "ME",
+                    "qualifierName": "metabolism"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "Y",
+              "descriptorName": "Antineoplastic Agents",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "PD",
+                    "qualifierName": "pharmacology"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "Y",
+              "descriptorName": "Proteolysis",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "DE",
+                    "qualifierName": "drug effects"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Precision Medicine"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Drug Development"
+            }
+          ]
+        },
+        "keywordList": {
+          "keyword": [
+            "Clinical Development",
+            "Targeted Protein Degradation",
+            "Protacs",
+            "Ubiquitin‐proteasome System",
+            "Tf‐protacs",
+            "Dual‐target Degraders",
+            "Folate‐caged Protacs",
+            "Phosphotacs",
+            "Photocaged Protacs"
+          ]
+        },
+        "chemicalList": {
+          "chemical": [
+            {
+              "name": "Antineoplastic Agents",
+              "registryNumber": "0"
+            }
+          ]
+        },
+        "subsetList": {
+          "subset": [
+            {
+              "code": "IM",
+              "name": "Index Medicus"
+            }
+          ]
+        },
+        "fullTextUrlList": {
+          "fullTextUrl": [
+            {
+              "availability": "Subscription required",
+              "availabilityCode": "S",
+              "documentStyle": "doi",
+              "site": "DOI",
+              "url": "https://doi.org/10.1002/ddr.70192"
+            },
+            {
+              "availability": "Open access",
+              "availabilityCode": "OA",
+              "documentStyle": "html",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC12686766"
+            },
+            {
+              "availability": "Open access",
+              "availabilityCode": "OA",
+              "documentStyle": "pdf",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC12686766?pdf=render"
+            }
+          ]
+        },
+        "isOpenAccess": "Y",
+        "inEPMC": "Y",
+        "inPMC": "Y",
+        "citedByCount": 9,
+        "hasReferences": "Y",
+        "hasTextMinedTerms": "Y",
+        "hasDbCrossReferences": "N",
+        "hasPDF": "Y",
+        "hasBook": "N",
+        "hasSuppl": "N",
+        "hasLabsLinks": "Y",
+        "hasData": "Y",
+        "license": "cc by",
+        "authMan": "N",
+        "epmcAuthMan": "N",
+        "nihAuthMan": "N",
+        "hasTMAccessionNumbers": "Y",
+        "tmAccessionTypeList": {
+          "accessionType": [
+            "doi"
+          ]
+        },
+        "dateOfCompletion": "2025-12-09",
+        "dateOfCreation": "2025-12-09",
+        "dateOfRevision": "2026-07-06",
+        "firstPublicationDate": "2025-12-01",
+        "firstIndexDate": "2025-12-09",
+        "fullTextReceivedDate": "2025-12-22",
+        "hasEvaluations": "N"
+      },
+      {
+        "id": "42305213",
+        "source": "MED",
+        "pmid": "42305213",
+        "pmcid": "PMC13266653",
+        "fullTextIdList": {
+          "fullTextId": [
+            "PMC13266653"
+          ]
+        },
+        "doi": "10.1021/acsmedchemlett.6c00133",
+        "title": "Discovery of Dihydropyrimido-Pyrimidine-Based Bone Marrow Tyrosine Kinase Gene in Chromosome X Protein Proteolysis-Targeting Chimeras for the Treatment of Prostate Cancer.",
+        "authorString": "Xia Z, Wu T, Hu C, Wu C, Wang H, Liu Q, Qi Z, Wang A, Liu Q, Liang X, Liu J.",
+        "authorList": {
+          "author": [
+            {
+              "fullName": "Xia Z",
+              "lastName": "Xia",
+              "firstName": "Zhenjiang",
+              "initials": "Z",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Hefei Cancer Hospital of CAS, Institute of Health and Medical Technology, Hefei Institutes of Physical Science, Chinese Academy of Sciences, Hefei, Anhui 230031, P. R. China."
+                  },
+                  {
+                    "affiliation": "University of Science and Technology of China, Hefei, Anhui 230026, P. R. China."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Wu T",
+              "lastName": "Wu",
+              "firstName": "Ting",
+              "initials": "T",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Hefei Cancer Hospital of CAS, Institute of Health and Medical Technology, Hefei Institutes of Physical Science, Chinese Academy of Sciences, Hefei, Anhui 230031, P. R. China."
+                  },
+                  {
+                    "affiliation": "University of Science and Technology of China, Hefei, Anhui 230026, P. R. China."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Hu C",
+              "lastName": "Hu",
+              "firstName": "Chen",
+              "initials": "C",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Hefei Cancer Hospital of CAS, Institute of Health and Medical Technology, Hefei Institutes of Physical Science, Chinese Academy of Sciences, Hefei, Anhui 230031, P. R. China."
+                  },
+                  {
+                    "affiliation": "University of Science and Technology of China, Hefei, Anhui 230026, P. R. China."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Wu C",
+              "lastName": "Wu",
+              "firstName": "Chao",
+              "initials": "C",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Hefei Cancer Hospital of CAS, Institute of Health and Medical Technology, Hefei Institutes of Physical Science, Chinese Academy of Sciences, Hefei, Anhui 230031, P. R. China."
+                  },
+                  {
+                    "affiliation": "University of Science and Technology of China, Hefei, Anhui 230026, P. R. China."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Wang H",
+              "lastName": "Wang",
+              "firstName": "Hanwen",
+              "initials": "H",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Hefei Cancer Hospital of CAS, Institute of Health and Medical Technology, Hefei Institutes of Physical Science, Chinese Academy of Sciences, Hefei, Anhui 230031, P. R. China."
+                  },
+                  {
+                    "affiliation": "University of Science and Technology of China, Hefei, Anhui 230026, P. R. China."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Liu Q",
+              "lastName": "Liu",
+              "firstName": "Qingwang",
+              "initials": "Q",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Hefei Cancer Hospital of CAS, Institute of Health and Medical Technology, Hefei Institutes of Physical Science, Chinese Academy of Sciences, Hefei, Anhui 230031, P. R. China."
+                  },
+                  {
+                    "affiliation": "Precision Cancer Medicine Engineering Research Center of Anhui Province, Hefei, Anhui 230088, P. R. China."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Qi Z",
+              "lastName": "Qi",
+              "firstName": "Ziping",
+              "initials": "Z",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Hefei Cancer Hospital of CAS, Institute of Health and Medical Technology, Hefei Institutes of Physical Science, Chinese Academy of Sciences, Hefei, Anhui 230031, P. R. China."
+                  },
+                  {
+                    "affiliation": "Precision Cancer Medicine Engineering Research Center of Anhui Province, Hefei, Anhui 230088, P. R. China."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Wang A",
+              "lastName": "Wang",
+              "firstName": "Aoli",
+              "initials": "A",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Hefei Cancer Hospital of CAS, Institute of Health and Medical Technology, Hefei Institutes of Physical Science, Chinese Academy of Sciences, Hefei, Anhui 230031, P. R. China."
+                  },
+                  {
+                    "affiliation": "Precision Cancer Medicine Engineering Research Center of Anhui Province, Hefei, Anhui 230088, P. R. China."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Liu Q",
+              "lastName": "Liu",
+              "firstName": "Qingsong",
+              "initials": "Q",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-7829-2547"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Hefei Cancer Hospital of CAS, Institute of Health and Medical Technology, Hefei Institutes of Physical Science, Chinese Academy of Sciences, Hefei, Anhui 230031, P. R. China."
+                  },
+                  {
+                    "affiliation": "University of Science and Technology of China, Hefei, Anhui 230026, P. R. China."
+                  },
+                  {
+                    "affiliation": "Precision Cancer Medicine Engineering Research Center of Anhui Province, Hefei, Anhui 230088, P. R. China."
+                  },
+                  {
+                    "affiliation": "Primary Cell Engineering Joint Laboratory of Anhui Province, Hefei, Anhui 230088, P. R. China."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Liang X",
+              "lastName": "Liang",
+              "firstName": "Xiaofei",
+              "initials": "X",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0001-8722-694X"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Hefei Cancer Hospital of CAS, Institute of Health and Medical Technology, Hefei Institutes of Physical Science, Chinese Academy of Sciences, Hefei, Anhui 230031, P. R. China."
+                  },
+                  {
+                    "affiliation": "University of Science and Technology of China, Hefei, Anhui 230026, P. R. China."
+                  },
+                  {
+                    "affiliation": "Precision Cancer Medicine Engineering Research Center of Anhui Province, Hefei, Anhui 230088, P. R. China."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Liu J",
+              "lastName": "Liu",
+              "firstName": "Jing",
+              "initials": "J",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0001-9513-3591"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Hefei Cancer Hospital of CAS, Institute of Health and Medical Technology, Hefei Institutes of Physical Science, Chinese Academy of Sciences, Hefei, Anhui 230031, P. R. China."
+                  },
+                  {
+                    "affiliation": "University of Science and Technology of China, Hefei, Anhui 230026, P. R. China."
+                  },
+                  {
+                    "affiliation": "Precision Cancer Medicine Engineering Research Center of Anhui Province, Hefei, Anhui 230088, P. R. China."
+                  },
+                  {
+                    "affiliation": "Primary Cell Engineering Joint Laboratory of Anhui Province, Hefei, Anhui 230088, P. R. China."
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "authorIdList": {
+          "authorId": [
+            {
+              "type": "ORCID",
+              "value": "0000-0001-8722-694X"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0001-9513-3591"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-7829-2547"
+            }
+          ]
+        },
+        "dataLinksTagsList": {
+          "dataLinkstag": [
+            "altmetrics",
+            "supporting_data"
+          ]
+        },
+        "journalInfo": {
+          "issue": "6",
+          "volume": "17",
+          "journalIssueId": 4218208,
+          "dateOfPublication": "2026 Jun",
+          "monthOfPublication": 6,
+          "yearOfPublication": 2026,
+          "journal": {
+            "medlineAbbreviation": "ACS Med Chem Lett",
+            "title": "ACS medicinal chemistry letters",
+            "essn": "1948-5875",
+            "issn": "1948-5875",
+            "nlmid": "101521073",
+            "isoabbreviation": "ACS Med Chem Lett"
+          },
+          "printPublicationDate": "2026-06-01"
+        },
+        "pubYear": "2026",
+        "pageInfo": "1336-1346",
+        "abstractText": "Bone marrow tyrosine kinase gene in chromosome X protein (BMX) plays a critical role in the initiation, progression, and development of castration-resistant prostate cancer. While several ATP-competitive BMX inhibitors have been developed as cellular chemical tools to investigate the function of BMX, they are unable to target the nonenzymatic roles of BMX. Proteolysis-targeting chimeras (PROTACs) represent an emerging technology that enables the rapid and complete degradation of target proteins. Here, we describe the design, synthesis, and characterization of BMX PROTACs by conjugating the BMX and cereblon (CRBN) ligands. In LNCaP clone FGC cells, the representative compound <b>10c</b> (<b>IHMT-BMX-068</b>) induced time- and dose-dependent BMX degradation with nanomolar DC<sub>50</sub> values, a process mediated by the CRBN pathway and the proteasome system. It exhibited potent antiproliferative effects on prostate cancer cells. These results indicate that BMX-PROTACs are potential therapeutic candidates for prostate cancer.",
+        "affiliation": "Hefei Cancer Hospital of CAS, Institute of Health and Medical Technology, Hefei Institutes of Physical Science, Chinese Academy of Sciences, Hefei, Anhui 230031, P. R. China.",
+        "publicationStatus": "epublish",
+        "language": "eng",
+        "pubModel": "Electronic-eCollection",
+        "pubTypeList": {
+          "pubType": [
+            "research-article",
+            "Journal Article"
+          ]
+        },
+        "keywordList": {
+          "keyword": [
+            "Protein degradation",
+            "prostate cancer",
+            "Bmx",
+            "Protac"
+          ]
+        },
+        "fullTextUrlList": {
+          "fullTextUrl": [
+            {
+              "availability": "Subscription required",
+              "availabilityCode": "S",
+              "documentStyle": "doi",
+              "site": "DOI",
+              "url": "https://doi.org/10.1021/acsmedchemlett.6c00133"
+            },
+            {
+              "availability": "Free",
+              "availabilityCode": "F",
+              "documentStyle": "html",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC13266653"
+            },
+            {
+              "availability": "Free",
+              "availabilityCode": "F",
+              "documentStyle": "pdf",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC13266653?pdf=render"
+            },
+            {
+              "availability": "Free",
+              "availabilityCode": "F",
+              "documentStyle": "doi",
+              "site": "DOI",
+              "url": "https://doi.org/10.1021/acsmedchemlett.6c00133"
+            }
+          ]
+        },
+        "isOpenAccess": "N",
+        "inEPMC": "Y",
+        "inPMC": "Y",
+        "citedByCount": 0,
+        "hasReferences": "Y",
+        "hasTextMinedTerms": "Y",
+        "hasDbCrossReferences": "N",
+        "hasPDF": "Y",
+        "hasBook": "N",
+        "hasSuppl": "Y",
+        "hasLabsLinks": "Y",
+        "hasData": "Y",
+        "authMan": "N",
+        "epmcAuthMan": "N",
+        "nihAuthMan": "N",
+        "hasTMAccessionNumbers": "Y",
+        "tmAccessionTypeList": {
+          "accessionType": [
+            "pdb",
+            "doi"
+          ]
+        },
+        "dateOfCompletion": "2026-06-17",
+        "dateOfCreation": "2026-06-17",
+        "dateOfRevision": "2026-08-13",
+        "electronicPublicationDate": "2026-05-12",
+        "firstPublicationDate": "2026-05-12",
+        "firstIndexDate": "2026-06-18",
+        "fullTextReceivedDate": "2026-06-26",
+        "hasEvaluations": "N"
+      },
+      {
+        "id": "40507351",
+        "source": "MED",
+        "pmid": "40507351",
+        "pmcid": "PMC12153801",
+        "fullTextIdList": {
+          "fullTextId": [
+            "PMC12153801"
+          ]
+        },
+        "doi": "10.3390/cancers17111871",
+        "title": "Targeting the Undruggable: Recent Progress in PROTAC-Induced Transcription Factor Degradation.",
+        "authorString": "Jung H, Lee Y.",
+        "authorList": {
+          "author": [
+            {
+              "fullName": "Jung H",
+              "lastName": "Jung",
+              "firstName": "Hyein",
+              "initials": "H",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Chemistry, Pusan National University, Busan 46241, Republic of Korea."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Lee Y",
+              "lastName": "Lee",
+              "firstName": "Yeongju",
+              "initials": "Y",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Chemistry, Pusan National University, Busan 46241, Republic of Korea."
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "dataLinksTagsList": {
+          "dataLinkstag": [
+            "altmetrics"
+          ]
+        },
+        "journalInfo": {
+          "issue": "11",
+          "volume": "17",
+          "journalIssueId": 3960165,
+          "dateOfPublication": "2025 Jun",
+          "monthOfPublication": 6,
+          "yearOfPublication": 2025,
+          "journal": {
+            "medlineAbbreviation": "Cancers (Basel)",
+            "title": "Cancers",
+            "essn": "2072-6694",
+            "issn": "2072-6694",
+            "nlmid": "101526829",
+            "isoabbreviation": "Cancers (Basel)"
+          },
+          "printPublicationDate": "2025-06-01"
+        },
+        "pubYear": "2025",
+        "pageInfo": "1871",
+        "abstractText": "Transcription factors (TFs) play central roles in gene regulation and disease progression but have long been considered undruggable due to the absence of well-defined binding pockets and their reliance on protein-protein or protein-DNA interactions. Proteolysis-targeting chimeras (PROTACs) offer a novel strategy to overcome these limitations by inducing selective degradation of TFs via the ubiquitin-proteasome system. This review highlights recent advances in TF-targeting PROTACs, focusing on key oncogenic TFs such as androgen receptor (AR), estrogen receptor alpha (ERα), BRD4, c-Myc, and STAT family members. Strategies for ligand design-including small molecules, peptides, and nucleic acid-based elements-are discussed alongside the use of various E3 ligases such as VHL, CRBN, and IAP. Several clinically advanced PROTACs, including ARV-110 and ARV-471, demonstrate the therapeutic potential of this technology. Despite challenges in pharmacokinetics and E3 ligase selection, emerging data suggest that PROTACs can successfully target TFs, paving the way for new treatment strategies across oncology and other disease areas.",
+        "affiliation": "Department of Chemistry, Pusan National University, Busan 46241, Republic of Korea.",
+        "publicationStatus": "epublish",
+        "language": "eng",
+        "pubModel": "Electronic",
+        "pubTypeList": {
+          "pubType": [
+            "review-article",
+            "Review",
+            "Journal Article"
+          ]
+        },
+        "grantsList": {
+          "grant": [
+            {
+              "agency": "National Research Foundation of Korea",
+              "grantId": "RS-2023-00210741",
+              "orderIn": 0
+            },
+            {
+              "agency": "National Research Foundation of Korea",
+              "grantId": "RS-2024-00403903",
+              "orderIn": 0
+            },
+            {
+              "agency": "Pusan National University",
+              "grantId": "Research Grant, 2023",
+              "orderIn": 0
+            },
+            {
+              "agency": "Pusan National University",
+              "grantId": "RS-2023-00210741",
+              "orderIn": 0
+            },
+            {
+              "agency": "Korea Basic Science Institute (National research Facilities and Equipment Center)",
+              "grantId": "RS-2023-00210741",
+              "orderIn": 0
+            },
+            {
+              "agency": "National Research Foundation of Korea",
+              "grantId": "RS-2023-00301938",
+              "orderIn": 0
+            },
+            {
+              "agency": "Pusan National University",
+              "grantId": "RS-2024-00403903",
+              "orderIn": 0
+            },
+            {
+              "agency": "Korea Basic Science Institute (National research Facilities and Equipment Center)",
+              "grantId": "RS-2024-00403903",
+              "orderIn": 0
+            },
+            {
+              "agency": "Korea Basic Science Institute (National research Facilities and Equipment Center)",
+              "grantId": "RS-2023-00301938",
+              "orderIn": 0
+            },
+            {
+              "agency": "Pusan National University",
+              "grantId": "RS-2023-00301938",
+              "orderIn": 0
+            }
+          ]
+        },
+        "keywordList": {
+          "keyword": [
+            "Transcription factor",
+            "AR",
+            "Erα",
+            "Brd4",
+            "Protac"
+          ]
+        },
+        "fullTextUrlList": {
+          "fullTextUrl": [
+            {
+              "availability": "Open access",
+              "availabilityCode": "OA",
+              "documentStyle": "doi",
+              "site": "Unpaywall",
+              "url": "https://doi.org/10.3390/cancers17111871"
+            },
+            {
+              "availability": "Subscription required",
+              "availabilityCode": "S",
+              "documentStyle": "doi",
+              "site": "DOI",
+              "url": "https://doi.org/10.3390/cancers17111871"
+            },
+            {
+              "availability": "Open access",
+              "availabilityCode": "OA",
+              "documentStyle": "html",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC12153801"
+            },
+            {
+              "availability": "Open access",
+              "availabilityCode": "OA",
+              "documentStyle": "pdf",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC12153801?pdf=render"
+            }
+          ]
+        },
+        "isOpenAccess": "Y",
+        "inEPMC": "Y",
+        "inPMC": "Y",
+        "citedByCount": 16,
+        "hasReferences": "Y",
+        "hasTextMinedTerms": "Y",
+        "hasDbCrossReferences": "N",
+        "hasPDF": "Y",
+        "hasBook": "N",
+        "hasSuppl": "N",
+        "hasLabsLinks": "Y",
+        "hasData": "N",
+        "license": "cc by",
+        "authMan": "N",
+        "epmcAuthMan": "N",
+        "nihAuthMan": "N",
+        "hasTMAccessionNumbers": "N",
+        "dateOfCreation": "2025-06-13",
+        "dateOfRevision": "2025-06-15",
+        "electronicPublicationDate": "2025-06-03",
+        "firstPublicationDate": "2025-06-03",
+        "firstIndexDate": "2025-06-13",
+        "fullTextReceivedDate": "2025-06-13",
+        "hasEvaluations": "N"
+      },
+      {
+        "id": "41515330",
+        "source": "MED",
+        "pmid": "41515330",
+        "pmcid": "PMC12786869",
+        "fullTextIdList": {
+          "fullTextId": [
+            "PMC12786869"
+          ]
+        },
+        "doi": "10.3390/molecules31010033",
+        "title": "An Update on Clinically Advanced PROTAC Degraders and Their Synthesis.",
+        "authorString": "Acharyya RK, Kothapalli Y, Yarlagadda S, De CK, Allu SR, Roy J, Rej RK.",
+        "authorList": {
+          "author": [
+            {
+              "fullName": "Acharyya RK",
+              "lastName": "Acharyya",
+              "firstName": "Ranjan Kumar",
+              "initials": "RK",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-1562-0216"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Rogel Cancer Center, Department of Internal Medicine, University of Michigan, Ann Arbor, MI 48109, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Kothapalli Y",
+              "lastName": "Kothapalli",
+              "firstName": "Yugandhar",
+              "initials": "Y",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0009-0000-3125-8731"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Pharmaceutical and Biomedical Sciences, College of Pharmacy, University of Georgia, Athens, GA 30602, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Yarlagadda S",
+              "lastName": "Yarlagadda",
+              "firstName": "Suresh",
+              "initials": "S",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Chemistry, Purdue University, 720 Clinic Drive, West Lafayette, IN 47907, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "De CK",
+              "lastName": "De",
+              "firstName": "Chayan K",
+              "initials": "CK",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Urology, University of Michigan, Ann Arbor, MI 48109, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Allu SR",
+              "lastName": "Allu",
+              "firstName": "Srinivasa Rao",
+              "initials": "SR",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Rogel Cancer Center, Department of Internal Medicine, University of Michigan, Ann Arbor, MI 48109, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Roy J",
+              "lastName": "Roy",
+              "firstName": "Joyeeta",
+              "initials": "J",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-4904-0551"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Medicinal Chemistry, College of Pharmacy, University of Michigan, Ann Arbor, MI 48109, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Rej RK",
+              "lastName": "Rej",
+              "firstName": "Rohan Kalyan",
+              "initials": "RK",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0003-0904-9137"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Rogel Cancer Center, Department of Internal Medicine, University of Michigan, Ann Arbor, MI 48109, USA."
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "authorIdList": {
+          "authorId": [
+            {
+              "type": "ORCID",
+              "value": "0000-0002-1562-0216"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-4904-0551"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0003-0904-9137"
+            },
+            {
+              "type": "ORCID",
+              "value": "0009-0000-3125-8731"
+            }
+          ]
+        },
+        "dataLinksTagsList": {
+          "dataLinkstag": [
+            "altmetrics",
+            "supporting_data"
+          ]
+        },
+        "journalInfo": {
+          "issue": "1",
+          "volume": "31",
+          "journalIssueId": 4080398,
+          "dateOfPublication": "2025 Dec",
+          "monthOfPublication": 12,
+          "yearOfPublication": 2025,
+          "journal": {
+            "medlineAbbreviation": "Molecules",
+            "title": "Molecules (Basel, Switzerland)",
+            "essn": "1420-3049",
+            "issn": "1420-3049",
+            "nlmid": "100964009",
+            "isoabbreviation": "Molecules"
+          },
+          "printPublicationDate": "2025-12-01"
+        },
+        "pubYear": "2025",
+        "pageInfo": "33",
+        "abstractText": "Proteolysis-targeting chimeras (PROTACs) have emerged as a revolutionary therapeutic modality that enables degradation of therapeutically relevant proteins through the protein disposal machinery, the ubiquitin-proteasome system (UPS). Unlike traditional small-molecule inhibitors, PROTACs harness bifunctional molecules to induce targeted protein degradation, offering advantages such as increased specificity, catalytic activity, and the potential to address previously undruggable targets. Since their conception 20 years ago, PROTACs have made significant strides in target protein degradation (TPD), and today, PROTACs are on the verge of their first clinical approval. This review presents a detailed overview of PROTAC targets, clinical development progress, and the design and detailed synthesis of degrader molecules that have advanced to clinical trials.",
+        "affiliation": "Rogel Cancer Center, Department of Internal Medicine, University of Michigan, Ann Arbor, MI 48109, USA.",
+        "publicationStatus": "epublish",
+        "language": "eng",
+        "pubModel": "Electronic",
+        "pubTypeList": {
+          "pubType": [
+            "review-article",
+            "Review",
+            "Journal Article"
+          ]
+        },
+        "meshHeadingList": {
+          "meshHeading": [
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Animals"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Humans"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Proteasome Endopeptidase Complex",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "ME",
+                    "qualifierName": "metabolism"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "Y",
+              "descriptorName": "Antineoplastic Agents",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "CS",
+                    "qualifierName": "chemical synthesis"
+                  },
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "PD",
+                    "qualifierName": "pharmacology"
+                  },
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "CH",
+                    "qualifierName": "chemistry"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "Y",
+              "descriptorName": "Proteolysis",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "DE",
+                    "qualifierName": "drug effects"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "Y",
+              "descriptorName": "Proteolysis Targeting Chimera"
+            }
+          ]
+        },
+        "keywordList": {
+          "keyword": [
+            "Cancer",
+            "Anti-cancer Agents",
+            "Proteolysis-targeting Chimeras (Protacs)",
+            "Target Protein Degradation (Tpd)"
+          ]
+        },
+        "chemicalList": {
+          "chemical": [
+            {
+              "name": "Antineoplastic Agents",
+              "registryNumber": "0"
+            },
+            {
+              "name": "Proteasome Endopeptidase Complex",
+              "registryNumber": "EC 3.4.25.1"
+            },
+            {
+              "name": "Proteolysis Targeting Chimera",
+              "registryNumber": "0"
+            }
+          ]
+        },
+        "subsetList": {
+          "subset": [
+            {
+              "code": "IM",
+              "name": "Index Medicus"
+            }
+          ]
+        },
+        "fullTextUrlList": {
+          "fullTextUrl": [
+            {
+              "availability": "Subscription required",
+              "availabilityCode": "S",
+              "documentStyle": "doi",
+              "site": "DOI",
+              "url": "https://doi.org/10.3390/molecules31010033"
+            },
+            {
+              "availability": "Open access",
+              "availabilityCode": "OA",
+              "documentStyle": "html",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC12786869"
+            },
+            {
+              "availability": "Open access",
+              "availabilityCode": "OA",
+              "documentStyle": "pdf",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC12786869?pdf=render"
+            }
+          ]
+        },
+        "isOpenAccess": "Y",
+        "inEPMC": "Y",
+        "inPMC": "Y",
+        "citedByCount": 7,
+        "hasReferences": "Y",
+        "hasTextMinedTerms": "Y",
+        "hasDbCrossReferences": "N",
+        "hasPDF": "Y",
+        "hasBook": "N",
+        "hasSuppl": "N",
+        "hasLabsLinks": "Y",
+        "hasData": "Y",
+        "license": "cc by",
+        "authMan": "N",
+        "epmcAuthMan": "N",
+        "nihAuthMan": "N",
+        "hasTMAccessionNumbers": "Y",
+        "tmAccessionTypeList": {
+          "accessionType": [
+            "nct"
+          ]
+        },
+        "dateOfCompletion": "2026-06-25",
+        "dateOfCreation": "2026-01-10",
+        "dateOfRevision": "2026-06-25",
+        "electronicPublicationDate": "2025-12-22",
+        "firstPublicationDate": "2025-12-22",
+        "firstIndexDate": "2026-01-10",
+        "fullTextReceivedDate": "2026-01-10",
+        "hasEvaluations": "N"
+      },
+      {
+        "id": "42717345",
+        "source": "MED",
+        "pmid": "42717345",
+        "pmcid": "PMC13556034",
+        "fullTextIdList": {
+          "fullTextId": [
+            "PMC13556034"
+          ]
+        },
+        "doi": "10.1186/s12943-026-02739-x",
+        "title": "Targeting E3 ubiquitin ligases: Mechanistic breakthroughs and novel clinical translation pathways for tumor radioimmunotherapy.",
+        "authorString": "Yang Q, Xing X, Wang Y, Wang X, Han Y, Ren J, Zhang Z, Tang J, Zhao J.",
+        "authorList": {
+          "author": [
+            {
+              "fullName": "Yang Q",
+              "lastName": "Yang",
+              "firstName": "Qian",
+              "initials": "Q",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Oncology, Shengjing Hospital of China Medical University, Shenyang, Liaoning, P. R. China."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Xing X",
+              "lastName": "Xing",
+              "firstName": "Xinruo",
+              "initials": "X",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Oncology, Shengjing Hospital of China Medical University, Shenyang, Liaoning, P. R. China."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Wang Y",
+              "lastName": "Wang",
+              "firstName": "Yichun",
+              "initials": "Y",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Oncology, Shengjing Hospital of China Medical University, Shenyang, Liaoning, P. R. China."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Wang X",
+              "lastName": "Wang",
+              "firstName": "Xiangyi",
+              "initials": "X",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Oncology, Shengjing Hospital of China Medical University, Shenyang, Liaoning, P. R. China."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Han Y",
+              "lastName": "Han",
+              "firstName": "Yutong",
+              "initials": "Y",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Oncology, Shengjing Hospital of China Medical University, Shenyang, Liaoning, P. R. China."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Ren J",
+              "lastName": "Ren",
+              "firstName": "Jiaxin",
+              "initials": "J",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Oncology, Shengjing Hospital of China Medical University, Shenyang, Liaoning, P. R. China."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Zhang Z",
+              "lastName": "Zhang",
+              "firstName": "Zhenyong",
+              "initials": "Z",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Oncology, Shengjing Hospital of China Medical University, Shenyang, Liaoning, P. R. China. zzyzz-doc@163.com."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Tang J",
+              "lastName": "Tang",
+              "firstName": "Jun",
+              "initials": "J",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Thoracic Surgery, Shengjing Hospital of China Medical University, Shenyang, Liaoning, P. R. China. tangj@sj-hospital.org."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Zhao J",
+              "lastName": "Zhao",
+              "firstName": "Jianzhu",
+              "initials": "J",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Oncology, Shengjing Hospital of China Medical University, Shenyang, Liaoning, P. R. China. jzzhao@cmu.edu.cn."
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "dataLinksTagsList": {
+          "dataLinkstag": [
+            "supporting_data"
+          ]
+        },
+        "journalInfo": {
+          "issue": "1",
+          "volume": "25",
+          "journalIssueId": 4225731,
+          "dateOfPublication": "2026 Jul",
+          "monthOfPublication": 7,
+          "yearOfPublication": 2026,
+          "journal": {
+            "medlineAbbreviation": "Mol Cancer",
+            "title": "Molecular cancer",
+            "essn": "1476-4598",
+            "issn": "1476-4598",
+            "nlmid": "101147698",
+            "isoabbreviation": "Mol Cancer"
+          },
+          "printPublicationDate": "2026-07-01"
+        },
+        "pubYear": "2026",
+        "pageInfo": "212",
+        "abstractText": "The combination of radiation therapy and immunotherapy has become a cornerstone of modern clinical cancer treatment. However, the inherent radiation resistance of tumors and complex immune evasion mechanisms remain major bottlenecks limiting their long-term effects and sustained efficacy. E3 ubiquitin ligases critically influence tumor sensitivity to radioimmunotherapy by controlling protein stability across DNA repair, immune signaling, and stress-response pathways. This review systematically dissects the multidimensional molecular network through which E3 ubiquitin ligases regulate radiosensitivity and immunoresponsiveness. At the intracellular level, we provide an in-depth analysis of how E3 ubiquitin ligases determine the fate of radiation-induced damage repair by precisely regulating the kinetics of the DNA damage response (DDR), cell cycle checkpoints, and apoptosis thresholds. At the extracellular level, this study focuses on the key roles of E3 ubiquitin ligases in reshaping the immune microenvironment, including the maintenance of spatiotemporal stability of immune checkpoints, the fidelity of antigen processing and presentation, and the epigenetic regulation of microenvironmental dynamic plasticity. Recent studies indicate that E3 ubiquitin ligases link radiation-induced DDR signaling to innate and adaptive immune activation, particularly through the induction of immunogenic cell death (ICD) and the calibration of innate immune sensing pathways like cGAS-STING. Finally, we provide a comprehensive synthesis of cutting-edge translational strategies targeting E3 ubiquitin ligases-ranging from canonical inhibitors to transformative proteolysis-targeting chimeras (PROTACs) and molecular glue degraders (MGDs)-offering novel paradigms for overcoming therapeutic resistance and refining personalized radioimmunotherapy.",
+        "affiliation": "Department of Oncology, Shengjing Hospital of China Medical University, Shenyang, Liaoning, P. R. China.",
+        "publicationStatus": "epublish",
+        "language": "eng",
+        "pubModel": "Electronic",
+        "pubTypeList": {
+          "pubType": [
+            "Research Support, Non-U.S. Gov't",
+            "review-article",
+            "Review",
+            "Journal Article"
+          ]
+        },
+        "grantsList": {
+          "grant": [
+            {
+              "agency": "General Project of Natural Science Foundation of Liaoning Provincial Department of Science and Technology",
+              "grantId": "No.2022-MS-09",
+              "orderIn": 0
+            },
+            {
+              "agency": "General Project of Natural Science Foundation of Xizang Provincial Department of Science and Technology",
+              "grantId": "No.XZ2021R-ZY46(Z)",
+              "orderIn": 0
+            },
+            {
+              "agency": "General Project of the Natural Science Foundation of Liaoning Provincial Department of Science and Technology",
+              "grantId": "No. 2025-MS- 233",
+              "orderIn": 0
+            }
+          ]
+        },
+        "meshHeadingList": {
+          "meshHeading": [
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Animals"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Humans"
+            },
+            {
+              "majorTopic_YN": "Y",
+              "descriptorName": "Neoplasms",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "IM",
+                    "qualifierName": "immunology"
+                  },
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "ME",
+                    "qualifierName": "metabolism"
+                  },
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "RT",
+                    "qualifierName": "radiotherapy"
+                  },
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "TH",
+                    "qualifierName": "therapy"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "Y",
+              "descriptorName": "Ubiquitin-Protein Ligases",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "AI",
+                    "qualifierName": "antagonists & inhibitors"
+                  },
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "ME",
+                    "qualifierName": "metabolism"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "Y",
+              "descriptorName": "Radioimmunotherapy",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "MT",
+                    "qualifierName": "methods"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Signal Transduction"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "DNA Repair"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Molecular Targeted Therapy"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Tumor Microenvironment"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Translational Research, Biomedical"
+            }
+          ]
+        },
+        "keywordList": {
+          "keyword": [
+            "Ubiquitination",
+            "Clinical application",
+            "Immunotherapy",
+            "Regulatory mechanism",
+            "Radiotherapy",
+            "Radioimmunotherapy",
+            "E3 Ubiquitin Ligases"
+          ]
+        },
+        "chemicalList": {
+          "chemical": [
+            {
+              "name": "Ubiquitin-Protein Ligases",
+              "registryNumber": "EC 2.3.2.27"
+            }
+          ]
+        },
+        "subsetList": {
+          "subset": [
+            {
+              "code": "IM",
+              "name": "Index Medicus"
+            }
+          ]
+        },
+        "fullTextUrlList": {
+          "fullTextUrl": [
+            {
+              "availability": "Subscription required",
+              "availabilityCode": "S",
+              "documentStyle": "doi",
+              "site": "DOI",
+              "url": "https://doi.org/10.1186/s12943-026-02739-x"
+            },
+            {
+              "availability": "Open access",
+              "availabilityCode": "OA",
+              "documentStyle": "html",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC13556034"
+            },
+            {
+              "availability": "Open access",
+              "availabilityCode": "OA",
+              "documentStyle": "pdf",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC13556034?pdf=render"
+            }
+          ]
+        },
+        "isOpenAccess": "Y",
+        "inEPMC": "Y",
+        "inPMC": "Y",
+        "citedByCount": 0,
+        "hasReferences": "Y",
+        "hasTextMinedTerms": "Y",
+        "hasDbCrossReferences": "N",
+        "hasPDF": "Y",
+        "hasBook": "N",
+        "hasSuppl": "N",
+        "hasLabsLinks": "N",
+        "hasData": "Y",
+        "license": "cc by",
+        "authMan": "N",
+        "epmcAuthMan": "N",
+        "nihAuthMan": "N",
+        "hasTMAccessionNumbers": "Y",
+        "tmAccessionTypeList": {
+          "accessionType": [
+            "nct",
+            "doi"
+          ]
+        },
+        "dateOfCompletion": "2026-09-10",
+        "dateOfCreation": "2026-09-10",
+        "dateOfRevision": "2026-11-09",
+        "electronicPublicationDate": "2026-07-22",
+        "firstPublicationDate": "2026-07-22",
+        "firstIndexDate": "2026-09-10",
+        "fullTextReceivedDate": "2026-09-13",
+        "hasEvaluations": "N"
+      }
+    ]
+  }
+}

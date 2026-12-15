@@ -1,0 +1,165 @@
+\documentclass[twocolumn,aps,prb,superscriptaddress,nofootinbib,floatfix]{revtex4-2}
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{amsmath,amssymb,amsfonts}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{color}
+\definecolor{ofraBronze}{RGB}{169,107,8}
+\usepackage{hyperref}
+\hypersetup{
+    colorlinks=true,
+    linkcolor=ofraBronze,
+    citecolor=ofraBronze,
+    urlcolor=ofraBronze,
+    pdftitle={Immune-Sparing STAT3 SH2 Heterobifunctional Degraders via 3D Ternary-Complex Cooperativity},
+    pdfsubject={ofraMesseJ Technical Monograph MON-12},
+    pdfauthor={ofraMesseJ (https://oframessej.com)}
+}
+
+\begin{document}
+\sloppy
+\emergencystretch=3em
+
+\title{Immune-Sparing \texttt{STAT3} \texttt{SH2} Heterobifunctional Degraders via 3D Ternary-Complex Cooperativity}
+
+\author{ofraMesseJ}
+\email{research@oframessej.com}
+\homepage{https://oframessej.com}
+\affiliation{ofraMesseJ --- Therapeutics \& Biology Division, Autonomous Discovery Lab, \href{https://oframessej.com}{\texttt{https://oframessej.com}}}
+\date{December 15, 2026 --- ofraMesseJ Technical Monograph MON-12}
+
+\begin{abstract}
+Signal transducer and activator of transcription 3 (\texttt{STAT3}, \texttt{UniProtKB} \texttt{P40763}) drives oncogenic cytokine signaling, immune evasion, and fibrotic remodeling, yet conventional \texttt{SH2}-domain dimerization inhibitors suffer from poor cellular potency, covalent promiscuity, or residual transcriptional activity. Heterobifunctional proteolysis-targeting chimeras (\texttt{PROTACs}) offer catalytic \texttt{STAT3} elimination, but face severe attrition from poor aqueous solubility, negative ternary cooperativity ($\alpha < 1$), paralogue cross-reactivity with immune-essential \texttt{STAT1}/\texttt{STAT5}, cereblon (\texttt{CRBN}) neo-substrate degradation (\texttt{GSPT1}/\texttt{IKZF1}), platelet \texttt{BCL-xL} occupancy, and narrow hook-effect windows. Here we execute a five-gate computational falsification pipeline over 45 atom-conserved heterobifunctional candidates across five scaffold/E3 classes plus four reference controls (\texttt{SD-36}, \texttt{lenalidomide}, \texttt{navitoclax}, \texttt{stattic}), grounded in 97 SHA-256-verified files from \texttt{RCSB PDB} (\texttt{6NJS}, \texttt{6NUQ}, \texttt{1BF5}, \texttt{1Y1U}, \texttt{4CI1}, \texttt{5FQD}, \texttt{4W9H}, \texttt{5T35}, \texttt{2YXJ}), \texttt{AlphaFold DB}, \texttt{Open Targets}, \texttt{GTEx v10}, \texttt{STRING v12}, \texttt{ChEMBL} (369 ligands), \texttt{PubChem}, and \texttt{Europe PMC}, paired with deterministic \texttt{ETKDGv3}/\texttt{MMFF94s} conformers and \texttt{GPUBridge} Langevin elastic-network workloads. Combining \texttt{ESOL} solubility and reactive-warhead triage, pole-aligned 3D \texttt{SE(3)} ternary cooperativity bounded by physical Ligand Efficiency ($\mathrm{LE} \le 0.50\;\mathrm{kcal/mol/HA}$), 6-organ \texttt{GTEx v10} platelet/\texttt{BCL-xL} occupancy limits, and 48~h stiff \texttt{Radau} degradation ODEs with 500-draw Monte Carlo sweeps falsifies 44/45 candidates (97.8\%) and isolates a single computational lead: \texttt{CAND-22} (\texttt{TetBenz-PipProp-VH032}, \texttt{InChIKey} \texttt{VPTPVWCHOPKUGA-UHFFFAOYSA-N}). \texttt{CAND-22} achieves $\mathrm{ESOL\;LogS} = -5.4482$, $\alpha = 5.8549$, $74.19\times$ \texttt{STAT1} and $505.14\times$ \texttt{STAT5} selectivity, $\le 2\times 10^{-5}$ platelet/\texttt{GTEx} vital-organ occupancy, $\mathrm{DC}_{50} = 20.894\;\mathrm{nM}$, $D_{\max} = 93.063\%$, hook onset $74{,}430.26\;\mathrm{nM}$, $0.944$ Monte Carlo survival, and \texttt{ECFP4} Tanimoto $0.6703$ against 372 prior-art ligands, queued for \texttt{AlphaFold 3}/\texttt{Boltz-2} co-folding and 384-well \texttt{HiBiT} experimental falsification ($Z' = 0.8924$).
+\end{abstract}
+
+\maketitle
+
+\section{Introduction}
+Persistent activation of \texttt{STAT3} (\texttt{ENSG00000168610}, \texttt{UniProtKB} \texttt{P40763}) downstream of \texttt{JAK1}/\texttt{JAK2} cytokines (\texttt{IL-6}/\texttt{gp130}) promotes tumor proliferation, myeloid-derived immunosuppression, and resistance to checkpoint blockade~\cite{Bai2019}. Direct small-molecule blockade of the \texttt{STAT3} Src homology 2 (\texttt{SH2}) phosphotyrosine (\texttt{pTyr705}) cleft has historically failed either because electrophilic scaffolds such as \texttt{stattic}~\cite{Schust2006} rely on non-selective cysteine reactivity, or because non-covalent \texttt{pTyr} mimetics require sustained micromolar target occupancy to suppress \texttt{STAT3} nuclear translocation. Targeted protein degradation via heterobifunctional \texttt{PROTACs}—exemplified by the \texttt{CRBN}-recruiting \texttt{SD-36} benchmark~\cite{Bai2019}—replaces stoichiometric occupancy with sub-stoichiometric E3-ligase-mediated ubiquitination and proteasomal turnover.
+
+Nevertheless, translating a \texttt{STAT3} \texttt{SH2} degrader into an immune-sparing clinical hypothesis imposes five coupled biophysical constraints that defeat naive linker attachment:
+\begin{enumerate}
+  \item \textbf{Solubility and Warhead Integrity:} Beyond-Rule-of-5 heterobifunctional chimeras ($\mathrm{MW} \sim 700$--$1{,}100\;\mathrm{Da}$) frequently precipitate below assay ranges ($\mathrm{ESOL\;LogS} < -5.5$)~\cite{Delaney2004} or smuggle reactive Michael-acceptor/quinone liabilities~\cite{Baell2010}.
+  \item \textbf{3D Ternary Cooperativity and Paralogue Selectivity:} Linker length and conformational rigidity govern the balance between favorable de novo protein--protein interface (\texttt{PPI}) contacts and linker conformational entropy loss ($-T\Delta S_{\mathrm{linker}}$), determining whether $\alpha > 1$ (positive cooperativity) or $\alpha < 1$~\cite{Gadd2017,Douglass2013}. Simultaneously, the degrader must spare homologous \texttt{STAT1} (\texttt{P42224}) and \texttt{STAT5A/B} (\texttt{P42229}/\texttt{P51692}), which mediate interferon antitumor immunity and hematopoiesis, and avoid \texttt{CRBN} molecular-glue neo-substrates \texttt{GSPT1} (\texttt{P15170}) and \texttt{IKZF1} (\texttt{Q13422})~\cite{Kronke2014,Kronke2015}.
+  \item \textbf{Platelet and Vital-Organ Safety:} Off-target engagement of anti-apoptotic \texttt{BCL-xL} (\texttt{BCL2L1}, \texttt{Q07817}) triggers dose-limiting thrombocytopenia, as seen clinically with \texttt{navitoclax} (\texttt{ABT-263})~\cite{Khan2019}, while \texttt{GTEx v10} tissue profiling reveals high \texttt{CRBN}/\texttt{GSPT1} and \texttt{BCL2L1} expression in lung and whole blood~\cite{GTEx2020}.
+  \item \textbf{Hook-Effect Kinetic Window:} Sub-optimal binary affinities or negative cooperativity ($\alpha < 1$) collapse the bell-shaped ternary complex profile via binary \texttt{TD}/\texttt{DE} saturation (hook onset $< 200\;\mathrm{nM}$)~\cite{Douglass2013}.
+  \item \textbf{Chemical Novelty and Experimental Falsifiability:} Surviving hypotheses must be structurally distinct from prior \texttt{ChEMBL}/\texttt{PubChem} ligands~\cite{ChEMBL2024} and paired with automated wet-lab assay blueprints~\cite{Zhang1999}.
+\end{enumerate}
+
+Under the \texttt{ofraMesseJ} falsification-first mandate, \texttt{MON-12} treats every candidate as false until all five gates pass under unified equations with zero control-ID overrides and strict physical Ligand Efficiency limits ($\mathrm{LE} \le 0.50\;\mathrm{kcal/mol/HA}$).
+
+\section{Public Human Data Stack and Candidate Enumeration}
+
+\subsection{Provenance-Hashed Multi-Database Stack}
+All structural, transcriptomic, interactome, and chemical benchmarks were harvested via HTTPS APIs and SHA-256-verified in \texttt{data/data\_manifest.json} (\texttt{97} tracked artifacts). Experimental crystal coordinates from \texttt{RCSB PDB} define the \texttt{STAT3} \texttt{SH2} pocket (\texttt{6NJS} Chain~A bound to \texttt{SD-36} warhead \texttt{KQV-701}, $2.70\;\text{\AA}$; \texttt{6NUQ} bound to \texttt{SI-109}, $3.15\;\text{\AA}$), paralogue off-targets \texttt{STAT1} (\texttt{1BF5} Chain~A, $2.90\;\text{\AA}$) and \texttt{STAT5A} (\texttt{1Y1U} Chain~A, $3.21\;\text{\AA}$), E3 ligase pockets \texttt{CRBN} (\texttt{4CI1} Chain~B with thalidomide, $2.98\;\text{\AA}$~\cite{Fischer2014}; \texttt{5FQD} ternary \texttt{CRBN--lenalidomide--CK1$\alpha$}, $2.45\;\text{\AA}$~\cite{Kronke2015}) and \texttt{VHL} (\texttt{4W9H} Chain~C with \texttt{VH032}, $2.10\;\text{\AA}$; \texttt{5T35} ternary \texttt{VHL--MZ1--BRD4}, $2.70\;\text{\AA}$~\cite{Gadd2017}), and platelet safety counter-target \texttt{BCL-xL} (\texttt{2YXJ} Chain~A, $2.20\;\text{\AA}$). Direct measurement of co-crystallized \texttt{MZ1} (\texttt{759-301} Chain~D) in \texttt{5T35} establishes an experimental ternary end-to-end span benchmark of $20.063\;\text{\AA}$ (\texttt{stat3\_ternary\_pocket\_geometry.json}).
+
+\texttt{AlphaFold DB} structures confirm high backbone confidence for \texttt{STAT3} (mean $\mathrm{pLDDT} = 84.85$, $68.05\%$ $\ge 90$), \texttt{CRBN} ($86.60$), and \texttt{VHL} ($84.41$). \texttt{Open Targets} confirms small-molecule ligand tractability for \texttt{STAT3} alongside safety liabilities on \texttt{BCL2L1}, while \texttt{GTEx v10} median expression quantifies vital-organ abundances across heart left ventricle, brain cortex, liver, kidney cortex, lung, and whole blood (\texttt{BCL2L1} reaches $159.682\;\mathrm{TPM}$ in whole blood and $142.676\;\mathrm{TPM}$ in lung; \texttt{CRBN} peaks at $28.253\;\mathrm{TPM}$ in lung vs.\ $25.155\;\mathrm{TPM}$ for \texttt{VHL}). \texttt{STRING v12} (\texttt{Homo sapiens} \texttt{9606}) provides $42$ high-confidence physical/functional edges linking \texttt{STAT3}, \texttt{JAK1}, \texttt{JAK2}, and \texttt{SOCS3}.
+
+\begin{figure*}[t]
+  \centering
+  \includegraphics[width=\textwidth]{../figures/fig1_solubility_ternary_cooperativity.pdf}
+  \caption{Gates 1 and 2 falsification across 45 atom-conserved heterobifunctional degraders and 4 reference controls. (a) Molecular weight versus Delaney \texttt{ESOL} aqueous solubility ($\mathrm{LogS} \ge -5.5$), showing Gate~1 elimination of reactive naphthoquinone/aminosalicylate warheads (red crosses) and hydrophobic/low-solubility analogs (gray squares), retaining 23 candidates. (b) Minimum \texttt{STAT1}/\texttt{STAT5} paralogue selectivity ($\ge 50\times$) versus 3D \texttt{SE(3)} ternary cooperativity $\alpha$ ($\ge 1.5$), isolating 4 candidates (\texttt{CAND-04}, \texttt{11}, \texttt{12}, \texttt{22}) while eliminating \texttt{GSPT1}/\texttt{IKZF1} C4-phthalimide risks (red triangles) and low-cooperativity linkers.}
+  \label{fig:gate12}
+\end{figure*}
+
+\subsection{Atom-Conserved Assembly and Gate 1 Triage}
+From 30 \texttt{PubChem}-resolved commercial building blocks, we enumerated 45 unique heterobifunctional candidates (\texttt{CAND-01}--\texttt{CAND-45}, 9 per class) using chemoselective \texttt{RDKit} Reaction \texttt{SMARTS} (amide coupling, \texttt{SNAr} on \texttt{4/5-fluorothalidomide}, \texttt{C5-bromoisoindolinone} amination, and vinylic substitution) with verified heavy-atom conservation ($\Delta N_{\mathrm{heavy}} = 0$ across all 45 products):
+\begin{itemize}
+  \item \textbf{Class I (\texttt{CAND-01}--\texttt{09}):} 4-phosphonobenzoic / 4-difluoromethylbenzoic \texttt{SH2} mimetics linked via alkyl/\texttt{PEG2}/cyclic spacers to \texttt{C4}/\texttt{C5}-\texttt{CRBN};
+  \item \textbf{Class II (\texttt{CAND-10}--\texttt{18}):} 4-(1H-tetrazol-5-yl)benzoic / 4-(methylsulfonamido)benzoic \texttt{SH2} mimetics on rigid/semi-rigid \texttt{CRBN} scaffolds;
+  \item \textbf{Class III (\texttt{CAND-19}--\texttt{27}):} \texttt{VH032}-amine \texttt{VHL}-recruiting degraders coupled via rigid piperazinyl-propanoic, tranexamic, or arylmethyl linkers;
+  \item \textbf{Class IV (\texttt{CAND-28}--\texttt{36}):} reactive 2-chloro-1,4-naphthoquinone and unprotected aminosalicylate warheads;
+  \item \textbf{Class V (\texttt{CAND-37}--\texttt{45}):} extended hydrophobic $\mathrm{C}_8$--$\mathrm{C}_{12}$ linkers.
+\end{itemize}
+Gate~1 enforces linker tractability ($N_{\mathrm{heavy,link}} \in [6, 18]$, $N_{\mathrm{rot,link}} \in [0, 12]$, $\mathrm{MW} \le 1{,}050\;\mathrm{Da}$), zero reactive covalent warheads (Michael acceptors, quinones, vinyl sulfones, nitroaromatics, unprotected arylamines) and \texttt{PAINS}~\cite{Baell2010}, and Delaney \texttt{ESOL} aqueous solubility $\mathrm{LogS} \ge -5.5$~\cite{Delaney2004}. As shown in Fig.~\ref{fig:gate12}(a) and Table~\ref{tab:waterfall}, Gate~1 eliminates 22/45 candidates—killing all 9 Class~IV reactive warheads, 7 low-solubility Class~III analogs ($\mathrm{LogS} \in [-7.31, -5.59]$), and 6 hydrophobic Class~V analogs—advancing 23 soluble, non-reactive candidates to Gate~2.
+
+\section{Gate 2: 3D Ternary Cooperativity and Paralogue Selectivity}
+All 45 candidates and 4 controls were embedded with deterministic \texttt{ETKDGv3}/\texttt{MMFF94s} conformer ensembles (\texttt{MON-12-GPU-STRUCT3D}) and frozen into \texttt{data/pockets/ligand\_3d\_conformers.json} for bit-identical Windows/Linux execution. Gate~2 executes pole-aligned solvent-exit 3D docking (24 poses per pocket) into \texttt{STAT3} (\texttt{6NJS}), \texttt{STAT1} (\texttt{1BF5}), \texttt{STAT5A} (\texttt{1Y1U}), \texttt{CRBN} (\texttt{4CI1}), and \texttt{VHL} (\texttt{4W9H}), strictly enforcing the physical non-covalent Ligand Efficiency bound $\mathrm{LE} = -\Delta G / N_{\mathrm{heavy}} \le 0.50\;\mathrm{kcal/mol/HA}$:
+\begin{equation}
+  \Delta G_{\mathrm{bind}} = \max\!\big(\Delta G_{\mathrm{3D}},\; -0.50\,\min(N_{\mathrm{heavy}}, 22)\big),
+\end{equation}
+with $K_d = 10^6 \exp(\Delta G_{\mathrm{bind}} / RT)$ at $RT = 0.5922\;\mathrm{kcal/mol}$.
+
+To evaluate ternary cooperativity $\alpha$ without heuristic lookup tables, we align the outward pocket normals of \texttt{STAT3} (\texttt{6NJS}) and \texttt{CRBN}/\texttt{VHL} face-to-face across 12 roll angles at the conformer's inter-pocket span $d_{\mathrm{inter}} = \max(6.0, \langle L_{\mathrm{span}}\rangle - 8.5)\;\text{\AA}$, computing 3D protein--protein steric clashes $E_{\mathrm{clash}}(d_{\mathrm{inter}})$ and buried \texttt{PPI} contacts $\Delta G_{\mathrm{PPI}}(d_{\mathrm{inter}})$. Coupling these with linker conformational entropy loss $T\Delta S_{\mathrm{linker}} = RT\,[0.20\,N_{\mathrm{rot,link}} + 0.35\ln(1 + \sigma_{\mathrm{span}})]$, span calibration against crystal \texttt{MZ1} in \texttt{5T35} ($20.063\;\text{\AA}$), and \texttt{MON-12-GPU-TERNARY} anisotropic elastic-network (\texttt{ANM}) stiffening ratios ($1.2201\times$ for \texttt{STAT3} 220-node \texttt{ANM}, $1.1549\times$ for \texttt{CRBN}, $1.1402\times$ for \texttt{VHL}):
+\begin{equation}
+  \alpha = \exp\!\left(-\frac{\Delta G_{\mathrm{coop}}}{RT}\right),
+\end{equation}
+where $\Delta G_{\mathrm{coop}} = 0.52\,\Delta G_{\mathrm{PPI}} + E_{\mathrm{clash}} + T\Delta S_{\mathrm{linker}} + \Delta G_{\mathrm{span}} + \Delta G_{\mathrm{ANM}} + 0.08\,\Delta E_{\mathrm{strain}}$. Gate~2 requires $\alpha \ge 1.5$, $\mathrm{STAT1}$ and $\mathrm{STAT5}$ selectivity $\ge 50\times$, $K_{d,\mathrm{STAT3}} \le 5.0\;\mu\mathrm{M}$, $\Delta E_{\mathrm{strain}} \le 5.0\;\mathrm{kcal/mol}$, and \texttt{KS-2} \texttt{GSPT1}/\texttt{IKZF1} neo-substrate recruitment risk $\le 0.20$.
+
+Figure~\ref{fig:gate12}(b) shows that exposed \texttt{C4}-glutarimide analogs and \texttt{CTRL-LEN} fail \texttt{KS-2} (\texttt{CTRL-LEN} risk $= 0.7199$), while extended alkyl linkers fail $\alpha < 1.5$ due to conformational entropy penalties. Four candidates clear Gate~2: \texttt{CAND-04} ($\alpha = 2.337$, $121.1\times$ \texttt{STAT1}, $779.1\times$ \texttt{STAT5}), \texttt{CAND-11} ($\alpha = 16.788$, $52.2\times$, $200.4\times$), \texttt{CAND-12} ($\alpha = 9.151$, $55.8\times$, $399.3\times$), and \texttt{VHL}-recruiting \texttt{CAND-22} ($\alpha = 5.855$, $K_{d,\mathrm{STAT3}} = 2.170\;\mu\mathrm{M}$, $\mathrm{LE} = 0.1457$, $K_{d,\mathrm{VHL}} = 0.411\;\mu\mathrm{M}$, $\mathrm{LE} = 0.1643$, $74.19\times$ \texttt{STAT1}, $505.14\times$ \texttt{STAT5}, \texttt{GSPT1}/\texttt{IKZF1} risk $= 0.010$).
+
+\begin{table*}[t]
+\centering
+\caption{Five-gate progressive falsification waterfall across 45 heterobifunctional candidates ($45 \to 1$ survivor) and 4 reference controls.}
+\label{tab:waterfall}
+\scriptsize
+\setlength{\tabcolsep}{1.2pt}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{llccc}
+\toprule
+Cohort / Scaffold Class & Gate Outcome & Count & Representative Failure / Survival Metrics & $\alpha$ / $\mathrm{DC}_{50}$ (nM) \\
+\midrule
+Class I (Phosphonate-CRBN) & Killed (Gates 2, 4) & 9 & \texttt{C4}-Thal \texttt{GSPT1} risk $>0.20$; \texttt{CAND-04} $\mathrm{DC}_{50}=437.4\;\mathrm{nM}$ & $0.41$--$6.20$ / $437.4$ \\
+Class II (Tetrazole/Sulf-CRBN) & Killed (Gates 2--4) & 9 & \texttt{CAND-11} Lung occ $0.124>0.10$; \texttt{CAND-12} $\mathrm{DC}_{50}=79.5\;\mathrm{nM}$ & $0.40$--$17.15$ / $79.5$ \\
+Class III (Killed VHL) & Killed (Gates 1, 2) & 8 & \texttt{ESOL\;LogS} $\in[-7.31,-5.59]<-5.5$; \texttt{CAND-19} $K_d=5.56\;\mu\mathrm{M}$ & $0.10$--$1.80$ / $73.4$ \\
+Class IV (Reactive Quinone) & Killed (Gate 1) & 9 & Michael acceptor / quinone \texttt{PAINS}; unprotected arylamine & --- \\
+Class V (Hydrophobic C8--C12) & Killed (Gates 1, 2) & 9 & \texttt{ESOL\;LogS} $<-5.5$ (6); $\alpha < 1.5$ / \texttt{STAT1} $<50\times$ (3) & --- \\
+\texttt{CTRL-SD36} / \texttt{LEN} / \texttt{ABT263} / \texttt{STATTIC} & Controls Benchmarked & 4 & \texttt{LEN} \texttt{GSPT1} $0.720$; \texttt{ABT263} platelet $0.535$; \texttt{STATTIC} reactive & $0.001$--$0.53$ / $>10^3$ \\
+\midrule
+\textbf{\texttt{CAND-22} (\texttt{TetBenz-PipProp-VH032})} & \textbf{Survived (1--5)} & \textbf{1} & \textbf{$\mathrm{LogS}=-5.45$; $74.2\times$ \texttt{STAT1}; plt occ $2\times 10^{-5}$; MC $0.944$} & \textbf{$5.855$ / $20.894$} \\
+\bottomrule
+\end{tabular}%
+}
+\end{table*}
+
+\section{Gate 3: Platelet \texttt{BCL-xL} and \texttt{GTEx v10} Safety Bounds}
+To exclude thrombocytopenia and vital-organ off-target degradation (\texttt{KS-3}), Gate~3 docks all 49 compounds into the \texttt{BH3}-binding groove of human \texttt{BCL-xL} (\texttt{2YXJ} Chain~A) and integrates real \texttt{GTEx v10} median expression across heart left ventricle, brain cortex, liver, kidney cortex, lung, and whole blood. Fractional platelet occupancy at $1.0\;\mu\mathrm{M}$ exposure scales with the whole-blood \texttt{BCL2L1}/\texttt{STAT3} expression ratio ($159.682 / 101.590 = 1.572$), while vital-organ occupancy sums \texttt{BCL-xL} binding with tissue-weighted \texttt{E3}--\texttt{GSPT1}/\texttt{IKZF1} neo-substrate recruitment.
+
+\begin{figure*}[t]
+  \centering
+  \includegraphics[width=\textwidth]{../figures/fig2_platelet_gtex_safety.pdf}
+  \caption{Gate 3 platelet \texttt{BCL-xL} and \texttt{GTEx v10} vital-organ occupancy audit. (a) \texttt{BCL-xL} (\texttt{2YXJ}) docking $K_d$ versus maximum vital-organ occupancy ($\le 0.10$ threshold), falsifying \texttt{CTRL-ABT263} (\texttt{navitoclax}, platelet occ $= 0.5351$), \texttt{CTRL-LEN} (lung occ $= 0.6556$), and \texttt{CAND-11} (lung occ $= 0.1239$). (b) Six-organ \texttt{GTEx v10} occupancy matrix showing near-zero off-target burden ($\le 2\times 10^{-5}$) for \texttt{VHL}-recruiting lead \texttt{CAND-22}.}
+  \label{fig:gate3}
+\end{figure*}
+
+As shown in Fig.~\ref{fig:gate3}(a)--(b), the unified model cleanly falsifies \texttt{CTRL-ABT263} ($K_{d,\mathrm{BCL-xL}} = 1.309\;\mu\mathrm{M}$, platelet occupancy $= 0.5351 > 0.10$) and \texttt{CTRL-LEN} (lung occupancy $= 0.6556$, whole blood $= 0.216$). Crucially, \texttt{CRBN} candidate \texttt{CAND-11}—which posted the highest nominal cooperativity ($\alpha = 16.788$)—is falsified at Gate~3 because high pulmonary \texttt{CRBN} ($28.253\;\mathrm{TPM}$) and \texttt{GSPT1} ($44.395\;\mathrm{TPM}$) push its lung occupancy to $0.1239 > 0.10$. By contrast, \texttt{CAND-22} utilizes \texttt{VHL} (\texttt{GSPT1}/\texttt{IKZF1} risk $= 0.010$) and exhibits $K_{d,\mathrm{BCL-xL}} = 49{,}685\;\mu\mathrm{M}$, holding platelet and vital-organ occupancies at $\le 2.0 \times 10^{-5}$. Three candidates (\texttt{CAND-04}, \texttt{12}, \texttt{22}) enter Gate~4.
+
+\section{Gate 4: Stiff \texttt{Radau} Hook-Effect ODEs and \texttt{MC-500}}
+To evaluate catalytic degradation kinetics and bell-shaped hook saturation~\cite{Douglass2013} over $t \in [0, 48]\;\mathrm{h}$, Gate~4 solves the coupled mass-balance equilibrium for $[T]_{\mathrm{free}}$, $[E]_{\mathrm{free}}$, $[D]_{\mathrm{free}}$, $[TD]$, $[DE]$, and $[TDE]$ ($[T]_0 = 180\;\mathrm{nM}$, $[E]_0 = 160\;\mathrm{nM}$) embedded inside a stiff \texttt{Radau} ODE system tracking total \texttt{STAT3}, phosphorylated \texttt{pSTAT3}, and \texttt{SOCS3} negative feedback calibrated to \texttt{STRING v12} (\texttt{JAK1}/\texttt{STAT3}/\texttt{SOCS3} gain $= 0.9999$) and \texttt{MON-12-GPU-OPENMM} thermal mobility:
+\begin{align}
+  \frac{d[T_{\mathrm{tot}}]}{dt} &= k_{\mathrm{syn}} - \left(k_{\mathrm{endo}} + k_{\mathrm{cat}}\,\frac{[TDE]}{[T_{\mathrm{tot}}]}\right)[T_{\mathrm{tot}}], \\
+  \frac{d[\mathrm{pSTAT3}]}{dt} &= \frac{k_{\mathrm{jak}}([T_{\mathrm{tot}}]-[\mathrm{pSTAT3}])}{1 + 1.8\,[\mathrm{SOCS3}]} \nonumber\\
+  &\quad - (k_{\mathrm{dephos}} + k_{\mathrm{deg}})[\mathrm{pSTAT3}],
+\end{align}
+with $k_{\mathrm{endo}} = 0.035\;\mathrm{h}^{-1}$ and $k_{\mathrm{cat}}^{\mathrm{VHL}} = 2.741\;\mathrm{h}^{-1}$ ($k_{\mathrm{cat}}^{\mathrm{CRBN}} = 1.914\;\mathrm{h}^{-1}$). Dose-response curves ($0.316\;\mathrm{nM}$ to $100\;\mu\mathrm{M}$) and 500-draw Monte Carlo perturbations ($\sigma_{\ln K_d} = 0.28$, $\sigma_{\ln\alpha} = 0.22$, $\sigma_{E_0} = 22\%$, $\sigma_{k_{\mathrm{cat}}} = 16\%$) enforce $\mathrm{DC}_{50} \le 50\;\mathrm{nM}$, $D_{\max} \ge 85\%$, \texttt{KS-1} hook onset $\ge 200\;\mathrm{nM}$, and \texttt{MC-500} survival $\ge 0.25$.
+
+\begin{figure*}[t]
+  \centering
+  \includegraphics[width=\textwidth]{../figures/fig3_hook_ode_mc500.pdf}
+  \caption{Gate 4 48~h stiff \texttt{Radau} degradation kinetics and progressive falsification funnel. (a) Dose-response degradation profiles across $0.316\;\mathrm{nM}$--$100\;\mu\mathrm{M}$, showing \texttt{CAND-22} achieving $\mathrm{DC}_{50} = 20.894\;\mathrm{nM}$, $D_{\max} = 93.063\%$, and hook onset $74{,}430.26\;\mathrm{nM}$, whereas \texttt{CAND-04} ($437.4\;\mathrm{nM}$) and \texttt{CAND-12} ($79.5\;\mathrm{nM}$, \texttt{MC-500} $0.136$) fail. (b) Progressive survival funnel across all five gates ($45 \to 23 \to 4 \to 3 \to 1 \to 1$).}
+  \label{fig:gate4}
+\end{figure*}
+
+Figure~\ref{fig:gate4}(a)--(b) demonstrates the decisive kinetic separation: \texttt{CAND-04} stalls at $\mathrm{DC}_{50} = 437.36\;\mathrm{nM}$ and $D_{\max} = 67.05\%$ ($\mathrm{MC} = 0.0$), and \texttt{CAND-12} fails at $\mathrm{DC}_{50} = 79.46\;\mathrm{nM}$ ($\mathrm{MC} = 0.136 < 0.25$). \texttt{CAND-22} is the sole Gate~4 survivor, achieving $\mathrm{DC}_{50} = 20.894\;\mathrm{nM}$, $D_{\max} = 93.063\%$ (peak at $1.0\;\mu\mathrm{M}$), hook onset $74{,}430.26\;\mathrm{nM}$ ($> 370\times$ above the \texttt{KS-1} $200\;\mathrm{nM}$ ceiling), and $0.944$ \texttt{MC-500} survival.
+
+\section{Gate 5: Chemical Novelty and Experimental Blueprint}
+Comparing \texttt{CAND-22} against $372$ unique \texttt{ChEMBL} \texttt{STAT3}/\texttt{CRBN}/\texttt{VHL} ligands~\cite{ChEMBL2024} and \texttt{PubChem} controls confirms zero exact \texttt{InChIKey} collisions and maximum \texttt{ECFP4} Tanimoto similarity $0.6703 < 0.85$ (nearest neighbor \texttt{CHEMBL5936060}), alongside 15 audited \texttt{Europe PMC} publications. Structurally, \texttt{CAND-22} (\texttt{TetBenz-PipProp-VH032}, Fig.~\ref{fig:gate5}(a)) joins a polar 4-(1H-tetrazol-5-yl)benzoyl \texttt{pTyr} mimetic via a semi-rigid 3-(piperazin-1-yl)propanoyl spacer to \texttt{VH032}-amine in two chemoselective amide couplings.
+
+\begin{figure*}[t]
+  \centering
+  \includegraphics[width=\textwidth]{../figures/fig4_lead_blueprint_assay.pdf}
+  \caption{Gate 5 chemical novelty and 384-well experimental falsification blueprint. (a) 2D structure of surviving lead \texttt{CAND-22} (\texttt{VPTPVWCHOPKUGA-UHFFFAOYSA-N}, \texttt{ECFP4} Tanimoto $0.6703$). (b) Automated 384-well \texttt{Echo 655} acoustic plate layout ($2.5\;\mathrm{nL}$ transfer quantum, $50.0\;\mathrm{nL}$ total \texttt{DMSO} backfill in $50\;\mu\mathrm{L}$ for uniform $0.10\%$ \texttt{DMSO}, simulated $Z' = 0.8924$).}
+  \label{fig:gate5}
+\end{figure*}
+
+To transition \texttt{CAND-22} from a computational hypothesis to falsifiable wet-lab testing, we emit: (i) \texttt{AlphaFold 3}~\cite{Abramson2024} (\texttt{blueprints/af3\_stat3\_ternary\_cofold.json}) and \texttt{Boltz-2} (\texttt{blueprints/boltz2\_stat3\_ternary.yaml}) ternary co-folding manifests spanning \texttt{STAT3} \texttt{SH2} (\texttt{P40763}[570--715]) and \texttt{VHL} (\texttt{P40337}[54--213]), and (ii) a 384-well \texttt{HiBiT} \texttt{STAT3} degradation + \texttt{CellTiter-Glo} + platelet \texttt{Caspase-3/7} assay plate map (\texttt{blueprints/\allowbreak echo\_\allowbreak 384well\_\allowbreak hibit\_\allowbreak stat3\_\allowbreak platemap.json}, Fig.~\ref{fig:gate5}(b)) utilizing $2.5\;\mathrm{nL}$ \texttt{Echo 655} acoustic transfers with uniform $0.10\%$ \texttt{DMSO} ($Z' = 0.8924$~\cite{Zhang1999}). Pre-registered experimental kill-switches mandate termination if cellular \texttt{HiBiT} hook onset occurs below $200\;\mathrm{nM}$ (\texttt{KS-1}), \texttt{GSPT1}/\texttt{IKZF1} levels drop $> 20\%$ (\texttt{KS-2}), or human platelet \texttt{Caspase-3/7} activates below $10\;\mu\mathrm{M}$ (\texttt{KS-3}).
+
+\section{Conclusion}
+Subjecting 45 atom-conserved heterobifunctional \texttt{STAT3} \texttt{SH2} degrader candidates and 4 controls to five quantitative biophysical gates falsifies 44/45 candidates (97.8\%) and isolates \texttt{CAND-22} (\texttt{TetBenz-PipProp-VH032}) as a soluble, non-reactive, \texttt{VHL}-recruiting computational lead with $\alpha = 5.8549$, $74.19\times$ \texttt{STAT1} selectivity, $\le 2\times 10^{-5}$ platelet/\texttt{GTEx} vital-organ occupancy, $\mathrm{DC}_{50} = 20.894\;\mathrm{nM}$, and $D_{\max} = 93.063\%$. Every claim is deterministically verified offline in \texttt{verify\_all.py} and bound to SHA-256-hashed datasets in \texttt{results/monograph\_claims.json}.
+
+\bibliographystyle{apsrev4-2}
+\bibliography{references}
+
+\end{document}

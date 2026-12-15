@@ -1,0 +1,222 @@
+{
+  "data": {
+    "target": {
+      "id": "ENSG00000134086",
+      "approvedSymbol": "VHL",
+      "tractability": [
+        {
+          "label": "Approved Drug",
+          "modality": "SM",
+          "value": false
+        },
+        {
+          "label": "Advanced Clinical",
+          "modality": "SM",
+          "value": false
+        },
+        {
+          "label": "Phase 1 Clinical",
+          "modality": "SM",
+          "value": false
+        },
+        {
+          "label": "Structure with Ligand",
+          "modality": "SM",
+          "value": true
+        },
+        {
+          "label": "High-Quality Ligand",
+          "modality": "SM",
+          "value": true
+        },
+        {
+          "label": "High-Quality Pocket",
+          "modality": "SM",
+          "value": false
+        },
+        {
+          "label": "Med-Quality Pocket",
+          "modality": "SM",
+          "value": false
+        },
+        {
+          "label": "Druggable Family",
+          "modality": "SM",
+          "value": false
+        },
+        {
+          "label": "Approved Drug",
+          "modality": "AB",
+          "value": false
+        },
+        {
+          "label": "Advanced Clinical",
+          "modality": "AB",
+          "value": false
+        },
+        {
+          "label": "Phase 1 Clinical",
+          "modality": "AB",
+          "value": false
+        },
+        {
+          "label": "UniProt loc high conf",
+          "modality": "AB",
+          "value": true
+        },
+        {
+          "label": "GO CC high conf",
+          "modality": "AB",
+          "value": false
+        },
+        {
+          "label": "UniProt loc med conf",
+          "modality": "AB",
+          "value": false
+        },
+        {
+          "label": "UniProt SigP or TMHMM",
+          "modality": "AB",
+          "value": false
+        },
+        {
+          "label": "GO CC med conf",
+          "modality": "AB",
+          "value": true
+        },
+        {
+          "label": "Human Protein Atlas loc",
+          "modality": "AB",
+          "value": false
+        },
+        {
+          "label": "Approved Drug",
+          "modality": "PR",
+          "value": false
+        },
+        {
+          "label": "Advanced Clinical",
+          "modality": "PR",
+          "value": false
+        },
+        {
+          "label": "Phase 1 Clinical",
+          "modality": "PR",
+          "value": false
+        },
+        {
+          "label": "Literature",
+          "modality": "PR",
+          "value": true
+        },
+        {
+          "label": "UniProt Ubiquitination",
+          "modality": "PR",
+          "value": false
+        },
+        {
+          "label": "Database Ubiquitination",
+          "modality": "PR",
+          "value": true
+        },
+        {
+          "label": "Half-life Data",
+          "modality": "PR",
+          "value": true
+        },
+        {
+          "label": "Small Molecule Binder",
+          "modality": "PR",
+          "value": true
+        },
+        {
+          "label": "Approved Drug",
+          "modality": "OC",
+          "value": false
+        },
+        {
+          "label": "Advanced Clinical",
+          "modality": "OC",
+          "value": false
+        },
+        {
+          "label": "Phase 1 Clinical",
+          "modality": "OC",
+          "value": false
+        }
+      ],
+      "safetyLiabilities": [
+        {
+          "event": "Liver Cancer",
+          "biosamples": [],
+          "effects": [
+            {
+              "direction": "Activation/Increase/Upregulation",
+              "dosing": null
+            }
+          ]
+        }
+      ],
+      "associatedDiseases": {
+        "rows": [
+          {
+            "disease": {
+              "id": "MONDO_0008667",
+              "name": "von Hippel-Lindau disease"
+            },
+            "score": 0.8889215639195729
+          },
+          {
+            "disease": {
+              "id": "MONDO_0009892",
+              "name": "Chuvash polycythemia"
+            },
+            "score": 0.7943173504223482
+          },
+          {
+            "disease": {
+              "id": "MONDO_0008233",
+              "name": "pheochromocytoma"
+            },
+            "score": 0.7592992625876878
+          },
+          {
+            "disease": {
+              "id": "MONDO_0017366",
+              "name": "hereditary pheochromocytoma-paraganglioma"
+            },
+            "score": 0.7259548761687996
+          },
+          {
+            "disease": {
+              "id": "MONDO_0005005",
+              "name": "clear cell renal carcinoma"
+            },
+            "score": 0.6434541964655582
+          },
+          {
+            "disease": {
+              "id": "MONDO_0007763",
+              "name": "nonpapillary renal cell carcinoma"
+            },
+            "score": 0.5897002833130843
+          },
+          {
+            "disease": {
+              "id": "MONDO_0015356",
+              "name": "hereditary neoplastic syndrome"
+            },
+            "score": 0.5751482290084861
+          },
+          {
+            "disease": {
+              "id": "MONDO_0005086",
+              "name": "renal cell carcinoma"
+            },
+            "score": 0.5405478087555541
+          }
+        ]
+      }
+    }
+  }
+}

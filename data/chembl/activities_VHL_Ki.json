@@ -1,0 +1,69 @@
+{
+  "activities": [
+    {
+      "action_type": {
+        "action_type": "BINDING AGENT",
+        "description": "Binds to a substance such as a cell surface antigen, targeting a drug to that location, but not necessarily affecting the functioning of the substance itself",
+        "parent_type": "OTHER"
+      },
+      "activity_comment": null,
+      "activity_id": 25652941,
+      "activity_properties": [],
+      "assay_chembl_id": "CHEMBL5371515",
+      "assay_description": "Binding affinity to VHL (unknown origin) assessed as inhibition constant",
+      "assay_type": "B",
+      "assay_variant_accession": null,
+      "assay_variant_mutation": null,
+      "bao_endpoint": "BAO_0000192",
+      "bao_format": "BAO_0000357",
+      "bao_label": "single protein format",
+      "canonical_smiles": "Cc1ncsc1-c1ccc(CNC(=O)[C@@H]2C[C@@H](O)CN2C(=O)c2cccc(N)c2C)cc1",
+      "data_validity_comment": null,
+      "data_validity_description": null,
+      "document_chembl_id": "CHEMBL5370542",
+      "document_journal": "Eur J Med Chem",
+      "document_year": 2023,
+      "ligand_efficiency": {
+        "bei": "13.70",
+        "le": "0.26",
+        "lle": "3.27",
+        "sei": "5.69"
+      },
+      "modality": null,
+      "molecule_chembl_id": "CHEMBL3260851",
+      "molecule_pref_name": null,
+      "parent_molecule_chembl_id": "CHEMBL3260851",
+      "pchembl_value": "6.17",
+      "potential_duplicate": 0,
+      "qudt_units": "http://www.openphacts.org/units/Nanomolar",
+      "record_id": 3996781,
+      "relation": "=",
+      "src_id": 1,
+      "standard_flag": 1,
+      "standard_relation": "=",
+      "standard_text_value": null,
+      "standard_type": "Ki",
+      "standard_units": "nM",
+      "standard_upper_value": null,
+      "standard_value": "670.0",
+      "target_chembl_id": "CHEMBL3108660",
+      "target_organism": "Homo sapiens",
+      "target_pref_name": "von Hippel-Lindau disease tumor suppressor",
+      "target_tax_id": "9606",
+      "text_value": null,
+      "toid": null,
+      "type": "Ki",
+      "units": "uM",
+      "uo_units": "UO_0000065",
+      "upper_value": null,
+      "value": "0.67"
+    }
+  ],
+  "page_meta": {
+    "limit": 100,
+    "next": null,
+    "offset": 0,
+    "previous": null,
+    "total_count": 1
+  }
+}

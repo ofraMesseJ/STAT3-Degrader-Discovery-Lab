@@ -1,0 +1,211 @@
+{
+  "data": {
+    "target": {
+      "id": "ENSG00000185811",
+      "approvedSymbol": "IKZF1",
+      "tractability": [
+        {
+          "label": "Approved Drug",
+          "modality": "SM",
+          "value": false
+        },
+        {
+          "label": "Advanced Clinical",
+          "modality": "SM",
+          "value": false
+        },
+        {
+          "label": "Phase 1 Clinical",
+          "modality": "SM",
+          "value": false
+        },
+        {
+          "label": "Structure with Ligand",
+          "modality": "SM",
+          "value": true
+        },
+        {
+          "label": "High-Quality Ligand",
+          "modality": "SM",
+          "value": true
+        },
+        {
+          "label": "High-Quality Pocket",
+          "modality": "SM",
+          "value": false
+        },
+        {
+          "label": "Med-Quality Pocket",
+          "modality": "SM",
+          "value": false
+        },
+        {
+          "label": "Druggable Family",
+          "modality": "SM",
+          "value": false
+        },
+        {
+          "label": "Approved Drug",
+          "modality": "AB",
+          "value": false
+        },
+        {
+          "label": "Advanced Clinical",
+          "modality": "AB",
+          "value": false
+        },
+        {
+          "label": "Phase 1 Clinical",
+          "modality": "AB",
+          "value": false
+        },
+        {
+          "label": "UniProt loc high conf",
+          "modality": "AB",
+          "value": false
+        },
+        {
+          "label": "GO CC high conf",
+          "modality": "AB",
+          "value": false
+        },
+        {
+          "label": "UniProt loc med conf",
+          "modality": "AB",
+          "value": false
+        },
+        {
+          "label": "UniProt SigP or TMHMM",
+          "modality": "AB",
+          "value": false
+        },
+        {
+          "label": "GO CC med conf",
+          "modality": "AB",
+          "value": false
+        },
+        {
+          "label": "Human Protein Atlas loc",
+          "modality": "AB",
+          "value": false
+        },
+        {
+          "label": "Approved Drug",
+          "modality": "PR",
+          "value": false
+        },
+        {
+          "label": "Advanced Clinical",
+          "modality": "PR",
+          "value": false
+        },
+        {
+          "label": "Phase 1 Clinical",
+          "modality": "PR",
+          "value": false
+        },
+        {
+          "label": "Literature",
+          "modality": "PR",
+          "value": true
+        },
+        {
+          "label": "UniProt Ubiquitination",
+          "modality": "PR",
+          "value": true
+        },
+        {
+          "label": "Database Ubiquitination",
+          "modality": "PR",
+          "value": true
+        },
+        {
+          "label": "Half-life Data",
+          "modality": "PR",
+          "value": true
+        },
+        {
+          "label": "Small Molecule Binder",
+          "modality": "PR",
+          "value": true
+        },
+        {
+          "label": "Approved Drug",
+          "modality": "OC",
+          "value": false
+        },
+        {
+          "label": "Advanced Clinical",
+          "modality": "OC",
+          "value": false
+        },
+        {
+          "label": "Phase 1 Clinical",
+          "modality": "OC",
+          "value": false
+        }
+      ],
+      "safetyLiabilities": [],
+      "associatedDiseases": {
+        "rows": [
+          {
+            "disease": {
+              "id": "MONDO_0014810",
+              "name": "pancytopenia due to IKZF1 mutations"
+            },
+            "score": 0.7973873493853125
+          },
+          {
+            "disease": {
+              "id": "MONDO_0004967",
+              "name": "acute lymphoblastic leukemia"
+            },
+            "score": 0.6576589606848531
+          },
+          {
+            "disease": {
+              "id": "MONDO_0021094",
+              "name": "immunodeficiency disease"
+            },
+            "score": 0.5102544125228677
+          },
+          {
+            "disease": {
+              "id": "MONDO_0004947",
+              "name": "B-cell acute lymphoblastic leukemia"
+            },
+            "score": 0.4661795720585615
+          },
+          {
+            "disease": {
+              "id": "MONDO_0018874",
+              "name": "acute myeloid leukemia"
+            },
+            "score": 0.45120711924311646
+          },
+          {
+            "disease": {
+              "id": "MONDO_0005012",
+              "name": "cutaneous melanoma"
+            },
+            "score": 0.4290586208208341
+          },
+          {
+            "disease": {
+              "id": "MONDO_0005105",
+              "name": "melanoma"
+            },
+            "score": 0.38741743650887317
+          },
+          {
+            "disease": {
+              "id": "MONDO_0005011",
+              "name": "Crohn disease"
+            },
+            "score": 0.3759365908475267
+          }
+        ]
+      }
+    }
+  }
+}

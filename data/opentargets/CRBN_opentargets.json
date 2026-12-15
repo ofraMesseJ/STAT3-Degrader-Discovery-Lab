@@ -1,0 +1,211 @@
+{
+  "data": {
+    "target": {
+      "id": "ENSG00000113851",
+      "approvedSymbol": "CRBN",
+      "tractability": [
+        {
+          "label": "Approved Drug",
+          "modality": "SM",
+          "value": true
+        },
+        {
+          "label": "Advanced Clinical",
+          "modality": "SM",
+          "value": false
+        },
+        {
+          "label": "Phase 1 Clinical",
+          "modality": "SM",
+          "value": false
+        },
+        {
+          "label": "Structure with Ligand",
+          "modality": "SM",
+          "value": true
+        },
+        {
+          "label": "High-Quality Ligand",
+          "modality": "SM",
+          "value": true
+        },
+        {
+          "label": "High-Quality Pocket",
+          "modality": "SM",
+          "value": false
+        },
+        {
+          "label": "Med-Quality Pocket",
+          "modality": "SM",
+          "value": false
+        },
+        {
+          "label": "Druggable Family",
+          "modality": "SM",
+          "value": false
+        },
+        {
+          "label": "Approved Drug",
+          "modality": "AB",
+          "value": false
+        },
+        {
+          "label": "Advanced Clinical",
+          "modality": "AB",
+          "value": false
+        },
+        {
+          "label": "Phase 1 Clinical",
+          "modality": "AB",
+          "value": false
+        },
+        {
+          "label": "UniProt loc high conf",
+          "modality": "AB",
+          "value": false
+        },
+        {
+          "label": "GO CC high conf",
+          "modality": "AB",
+          "value": false
+        },
+        {
+          "label": "UniProt loc med conf",
+          "modality": "AB",
+          "value": true
+        },
+        {
+          "label": "UniProt SigP or TMHMM",
+          "modality": "AB",
+          "value": false
+        },
+        {
+          "label": "GO CC med conf",
+          "modality": "AB",
+          "value": false
+        },
+        {
+          "label": "Human Protein Atlas loc",
+          "modality": "AB",
+          "value": false
+        },
+        {
+          "label": "Approved Drug",
+          "modality": "PR",
+          "value": false
+        },
+        {
+          "label": "Advanced Clinical",
+          "modality": "PR",
+          "value": false
+        },
+        {
+          "label": "Phase 1 Clinical",
+          "modality": "PR",
+          "value": false
+        },
+        {
+          "label": "Literature",
+          "modality": "PR",
+          "value": true
+        },
+        {
+          "label": "UniProt Ubiquitination",
+          "modality": "PR",
+          "value": true
+        },
+        {
+          "label": "Database Ubiquitination",
+          "modality": "PR",
+          "value": true
+        },
+        {
+          "label": "Half-life Data",
+          "modality": "PR",
+          "value": true
+        },
+        {
+          "label": "Small Molecule Binder",
+          "modality": "PR",
+          "value": true
+        },
+        {
+          "label": "Approved Drug",
+          "modality": "OC",
+          "value": false
+        },
+        {
+          "label": "Advanced Clinical",
+          "modality": "OC",
+          "value": false
+        },
+        {
+          "label": "Phase 1 Clinical",
+          "modality": "OC",
+          "value": false
+        }
+      ],
+      "safetyLiabilities": [],
+      "associatedDiseases": {
+        "rows": [
+          {
+            "disease": {
+              "id": "MONDO_0009693",
+              "name": "plasma cell myeloma"
+            },
+            "score": 0.7082552284021596
+          },
+          {
+            "disease": {
+              "id": "MONDO_0019502",
+              "name": "autosomal recessive non-syndromic intellectual disability"
+            },
+            "score": 0.6089460962147599
+          },
+          {
+            "disease": {
+              "id": "MONDO_0018881",
+              "name": "myelodysplastic syndrome"
+            },
+            "score": 0.5716061167861022
+          },
+          {
+            "disease": {
+              "id": "MONDO_0014487",
+              "name": "congenital sideroblastic anemia-B-cell immunodeficiency-periodic fever-developmental delay syndrome"
+            },
+            "score": 0.5699334833051212
+          },
+          {
+            "disease": {
+              "id": "MONDO_0018906",
+              "name": "follicular lymphoma"
+            },
+            "score": 0.5668348917405239
+          },
+          {
+            "disease": {
+              "id": "MONDO_0018876",
+              "name": "mantle cell lymphoma"
+            },
+            "score": 0.561276742605622
+          },
+          {
+            "disease": {
+              "id": "MONDO_0014850",
+              "name": "retinitis pigmentosa and erythrocytic microcytosis"
+            },
+            "score": 0.5094268402022086
+          },
+          {
+            "disease": {
+              "id": "MONDO_0005046",
+              "name": "immune system disorder"
+            },
+            "score": 0.5036860113998757
+          }
+        ]
+      }
+    }
+  }
+}

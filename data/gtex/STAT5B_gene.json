@@ -1,0 +1,27 @@
+{
+  "data": [
+    {
+      "chromosome": "chr17",
+      "dataSource": "HAVANA",
+      "description": "signal transducer and activator of transcription 5B [Source:HGNC Symbol;Acc:HGNC:11367]",
+      "end": 42276707,
+      "entrezGeneId": 6777,
+      "gencodeId": "ENSG00000173757.10",
+      "gencodeVersion": "v39",
+      "geneStatus": "",
+      "geneSymbol": "STAT5B",
+      "geneSymbolUpper": "STAT5B",
+      "geneType": "protein coding",
+      "genomeBuild": "GRCh38/hg38",
+      "start": 42199177,
+      "strand": "-",
+      "tss": 42276707
+    }
+  ],
+  "paging_info": {
+    "numberOfPages": 1,
+    "page": 0,
+    "maxItemsPerPage": 250,
+    "totalNumberOfItems": 1
+  }
+}

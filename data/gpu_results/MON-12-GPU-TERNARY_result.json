@@ -1,0 +1,34 @@
+{
+  "job_id": "MON-12-GPU-TERNARY",
+  "mon_id": "MON-12",
+  "job_type": "script_payload",
+  "status": "completed",
+  "input_sha256": "fbaf4e5fec08081538e3e2ab43baa6db6c4626221a37290e09365879d3f8775e",
+  "metrics": {
+    "stat3_sh2_anm": {
+      "n_nodes": 220,
+      "n_edges": 1716,
+      "apo_rmsf_A": 0.7028,
+      "bound_rmsf_A": 0.576
+    },
+    "crbn_anm": {
+      "n_nodes": 220,
+      "n_edges": 1711,
+      "apo_rmsf_A": 0.8,
+      "bound_rmsf_A": 0.6927
+    },
+    "vhl_anm": {
+      "n_nodes": 140,
+      "n_edges": 1085,
+      "apo_rmsf_A": 0.9679,
+      "bound_rmsf_A": 0.8489
+    },
+    "stat3_stiffening_ratio": 1.2201,
+    "crbn_stiffening_ratio": 1.1549,
+    "vhl_stiffening_ratio": 1.1402
+  },
+  "device": "cpu",
+  "completed_utc": "2026-12-15T15:34:15Z",
+  "output_sha256": "d82b4347ff2cbdfc7c8a70aca79b9794d01f0123eeb13b429205437d748b3c0f",
+  "error": null
+}

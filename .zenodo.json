@@ -1,0 +1,25 @@
+{
+  "title": "MON-12: Immune-Sparing STAT3 SH2 Heterobifunctional Degraders via 3D Ternary-Complex Cooperativity",
+  "upload_type": "publication",
+  "publication_type": "technicalnote",
+  "creators": [
+    {
+      "name": "ofraMesseJ",
+      "affiliation": "ofraMesseJ Autonomous Discovery Lab"
+    }
+  ],
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "keywords": [
+    "STAT3",
+    "SH2 domain",
+    "PROTAC",
+    "targeted protein degradation",
+    "ternary complex cooperativity",
+    "VHL",
+    "CRBN",
+    "BCL-xL",
+    "GTEx",
+    "falsification"
+  ]
+}

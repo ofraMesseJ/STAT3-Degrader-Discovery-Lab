@@ -1,0 +1,27 @@
+{
+  "data": [
+    {
+      "chromosome": "chr7",
+      "dataSource": "HAVANA",
+      "description": "IKAROS family zinc finger 1 [Source:HGNC Symbol;Acc:HGNC:13176]",
+      "end": 50405101,
+      "entrezGeneId": 10320,
+      "gencodeId": "ENSG00000185811.20",
+      "gencodeVersion": "v39",
+      "geneStatus": "",
+      "geneSymbol": "IKZF1",
+      "geneSymbolUpper": "IKZF1",
+      "geneType": "protein coding",
+      "genomeBuild": "GRCh38/hg38",
+      "start": 50304068,
+      "strand": "+",
+      "tss": 50304068
+    }
+  ],
+  "paging_info": {
+    "numberOfPages": 1,
+    "page": 0,
+    "maxItemsPerPage": 250,
+    "totalNumberOfItems": 1
+  }
+}

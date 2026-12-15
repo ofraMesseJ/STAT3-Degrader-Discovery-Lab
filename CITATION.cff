@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this software or monograph, please cite it as below."
+title: "Immune-Sparing STAT3 SH2 Heterobifunctional Degraders via 3D Ternary-Complex Cooperativity (MON-12)"
+authors:
+  - name: "ofraMesseJ"
+    website: "https://oframessej.com"
+date-released: "2026-12-15"
+license: MIT
+repository-code: "https://github.com/ofraMesseJ/STAT3-Degrader-Discovery-Lab"

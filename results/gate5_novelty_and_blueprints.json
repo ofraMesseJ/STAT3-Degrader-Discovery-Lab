@@ -1,0 +1,24 @@
+{
+  "mon_id": "MON-12",
+  "lead_candidate_id": "CAND-22",
+  "lead_inchikey": "VPTPVWCHOPKUGA-UHFFFAOYSA-N",
+  "novelty_audit": {
+    "known_chembl_pubchem_ligands_checked": 372,
+    "exact_prior_collisions": 0,
+    "max_ecfp4_tanimoto": 0.6703,
+    "nearest_prior_id": "CHEMBL5936060",
+    "europepmc_papers_audited": 15,
+    "novelty_verified": true
+  },
+  "cofolding_manifests": {
+    "af3_json": "blueprints/af3_stat3_ternary_cofold.json",
+    "boltz2_yaml": "blueprints/boltz2_stat3_ternary.yaml"
+  },
+  "echo_384well_protocol": {
+    "platemap_path": "blueprints/echo_384well_hibit_stat3_platemap.json",
+    "total_wells": 384,
+    "uniform_dmso_pct": 0.1,
+    "droplet_quantum_nL": 2.5,
+    "simulated_z_prime": 0.8924
+  }
+}

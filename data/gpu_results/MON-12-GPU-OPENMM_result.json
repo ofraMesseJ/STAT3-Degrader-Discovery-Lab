@@ -1,0 +1,17 @@
+{
+  "job_id": "MON-12-GPU-OPENMM",
+  "mon_id": "MON-12",
+  "job_type": "openmm_md",
+  "status": "completed",
+  "input_sha256": "e56689ebfbd85a04c783542934a92ca3cdd82ff2f1a94806c712e6cc47721af6",
+  "metrics": {
+    "backend": "numpy_langevin_cpu",
+    "steps_completed": 1000,
+    "n_walkers": 384,
+    "mean_potential_kj_mol": 0.69032
+  },
+  "device": "cpu",
+  "completed_utc": "2026-12-15T15:32:43Z",
+  "output_sha256": "3f38d30e9c586cb898f2394bc761bb342aa90c9346f9995974b5e242282b2a30",
+  "error": null
+}

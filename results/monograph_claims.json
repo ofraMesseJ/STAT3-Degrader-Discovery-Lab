@@ -1,0 +1,155 @@
+{
+  "mon_id": "MON-12",
+  "claims": [
+    {
+      "name": "total_evaluated",
+      "artifact": "experiments/survivors.json",
+      "json_path": ["total_evaluated"],
+      "expected": 45
+    },
+    {
+      "name": "total_survivors",
+      "artifact": "experiments/survivors.json",
+      "json_path": ["total_survivors"],
+      "expected": 1
+    },
+    {
+      "name": "total_killed",
+      "artifact": "experiments/survivors.json",
+      "json_path": ["total_killed"],
+      "expected": 44
+    },
+    {
+      "name": "gate1_passed_count",
+      "artifact": "results/gate1_linker_solubility.json",
+      "json_path": ["gate1_passed_count"],
+      "expected": 23
+    },
+    {
+      "name": "gate2_passed_count",
+      "artifact": "results/gate2_ternary_cooperativity.json",
+      "json_path": ["gate2_passed_after_gate1_count"],
+      "expected": 4
+    },
+    {
+      "name": "gate3_passed_count",
+      "artifact": "results/gate3_platelet_gtex_safety.json",
+      "json_path": ["gate3_passed_after_gates12_count"],
+      "expected": 3
+    },
+    {
+      "name": "gate4_passed_count",
+      "artifact": "results/gate4_hook_ode_mc.json",
+      "json_path": ["gate4_passed_after_gates123_count"],
+      "expected": 1
+    },
+    {
+      "name": "mz1_5t35_max_span_A",
+      "artifact": "data/pockets/stat3_ternary_pocket_geometry.json",
+      "json_path": ["mz1_5t35_max_span_A"],
+      "expected": 20.063,
+      "tol": 0.005
+    },
+    {
+      "name": "known_ligands_checked",
+      "artifact": "experiments/survivors.json",
+      "json_path": ["literature_and_chemical_novelty", "known_ligands_checked"],
+      "expected": 372
+    },
+    {
+      "name": "exact_prior_collisions",
+      "artifact": "experiments/survivors.json",
+      "json_path": ["literature_and_chemical_novelty", "exact_prior_collisions"],
+      "expected": 0
+    },
+    {
+      "name": "lead_candidate_id",
+      "artifact": "data/study_summary.json",
+      "json_path": ["lead_candidate_id"],
+      "expected": "CAND-22"
+    },
+    {
+      "name": "lead_esol_logS",
+      "artifact": "data/study_summary.json",
+      "json_path": ["lead_esol_logS"],
+      "expected": -5.4482,
+      "tol": 0.001
+    },
+    {
+      "name": "lead_ternary_alpha",
+      "artifact": "data/study_summary.json",
+      "json_path": ["lead_ternary_alpha"],
+      "expected": 5.8549,
+      "tol": 0.005
+    },
+    {
+      "name": "lead_stat1_selectivity_fold",
+      "artifact": "data/study_summary.json",
+      "json_path": ["lead_stat1_selectivity_fold"],
+      "expected": 74.19,
+      "tol": 0.1
+    },
+    {
+      "name": "lead_stat5_selectivity_fold",
+      "artifact": "data/study_summary.json",
+      "json_path": ["lead_stat5_selectivity_fold"],
+      "expected": 505.14,
+      "tol": 0.5
+    },
+    {
+      "name": "lead_platelet_bclxl_occupancy",
+      "artifact": "data/study_summary.json",
+      "json_path": ["lead_platelet_bclxl_occupancy"],
+      "expected": 2e-05,
+      "tol": 1e-05
+    },
+    {
+      "name": "lead_dc50_nM",
+      "artifact": "data/study_summary.json",
+      "json_path": ["lead_dc50_nM"],
+      "expected": 20.894,
+      "tol": 0.05
+    },
+    {
+      "name": "lead_dmax_pct",
+      "artifact": "data/study_summary.json",
+      "json_path": ["lead_dmax_pct"],
+      "expected": 93.063,
+      "tol": 0.05
+    },
+    {
+      "name": "lead_hook_onset_nM",
+      "artifact": "data/study_summary.json",
+      "json_path": ["lead_hook_onset_nM"],
+      "expected": 74430.26,
+      "tol": 5.0
+    },
+    {
+      "name": "lead_mc500_prob",
+      "artifact": "data/study_summary.json",
+      "json_path": ["lead_mc500_prob"],
+      "expected": 0.944,
+      "tol": 0.005
+    },
+    {
+      "name": "lead_max_ecfp4_tanimoto",
+      "artifact": "data/study_summary.json",
+      "json_path": ["lead_max_ecfp4_tanimoto"],
+      "expected": 0.6703,
+      "tol": 0.001
+    },
+    {
+      "name": "echo_total_wells",
+      "artifact": "results/gate5_novelty_and_blueprints.json",
+      "json_path": ["echo_384well_protocol", "total_wells"],
+      "expected": 384
+    },
+    {
+      "name": "echo_simulated_z_prime",
+      "artifact": "results/gate5_novelty_and_blueprints.json",
+      "json_path": ["echo_384well_protocol", "simulated_z_prime"],
+      "expected": 0.8924,
+      "tol": 0.005
+    }
+  ]
+}

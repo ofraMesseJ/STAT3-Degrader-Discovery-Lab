@@ -1,0 +1,1353 @@
+{
+  "mon_id": "MON-12",
+  "total_evaluated": 45,
+  "total_survivors": 1,
+  "total_killed": 44,
+  "literature_and_chemical_novelty": {
+    "known_ligands_checked": 372,
+    "exact_prior_collisions": 0,
+    "max_tanimoto_to_prior_art": 0.6703,
+    "novelty_threshold_tanimoto": 0.85
+  },
+  "survivors": [
+    {
+      "candidate_id": "CAND-22",
+      "name": "TetBenz-PipProp-VH032",
+      "scaffold_class": "Class III (SH2-Rigid-VHL)",
+      "smiles": "Cc1ncsc1-c1ccc(CNC(=O)C2CC(O)CN2C(=O)C(NC(=O)CCN2CCN(C(=O)c3ccc(-c4nn[nH]n4)cc3)CC2)C(C)(C)C)cc1",
+      "inchikey": "VPTPVWCHOPKUGA-UHFFFAOYSA-N",
+      "signature_hash": "c22419bc9fd9ee1b",
+      "gate1_metrics": {
+        "mw": 742.907,
+        "heavy_atoms": 53,
+        "clogp": 2.2556,
+        "tpsa": 189.64,
+        "hbd": 4,
+        "hba": 11,
+        "rotatable_bonds": 11,
+        "esol_logS": -5.4482,
+        "sa_score": 4.103,
+        "pains_alerts": [],
+        "brenk_alerts": [],
+        "reactive_warheads": [],
+        "linker_heavy_atoms": 11,
+        "linker_rot_bonds": 3,
+        "linker_tractable": true,
+        "gate1_passed": true,
+        "gate1_failures": []
+      },
+      "gate2_metrics": {
+        "candidate_id": "CAND-22",
+        "name": "TetBenz-PipProp-VH032",
+        "is_control": false,
+        "e3_pocket": "VHL",
+        "n_heavy": 53,
+        "span_mean_A": 23.572,
+        "d_inter_A": 15.072,
+        "span_std_A": 2.946,
+        "conformer_strain_kcal_mol": 4.95,
+        "dg_stat3_kcal_mol": -7.7229,
+        "kd_stat3_uM": 2.169545,
+        "le_stat3_kcal_per_ha": 0.1457,
+        "kd_stat1_uM": 160.955228,
+        "le_stat1_kcal_per_ha": 0.0976,
+        "kd_stat5_uM": 1095.928473,
+        "le_stat5_kcal_per_ha": 0.0762,
+        "stat1_selectivity_fold": 74.19,
+        "stat5_selectivity_fold": 505.14,
+        "dg_e3_kcal_mol": -8.7082,
+        "kd_e3_uM": 0.410934,
+        "le_e3_kcal_per_ha": 0.1643,
+        "dg_coop_kcal_mol": -1.0466,
+        "ternary_alpha": 5.8549,
+        "gspt1_ikzf1_risk": 0.01,
+        "gate2_passed": true,
+        "gate2_failures": []
+      },
+      "gate3_metrics": {
+        "candidate_id": "CAND-22",
+        "name": "TetBenz-PipProp-VH032",
+        "is_control": false,
+        "dg_bclxl_kcal_mol": -1.7778,
+        "kd_bclxl_uM": 49684.711294,
+        "le_bclxl_kcal_per_ha": 0.0335,
+        "platelet_bclxl_occupancy": 2e-05,
+        "max_gtex_vital_occupancy": 2e-05,
+        "max_vital_organ": "Lung",
+        "vital_organ_occupancies": {
+          "Heart_Left_Ventricle": 0.0,
+          "Brain_Cortex": 1e-05,
+          "Liver": 1e-05,
+          "Kidney_Cortex": 1e-05,
+          "Lung": 2e-05,
+          "Whole_Blood": 2e-05
+        },
+        "gate3_passed": true,
+        "gate3_failures": []
+      },
+      "gate4_metrics": {
+        "candidate_id": "CAND-22",
+        "name": "TetBenz-PipProp-VH032",
+        "is_control": false,
+        "e3_pocket": "VHL",
+        "dc50_nM": 20.894,
+        "dmax_pct": 93.063,
+        "peak_dose_nM": 1000.0,
+        "hook_onset_nM": 74430.26,
+        "mc500_survival_probability": 0.944,
+        "doses_nM": [
+          0.3162,
+          0.4642,
+          0.6813,
+          1.0,
+          1.4678,
+          2.1544,
+          3.1623,
+          4.6416,
+          6.8129,
+          10.0,
+          14.678,
+          21.5443,
+          31.6228,
+          46.4159,
+          68.1292,
+          100.0,
+          146.7799,
+          215.4435,
+          316.2278,
+          464.1589,
+          681.2921,
+          1000.0,
+          1467.7993,
+          2154.4347,
+          3162.2777,
+          4641.5888,
+          6812.9207,
+          10000.0,
+          14677.9927,
+          21544.3469,
+          31622.7766,
+          46415.8883,
+          68129.2069,
+          100000.0
+        ],
+        "degradation_curve_pct": [
+          1.263,
+          1.847,
+          2.695,
+          3.921,
+          5.682,
+          8.185,
+          11.689,
+          16.489,
+          22.855,
+          30.913,
+          40.464,
+          50.828,
+          60.926,
+          69.733,
+          76.777,
+          82.14,
+          86.097,
+          88.922,
+          90.857,
+          92.1,
+          92.802,
+          93.063,
+          92.927,
+          92.391,
+          91.399,
+          89.844,
+          87.568,
+          84.375,
+          80.045,
+          74.352,
+          67.127,
+          58.434,
+          48.78,
+          39.025
+        ],
+        "gate4_passed": true,
+        "gate4_failures": []
+      },
+      "novelty_metrics": {
+        "max_ecfp4_tanimoto": 0.6703,
+        "nearest_prior_id": "CHEMBL5936060",
+        "exact_prior_collision": false
+      }
+    }
+  ],
+  "killed_summary": [
+    {
+      "candidate_id": "CAND-01",
+      "name": "PhosBenz-C4-C5Thal",
+      "scaffold_class": "Class I (Phosphonate-CRBN)",
+      "signature_hash": "ed4eccaddc9c332c",
+      "killing_gate": "Gate 2 (3D Ternary Cooperativity & STAT1/5 Selectivity)",
+      "failure_reasons": [
+        "STAT1_OffTarget_Risk(sel=25.5x<50x)"
+      ]
+    },
+    {
+      "candidate_id": "CAND-02",
+      "name": "PhosBenz-C6-C5Thal",
+      "scaffold_class": "Class I (Phosphonate-CRBN)",
+      "signature_hash": "85864b6554fbfff2",
+      "killing_gate": "Gate 2 (3D Ternary Cooperativity & STAT1/5 Selectivity)",
+      "failure_reasons": [
+        "STAT1_OffTarget_Risk(sel=46.8x<50x)"
+      ]
+    },
+    {
+      "candidate_id": "CAND-03",
+      "name": "PhosBenz-C8-C5Thal",
+      "scaffold_class": "Class I (Phosphonate-CRBN)",
+      "signature_hash": "f232ebfaeb84740f",
+      "killing_gate": "Gate 2 (3D Ternary Cooperativity & STAT1/5 Selectivity)",
+      "failure_reasons": [
+        "STAT1_OffTarget_Risk(sel=3.3x<50x)",
+        "STAT5_OffTarget_Risk(sel=17.8x<50x)",
+        "Weak_STAT3_SH2_Kd(33.094>5.0uM)"
+      ]
+    },
+    {
+      "candidate_id": "CAND-04",
+      "name": "PhosBenz-PEG2-C5Thal",
+      "scaffold_class": "Class I (Phosphonate-CRBN)",
+      "signature_hash": "702b0766c2dc124f",
+      "killing_gate": "Gate 4 (48h Hook-Effect ODE & MC-500)",
+      "failure_reasons": [
+        "DC50_Too_High(437.36>50nM)",
+        "Dmax_Below_85pct(67.05<85%)",
+        "MC500_Survival_Too_Low(0.000<0.25)"
+      ]
+    },
+    {
+      "candidate_id": "CAND-05",
+      "name": "PhosBenz-Pip-C4Thal",
+      "scaffold_class": "Class I (Phosphonate-CRBN)",
+      "signature_hash": "049884f01f89b891",
+      "killing_gate": "Gate 2 (3D Ternary Cooperativity & STAT1/5 Selectivity)",
+      "failure_reasons": [
+        "KS2_GSPT1_IKZF1_Degron_Risk(0.643>0.20)"
+      ]
+    },
+    {
+      "candidate_id": "CAND-06",
+      "name": "PhosBenz-Spiro-C4Thal",
+      "scaffold_class": "Class I (Phosphonate-CRBN)",
+      "signature_hash": "63ae1d4b4d503c3a",
+      "killing_gate": "Gate 2 (3D Ternary Cooperativity & STAT1/5 Selectivity)",
+      "failure_reasons": [
+        "STAT1_OffTarget_Risk(sel=8.2x<50x)",
+        "KS2_GSPT1_IKZF1_Degron_Risk(0.640>0.20)",
+        "Weak_STAT3_SH2_Kd(5.207>5.0uM)"
+      ]
+    },
+    {
+      "candidate_id": "CAND-07",
+      "name": "CF2Benz-C6-C4Thal",
+      "scaffold_class": "Class I (Phosphonate-CRBN)",
+      "signature_hash": "1e30c74cb0bd3f04",
+      "killing_gate": "Gate 2 (3D Ternary Cooperativity & STAT1/5 Selectivity)",
+      "failure_reasons": [
+        "STAT1_OffTarget_Risk(sel=0.3x<50x)",
+        "STAT5_OffTarget_Risk(sel=2.5x<50x)",
+        "KS2_GSPT1_IKZF1_Degron_Risk(0.643>0.20)",
+        "Weak_STAT3_SH2_Kd(185.793>5.0uM)"
+      ]
+    },
+    {
+      "candidate_id": "CAND-08",
+      "name": "CF2Benz-PEG2-C5Iso",
+      "scaffold_class": "Class I (Phosphonate-CRBN)",
+      "signature_hash": "3c00bf6a7b8328ac",
+      "killing_gate": "Gate 2 (3D Ternary Cooperativity & STAT1/5 Selectivity)",
+      "failure_reasons": [
+        "STAT1_OffTarget_Risk(sel=0.4x<50x)",
+        "STAT5_OffTarget_Risk(sel=2.3x<50x)",
+        "Weak_STAT3_SH2_Kd(149.897>5.0uM)"
+      ]
+    },
+    {
+      "candidate_id": "CAND-09",
+      "name": "CF2Benz-C8-C5Iso",
+      "scaffold_class": "Class I (Phosphonate-CRBN)",
+      "signature_hash": "ac513d9142ae27fb",
+      "killing_gate": "Gate 2 (3D Ternary Cooperativity & STAT1/5 Selectivity)",
+      "failure_reasons": [
+        "STAT1_OffTarget_Risk(sel=0.8x<50x)",
+        "STAT5_OffTarget_Risk(sel=3.0x<50x)",
+        "Weak_STAT3_SH2_Kd(86.446>5.0uM)"
+      ]
+    },
+    {
+      "candidate_id": "CAND-10",
+      "name": "TetBenz-Pip-C5Thal",
+      "scaffold_class": "Class II (Tetrazole-CRBN)",
+      "signature_hash": "7fbbe52a7ca66f51",
+      "killing_gate": "Gate 2 (3D Ternary Cooperativity & STAT1/5 Selectivity)",
+      "failure_reasons": [
+        "STAT1_OffTarget_Risk(sel=49.9x<50x)"
+      ]
+    },
+    {
+      "candidate_id": "CAND-11",
+      "name": "TetBenz-Spiro-C5Thal",
+      "scaffold_class": "Class II (Tetrazole-CRBN)",
+      "signature_hash": "c959799f1e092286",
+      "killing_gate": "Gate 3 (Platelet BCL-xL & GTEx Vital-Organ Occupancy)",
+      "failure_reasons": [
+        "Vital_Organ_Occupancy(Lung=0.1239>0.10)"
+      ]
+    },
+    {
+      "candidate_id": "CAND-12",
+      "name": "TetBenz-BiPip-C5Thal",
+      "scaffold_class": "Class II (Tetrazole-CRBN)",
+      "signature_hash": "158c1734b03309f9",
+      "killing_gate": "Gate 4 (48h Hook-Effect ODE & MC-500)",
+      "failure_reasons": [
+        "DC50_Too_High(79.46>50nM)",
+        "MC500_Survival_Too_Low(0.136<0.25)"
+      ]
+    },
+    {
+      "candidate_id": "CAND-13",
+      "name": "TetBenz-AMPip-C5Iso",
+      "scaffold_class": "Class II (Tetrazole-CRBN)",
+      "signature_hash": "5ff3690b4f33f948",
+      "killing_gate": "Gate 2 (3D Ternary Cooperativity & STAT1/5 Selectivity)",
+      "failure_reasons": [
+        "STAT1_OffTarget_Risk(sel=6.9x<50x)",
+        "STAT5_OffTarget_Risk(sel=24.1x<50x)",
+        "Weak_STAT3_SH2_Kd(14.068>5.0uM)"
+      ]
+    },
+    {
+      "candidate_id": "CAND-14",
+      "name": "TetBenz-PEG2-C4Thal",
+      "scaffold_class": "Class II (Tetrazole-CRBN)",
+      "signature_hash": "3390958e860b1ba7",
+      "killing_gate": "Gate 2 (3D Ternary Cooperativity & STAT1/5 Selectivity)",
+      "failure_reasons": [
+        "KS2_GSPT1_IKZF1_Degron_Risk(0.631>0.20)"
+      ]
+    },
+    {
+      "candidate_id": "CAND-15",
+      "name": "SulfBenz-Spiro-C5Iso",
+      "scaffold_class": "Class II (Tetrazole-CRBN)",
+      "signature_hash": "c5bf7202255a2966",
+      "killing_gate": "Gate 2 (3D Ternary Cooperativity & STAT1/5 Selectivity)",
+      "failure_reasons": [
+        "STAT1_OffTarget_Risk(sel=0.6x<50x)",
+        "STAT5_OffTarget_Risk(sel=1.7x<50x)",
+        "Weak_STAT3_SH2_Kd(104.998>5.0uM)"
+      ]
+    },
+    {
+      "candidate_id": "CAND-16",
+      "name": "SulfBenz-BiPip-C4Thal",
+      "scaffold_class": "Class II (Tetrazole-CRBN)",
+      "signature_hash": "981ac9862c0bfe24",
+      "killing_gate": "Gate 2 (3D Ternary Cooperativity & STAT1/5 Selectivity)",
+      "failure_reasons": [
+        "STAT1_OffTarget_Risk(sel=2.4x<50x)",
+        "STAT5_OffTarget_Risk(sel=25.0x<50x)",
+        "KS2_GSPT1_IKZF1_Degron_Risk(0.621>0.20)",
+        "Weak_STAT3_SH2_Kd(20.133>5.0uM)"
+      ]
+    },
+    {
+      "candidate_id": "CAND-17",
+      "name": "SulfBenz-C6-C5Thal",
+      "scaffold_class": "Class II (Tetrazole-CRBN)",
+      "signature_hash": "937c11a360c3625c",
+      "killing_gate": "Gate 2 (3D Ternary Cooperativity & STAT1/5 Selectivity)",
+      "failure_reasons": [
+        "STAT1_OffTarget_Risk(sel=6.1x<50x)",
+        "STAT5_OffTarget_Risk(sel=32.4x<50x)",
+        "Weak_STAT3_SH2_Kd(10.681>5.0uM)"
+      ]
+    },
+    {
+      "candidate_id": "CAND-18",
+      "name": "SulfBenz-C8-C5Thal",
+      "scaffold_class": "Class II (Tetrazole-CRBN)",
+      "signature_hash": "91811f4ed267511b",
+      "killing_gate": "Gate 2 (3D Ternary Cooperativity & STAT1/5 Selectivity)",
+      "failure_reasons": [
+        "STAT1_OffTarget_Risk(sel=8.4x<50x)",
+        "STAT5_OffTarget_Risk(sel=27.2x<50x)",
+        "Weak_STAT3_SH2_Kd(6.224>5.0uM)"
+      ]
+    },
+    {
+      "candidate_id": "CAND-19",
+      "name": "PhosBenz-PipProp-VH032",
+      "scaffold_class": "Class III (SH2-Rigid-VHL)",
+      "signature_hash": "863c79fc0830ab02",
+      "killing_gate": "Gate 2 (3D Ternary Cooperativity & STAT1/5 Selectivity)",
+      "failure_reasons": [
+        "Weak_STAT3_SH2_Kd(5.560>5.0uM)"
+      ]
+    },
+    {
+      "candidate_id": "CAND-20",
+      "name": "PhosBenz-Tranex-VH032",
+      "scaffold_class": "Class III (SH2-Rigid-VHL)",
+      "signature_hash": "a7179f6dac5f70c4",
+      "killing_gate": "Gate 1 (Linker, Warheads & Solubility)",
+      "failure_reasons": [
+        "Low_Solubility(ESOL_LogS=-6.09<-5.5)"
+      ]
+    },
+    {
+      "candidate_id": "CAND-21",
+      "name": "PhosBenz-ArylCH2-VH032",
+      "scaffold_class": "Class III (SH2-Rigid-VHL)",
+      "signature_hash": "8fb3027b606b438f",
+      "killing_gate": "Gate 1 (Linker, Warheads & Solubility)",
+      "failure_reasons": [
+        "Low_Solubility(ESOL_LogS=-6.14<-5.5)"
+      ]
+    },
+    {
+      "candidate_id": "CAND-23",
+      "name": "TetBenz-Tranex-VH032",
+      "scaffold_class": "Class III (SH2-Rigid-VHL)",
+      "signature_hash": "a3c882ca2f68d3f6",
+      "killing_gate": "Gate 1 (Linker, Warheads & Solubility)",
+      "failure_reasons": [
+        "Low_Solubility(ESOL_LogS=-6.32<-5.5)"
+      ]
+    },
+    {
+      "candidate_id": "CAND-24",
+      "name": "TetBenz-C6Acid-VH032",
+      "scaffold_class": "Class III (SH2-Rigid-VHL)",
+      "signature_hash": "e39934f5fd349cd1",
+      "killing_gate": "Gate 1 (Linker, Warheads & Solubility)",
+      "failure_reasons": [
+        "Low_Solubility(ESOL_LogS=-5.81<-5.5)"
+      ]
+    },
+    {
+      "candidate_id": "CAND-25",
+      "name": "SulfBenz-PipProp-VH032",
+      "scaffold_class": "Class III (SH2-Rigid-VHL)",
+      "signature_hash": "d1ba032c795eed50",
+      "killing_gate": "Gate 1 (Linker, Warheads & Solubility)",
+      "failure_reasons": [
+        "Low_Solubility(ESOL_LogS=-5.59<-5.5)"
+      ]
+    },
+    {
+      "candidate_id": "CAND-26",
+      "name": "Quin8-PipProp-VH032",
+      "scaffold_class": "Class III (SH2-Rigid-VHL)",
+      "signature_hash": "8bd93f51c2c16b17",
+      "killing_gate": "Gate 1 (Linker, Warheads & Solubility)",
+      "failure_reasons": [
+        "Low_Solubility(ESOL_LogS=-6.26<-5.5)"
+      ]
+    },
+    {
+      "candidate_id": "CAND-27",
+      "name": "CF2Benz-ArylCH2-VH032",
+      "scaffold_class": "Class III (SH2-Rigid-VHL)",
+      "signature_hash": "8246fcd04c1bda59",
+      "killing_gate": "Gate 1 (Linker, Warheads & Solubility)",
+      "failure_reasons": [
+        "Low_Solubility(ESOL_LogS=-7.31<-5.5)"
+      ]
+    },
+    {
+      "candidate_id": "CAND-28",
+      "name": "NQ-C4-C5Thal",
+      "scaffold_class": "Class IV (Reactive-Quinone)",
+      "signature_hash": "174f893bc254d5a3",
+      "killing_gate": "Gate 1 (Linker, Warheads & Solubility)",
+      "failure_reasons": [
+        "Reactive_Or_Alert(reactive=['michael_acceptor'],pains=['quinone_A(370)'],brenk=[])"
+      ]
+    },
+    {
+      "candidate_id": "CAND-29",
+      "name": "NQ-C6-C5Thal",
+      "scaffold_class": "Class IV (Reactive-Quinone)",
+      "signature_hash": "63b14eb78bfc9a32",
+      "killing_gate": "Gate 1 (Linker, Warheads & Solubility)",
+      "failure_reasons": [
+        "Reactive_Or_Alert(reactive=['michael_acceptor'],pains=['quinone_A(370)'],brenk=[])"
+      ]
+    },
+    {
+      "candidate_id": "CAND-30",
+      "name": "NQ-Pip-C5Thal",
+      "scaffold_class": "Class IV (Reactive-Quinone)",
+      "signature_hash": "12008f1227906c05",
+      "killing_gate": "Gate 1 (Linker, Warheads & Solubility)",
+      "failure_reasons": [
+        "Reactive_Or_Alert(reactive=['michael_acceptor'],pains=['quinone_A(370)'],brenk=[])"
+      ]
+    },
+    {
+      "candidate_id": "CAND-31",
+      "name": "NQ-Spiro-C5Iso",
+      "scaffold_class": "Class IV (Reactive-Quinone)",
+      "signature_hash": "3c6c8bf4171bfa0b",
+      "killing_gate": "Gate 1 (Linker, Warheads & Solubility)",
+      "failure_reasons": [
+        "Reactive_Or_Alert(reactive=['michael_acceptor'],pains=['quinone_A(370)'],brenk=[])"
+      ]
+    },
+    {
+      "candidate_id": "CAND-32",
+      "name": "NQ-AMPip-C4Thal",
+      "scaffold_class": "Class IV (Reactive-Quinone)",
+      "signature_hash": "1c37bd003b013d61",
+      "killing_gate": "Gate 1 (Linker, Warheads & Solubility)",
+      "failure_reasons": [
+        "Reactive_Or_Alert(reactive=['michael_acceptor'],pains=['quinone_A(370)'],brenk=[])"
+      ]
+    },
+    {
+      "candidate_id": "CAND-33",
+      "name": "NQ-PEG2-C5Thal",
+      "scaffold_class": "Class IV (Reactive-Quinone)",
+      "signature_hash": "f65d6245ca8e4253",
+      "killing_gate": "Gate 1 (Linker, Warheads & Solubility)",
+      "failure_reasons": [
+        "Reactive_Or_Alert(reactive=['michael_acceptor'],pains=['quinone_A(370)'],brenk=[])"
+      ]
+    },
+    {
+      "candidate_id": "CAND-34",
+      "name": "ASal4-PipProp-VH032",
+      "scaffold_class": "Class IV (Reactive-Quinone)",
+      "signature_hash": "edb6b607ea52b136",
+      "killing_gate": "Gate 1 (Linker, Warheads & Solubility)",
+      "failure_reasons": [
+        "Reactive_Or_Alert(reactive=['arylamine_unprotected'],pains=[],brenk=['aniline'])"
+      ]
+    },
+    {
+      "candidate_id": "CAND-35",
+      "name": "ASal5-PipProp-VH032",
+      "scaffold_class": "Class IV (Reactive-Quinone)",
+      "signature_hash": "bc06a6e2c62af1c8",
+      "killing_gate": "Gate 1 (Linker, Warheads & Solubility)",
+      "failure_reasons": [
+        "Reactive_Or_Alert(reactive=['arylamine_unprotected'],pains=[],brenk=['aniline', 'hydroquinone'])"
+      ]
+    },
+    {
+      "candidate_id": "CAND-36",
+      "name": "ASal4-Tranex-VH032",
+      "scaffold_class": "Class IV (Reactive-Quinone)",
+      "signature_hash": "329cfc6851e3dab0",
+      "killing_gate": "Gate 1 (Linker, Warheads & Solubility)",
+      "failure_reasons": [
+        "Reactive_Or_Alert(reactive=['arylamine_unprotected'],pains=[],brenk=['aniline'])",
+        "Low_Solubility(ESOL_LogS=-6.17<-5.5)"
+      ]
+    },
+    {
+      "candidate_id": "CAND-37",
+      "name": "Quin8-C8-C5Thal",
+      "scaffold_class": "Class V (Hydrophobic-Extended)",
+      "signature_hash": "1c770b57d5e462a5",
+      "killing_gate": "Gate 2 (3D Ternary Cooperativity & STAT1/5 Selectivity)",
+      "failure_reasons": [
+        "STAT1_OffTarget_Risk(sel=1.1x<50x)",
+        "STAT5_OffTarget_Risk(sel=8.3x<50x)",
+        "Weak_STAT3_SH2_Kd(13.908>5.0uM)"
+      ]
+    },
+    {
+      "candidate_id": "CAND-38",
+      "name": "Quin8-C10-C5Thal",
+      "scaffold_class": "Class V (Hydrophobic-Extended)",
+      "signature_hash": "844b26b6b96579bd",
+      "killing_gate": "Gate 1 (Linker, Warheads & Solubility)",
+      "failure_reasons": [
+        "Low_Solubility(ESOL_LogS=-5.71<-5.5)"
+      ]
+    },
+    {
+      "candidate_id": "CAND-39",
+      "name": "Quin8-C12Acid-VH032",
+      "scaffold_class": "Class V (Hydrophobic-Extended)",
+      "signature_hash": "1b276f8bb6c9dd54",
+      "killing_gate": "Gate 1 (Linker, Warheads & Solubility)",
+      "failure_reasons": [
+        "Low_Solubility(ESOL_LogS=-8.20<-5.5)"
+      ]
+    },
+    {
+      "candidate_id": "CAND-40",
+      "name": "CF2Benz-C10-C5Thal",
+      "scaffold_class": "Class V (Hydrophobic-Extended)",
+      "signature_hash": "57dc940ce63aae20",
+      "killing_gate": "Gate 1 (Linker, Warheads & Solubility)",
+      "failure_reasons": [
+        "Low_Solubility(ESOL_LogS=-5.82<-5.5)"
+      ]
+    },
+    {
+      "candidate_id": "CAND-41",
+      "name": "CF2Benz-C12Acid-VH032",
+      "scaffold_class": "Class V (Hydrophobic-Extended)",
+      "signature_hash": "97c38e32261cfcb6",
+      "killing_gate": "Gate 1 (Linker, Warheads & Solubility)",
+      "failure_reasons": [
+        "Low_Solubility(ESOL_LogS=-8.32<-5.5)"
+      ]
+    },
+    {
+      "candidate_id": "CAND-42",
+      "name": "TetBenz-C10-C5Thal",
+      "scaffold_class": "Class V (Hydrophobic-Extended)",
+      "signature_hash": "da236abc2f0d082a",
+      "killing_gate": "Gate 2 (3D Ternary Cooperativity & STAT1/5 Selectivity)",
+      "failure_reasons": [
+        "Low_Cooperativity(alpha=0.633<1.5)"
+      ]
+    },
+    {
+      "candidate_id": "CAND-43",
+      "name": "TetBenz-C12Acid-VH032",
+      "scaffold_class": "Class V (Hydrophobic-Extended)",
+      "signature_hash": "907ebd50768e61a4",
+      "killing_gate": "Gate 1 (Linker, Warheads & Solubility)",
+      "failure_reasons": [
+        "Low_Solubility(ESOL_LogS=-7.38<-5.5)"
+      ]
+    },
+    {
+      "candidate_id": "CAND-44",
+      "name": "SulfBenz-C10-C5Iso",
+      "scaffold_class": "Class V (Hydrophobic-Extended)",
+      "signature_hash": "81a771ae9bb2966f",
+      "killing_gate": "Gate 2 (3D Ternary Cooperativity & STAT1/5 Selectivity)",
+      "failure_reasons": [
+        "STAT1_OffTarget_Risk(sel=1.1x<50x)",
+        "STAT5_OffTarget_Risk(sel=5.9x<50x)",
+        "Weak_STAT3_SH2_Kd(57.499>5.0uM)"
+      ]
+    },
+    {
+      "candidate_id": "CAND-45",
+      "name": "PhosBenz-C12Acid-VH032",
+      "scaffold_class": "Class V (Hydrophobic-Extended)",
+      "signature_hash": "8926c4ac75c2f82a",
+      "killing_gate": "Gate 1 (Linker, Warheads & Solubility)",
+      "failure_reasons": [
+        "Low_Solubility(ESOL_LogS=-7.16<-5.5)"
+      ]
+    }
+  ],
+  "controls": [
+    {
+      "candidate_id": "CTRL-SD36",
+      "name": "SD-36",
+      "scaffold_class": "Benchmark STAT3 CRBN PROTAC",
+      "signature_hash": "46faa3a7845b3b79",
+      "gate1": {
+        "mw": 1158.166,
+        "heavy_atoms": 83,
+        "clogp": 4.5045,
+        "tpsa": 310.81,
+        "hbd": 8,
+        "hba": 10,
+        "rotatable_bonds": 19,
+        "esol_logS": -8.8452,
+        "sa_score": 5.63,
+        "pains_alerts": [],
+        "brenk_alerts": [
+          "triple_bond"
+        ],
+        "reactive_warheads": [],
+        "linker_heavy_atoms": 14,
+        "linker_rot_bonds": 10,
+        "linker_tractable": false,
+        "gate1_passed": false,
+        "gate1_failures": [
+          "Linker_Intractable(heavy=14,rb=10,MW=1158.166)",
+          "Reactive_Or_Alert(reactive=[],pains=[],brenk=['triple_bond'])",
+          "Low_Solubility(ESOL_LogS=-8.85<-5.5)"
+        ]
+      },
+      "gate2": {
+        "candidate_id": "CTRL-SD36",
+        "name": "SD-36",
+        "is_control": true,
+        "e3_pocket": "CRBN",
+        "n_heavy": 83,
+        "span_mean_A": 26.599,
+        "d_inter_A": 18.099,
+        "span_std_A": 0.284,
+        "conformer_strain_kcal_mol": 0.7922,
+        "dg_stat3_kcal_mol": -8.6298,
+        "kd_stat3_uM": 0.469104,
+        "le_stat3_kcal_per_ha": 0.104,
+        "kd_stat1_uM": 206.463492,
+        "le_stat1_kcal_per_ha": 0.0605,
+        "kd_stat5_uM": 922.247115,
+        "le_stat5_kcal_per_ha": 0.0499,
+        "stat1_selectivity_fold": 440.12,
+        "stat5_selectivity_fold": 1965.98,
+        "dg_e3_kcal_mol": -7.2287,
+        "kd_e3_uM": 4.997437,
+        "le_e3_kcal_per_ha": 0.0871,
+        "dg_coop_kcal_mol": 0.3765,
+        "ternary_alpha": 0.5295,
+        "gspt1_ikzf1_risk": 0.052,
+        "gate2_passed": false,
+        "gate2_failures": [
+          "Low_Cooperativity(alpha=0.529<1.5)"
+        ]
+      },
+      "gate3": {
+        "candidate_id": "CTRL-SD36",
+        "name": "SD-36",
+        "is_control": true,
+        "dg_bclxl_kcal_mol": -1.3721,
+        "kd_bclxl_uM": 98567.339171,
+        "le_bclxl_kcal_per_ha": 0.0165,
+        "platelet_bclxl_occupancy": 1e-05,
+        "max_gtex_vital_occupancy": 0.04736,
+        "max_vital_organ": "Lung",
+        "vital_organ_occupancies": {
+          "Heart_Left_Ventricle": 0.00574,
+          "Brain_Cortex": 0.01331,
+          "Liver": 0.00497,
+          "Kidney_Cortex": 0.00615,
+          "Lung": 0.04736,
+          "Whole_Blood": 0.0156
+        },
+        "gate3_passed": true,
+        "gate3_failures": []
+      },
+      "gate4": {
+        "candidate_id": "CTRL-SD36",
+        "name": "SD-36",
+        "is_control": true,
+        "e3_pocket": "CRBN",
+        "dc50_nM": 100000.0,
+        "dmax_pct": 32.07,
+        "peak_dose_nM": 1467.8,
+        "hook_onset_nM": 1467.8,
+        "mc500_survival_probability": 0.0,
+        "doses_nM": [
+          0.3162,
+          0.4642,
+          0.6813,
+          1.0,
+          1.4678,
+          2.1544,
+          3.1623,
+          4.6416,
+          6.8129,
+          10.0,
+          14.678,
+          21.5443,
+          31.6228,
+          46.4159,
+          68.1292,
+          100.0,
+          146.7799,
+          215.4435,
+          316.2278,
+          464.1589,
+          681.2921,
+          1000.0,
+          1467.7993,
+          2154.4347,
+          3162.2777,
+          4641.5888,
+          6812.9207,
+          10000.0,
+          14677.9927,
+          21544.3469,
+          31622.7766,
+          46415.8883,
+          68129.2069,
+          100000.0
+        ],
+        "degradation_curve_pct": [
+          0.036,
+          0.052,
+          0.077,
+          0.113,
+          0.165,
+          0.243,
+          0.355,
+          0.52,
+          0.76,
+          1.109,
+          1.614,
+          2.339,
+          3.369,
+          4.811,
+          6.785,
+          9.401,
+          12.711,
+          16.635,
+          20.895,
+          25.03,
+          28.516,
+          30.939,
+          32.07,
+          31.851,
+          30.341,
+          27.707,
+          24.227,
+          20.282,
+          16.287,
+          12.598,
+          9.439,
+          6.893,
+          4.936,
+          3.483
+        ],
+        "gate4_passed": false,
+        "gate4_failures": [
+          "DC50_Too_High(100000.00>50nM)",
+          "Dmax_Below_85pct(32.07<85%)",
+          "MC500_Survival_Too_Low(0.000<0.25)"
+        ]
+      }
+    },
+    {
+      "candidate_id": "CTRL-LEN",
+      "name": "Lenalidomide",
+      "scaffold_class": "CRBN GSPT1/IKZF1 Neo-Substrate Control",
+      "signature_hash": "fbe681e527a35895",
+      "gate1": {
+        "mw": 259.265,
+        "heavy_atoms": 19,
+        "clogp": 0.0298,
+        "tpsa": 92.5,
+        "hbd": 2,
+        "hba": 4,
+        "rotatable_bonds": 1,
+        "esol_logS": -1.6339,
+        "sa_score": 2.969,
+        "pains_alerts": [],
+        "brenk_alerts": [
+          "aniline"
+        ],
+        "reactive_warheads": [
+          "arylamine_unprotected"
+        ],
+        "linker_heavy_atoms": 0,
+        "linker_rot_bonds": 0,
+        "linker_tractable": false,
+        "gate1_passed": false,
+        "gate1_failures": [
+          "Linker_Intractable(heavy=0,rb=0,MW=259.265)",
+          "Reactive_Or_Alert(reactive=['arylamine_unprotected'],pains=[],brenk=['aniline'])"
+        ]
+      },
+      "gate2": {
+        "candidate_id": "CTRL-LEN",
+        "name": "Lenalidomide",
+        "is_control": true,
+        "e3_pocket": "CRBN",
+        "n_heavy": 19,
+        "span_mean_A": 9.642,
+        "d_inter_A": 6.0,
+        "span_std_A": 0.469,
+        "conformer_strain_kcal_mol": 0.6109,
+        "dg_stat3_kcal_mol": -4.4479,
+        "kd_stat3_uM": 547.096899,
+        "le_stat3_kcal_per_ha": 0.2341,
+        "kd_stat1_uM": 11.006008,
+        "le_stat1_kcal_per_ha": 0.3559,
+        "kd_stat5_uM": 67.547674,
+        "le_stat5_kcal_per_ha": 0.2993,
+        "stat1_selectivity_fold": 0.02,
+        "stat5_selectivity_fold": 0.12,
+        "dg_e3_kcal_mol": -7.0488,
+        "kd_e3_uM": 6.771495,
+        "le_e3_kcal_per_ha": 0.371,
+        "dg_coop_kcal_mol": 3.0206,
+        "ternary_alpha": 0.05,
+        "gspt1_ikzf1_risk": 0.7199,
+        "gate2_passed": false,
+        "gate2_failures": [
+          "Low_Cooperativity(alpha=0.050<1.5)",
+          "STAT1_OffTarget_Risk(sel=0.0x<50x)",
+          "STAT5_OffTarget_Risk(sel=0.1x<50x)",
+          "KS2_GSPT1_IKZF1_Degron_Risk(0.720>0.20)",
+          "Weak_STAT3_SH2_Kd(547.097>5.0uM)"
+        ]
+      },
+      "gate3": {
+        "candidate_id": "CTRL-LEN",
+        "name": "Lenalidomide",
+        "is_control": true,
+        "dg_bclxl_kcal_mol": -1.3467,
+        "kd_bclxl_uM": 102892.558995,
+        "le_bclxl_kcal_per_ha": 0.0709,
+        "platelet_bclxl_occupancy": 1e-05,
+        "max_gtex_vital_occupancy": 0.65555,
+        "max_vital_organ": "Lung",
+        "vital_organ_occupancies": {
+          "Heart_Left_Ventricle": 0.0795,
+          "Brain_Cortex": 0.18424,
+          "Liver": 0.06877,
+          "Kidney_Cortex": 0.08509,
+          "Lung": 0.65555,
+          "Whole_Blood": 0.21582
+        },
+        "gate3_passed": false,
+        "gate3_failures": [
+          "Vital_Organ_Occupancy(Lung=0.6555>0.10)"
+        ]
+      },
+      "gate4": {
+        "candidate_id": "CTRL-LEN",
+        "name": "Lenalidomide",
+        "is_control": true,
+        "e3_pocket": "CRBN",
+        "dc50_nM": 100000.0,
+        "dmax_pct": 0.053,
+        "peak_dose_nM": 68129.21,
+        "hook_onset_nM": 100000.0,
+        "mc500_survival_probability": 0.0,
+        "doses_nM": [
+          0.3162,
+          0.4642,
+          0.6813,
+          1.0,
+          1.4678,
+          2.1544,
+          3.1623,
+          4.6416,
+          6.8129,
+          10.0,
+          14.678,
+          21.5443,
+          31.6228,
+          46.4159,
+          68.1292,
+          100.0,
+          146.7799,
+          215.4435,
+          316.2278,
+          464.1589,
+          681.2921,
+          1000.0,
+          1467.7993,
+          2154.4347,
+          3162.2777,
+          4641.5888,
+          6812.9207,
+          10000.0,
+          14677.9927,
+          21544.3469,
+          31622.7766,
+          46415.8883,
+          68129.2069,
+          100000.0
+        ],
+        "degradation_curve_pct": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.001,
+          0.001,
+          0.001,
+          0.002,
+          0.003,
+          0.004,
+          0.006,
+          0.008,
+          0.011,
+          0.015,
+          0.02,
+          0.026,
+          0.032,
+          0.038,
+          0.043,
+          0.048,
+          0.051,
+          0.052,
+          0.053,
+          0.052
+        ],
+        "gate4_passed": false,
+        "gate4_failures": [
+          "DC50_Too_High(100000.00>50nM)",
+          "Dmax_Below_85pct(0.05<85%)",
+          "MC500_Survival_Too_Low(0.000<0.25)"
+        ]
+      }
+    },
+    {
+      "candidate_id": "CTRL-ABT263",
+      "name": "Navitoclax",
+      "scaffold_class": "Platelet BCL-xL Toxicity Control",
+      "signature_hash": "dee9dba89ff5e0e1",
+      "gate1": {
+        "mw": 974.634,
+        "heavy_atoms": 65,
+        "clogp": 8.8332,
+        "tpsa": 128.36,
+        "hbd": 2,
+        "hba": 11,
+        "rotatable_bonds": 16,
+        "esol_logS": -10.6649,
+        "sa_score": 4.131,
+        "pains_alerts": [],
+        "brenk_alerts": [],
+        "reactive_warheads": [],
+        "linker_heavy_atoms": 8,
+        "linker_rot_bonds": 5,
+        "linker_tractable": true,
+        "gate1_passed": false,
+        "gate1_failures": [
+          "Low_Solubility(ESOL_LogS=-10.66<-5.5)"
+        ]
+      },
+      "gate2": {
+        "candidate_id": "CTRL-ABT263",
+        "name": "Navitoclax",
+        "is_control": true,
+        "e3_pocket": "NONE",
+        "n_heavy": 65,
+        "span_mean_A": 24.828,
+        "d_inter_A": 16.328,
+        "span_std_A": 1.273,
+        "conformer_strain_kcal_mol": 4.95,
+        "dg_stat3_kcal_mol": -5.1681,
+        "kd_stat3_uM": 162.167499,
+        "le_stat3_kcal_per_ha": 0.0795,
+        "kd_stat1_uM": 43.459263,
+        "le_stat1_kcal_per_ha": 0.0915,
+        "kd_stat5_uM": 158.715307,
+        "le_stat5_kcal_per_ha": 0.0797,
+        "stat1_selectivity_fold": 0.27,
+        "stat5_selectivity_fold": 0.98,
+        "dg_e3_kcal_mol": -0.5,
+        "kd_e3_uM": 429900.0,
+        "le_e3_kcal_per_ha": 0.0077,
+        "dg_coop_kcal_mol": 4.0,
+        "ternary_alpha": 0.001,
+        "gspt1_ikzf1_risk": 0.01,
+        "gate2_passed": false,
+        "gate2_failures": [
+          "Low_Cooperativity(alpha=0.001<1.5)",
+          "STAT1_OffTarget_Risk(sel=0.3x<50x)",
+          "STAT5_OffTarget_Risk(sel=1.0x<50x)",
+          "Weak_STAT3_SH2_Kd(162.167>5.0uM)"
+        ]
+      },
+      "gate3": {
+        "candidate_id": "CTRL-ABT263",
+        "name": "Navitoclax",
+        "is_control": true,
+        "dg_bclxl_kcal_mol": -8.0219,
+        "kd_bclxl_uM": 1.309369,
+        "le_bclxl_kcal_per_ha": 0.1234,
+        "platelet_bclxl_occupancy": 0.53511,
+        "max_gtex_vital_occupancy": 0.43302,
+        "max_vital_organ": "Whole_Blood",
+        "vital_organ_occupancies": {
+          "Heart_Left_Ventricle": 0.08837,
+          "Brain_Cortex": 0.15701,
+          "Liver": 0.11462,
+          "Kidney_Cortex": 0.20134,
+          "Lung": 0.3869,
+          "Whole_Blood": 0.43302
+        },
+        "gate3_passed": false,
+        "gate3_failures": [
+          "KS3_Platelet_BCLxL_Occupancy(0.5351>0.10)",
+          "Vital_Organ_Occupancy(Whole_Blood=0.4330>0.10)"
+        ]
+      },
+      "gate4": {
+        "candidate_id": "CTRL-ABT263",
+        "name": "Navitoclax",
+        "is_control": true,
+        "e3_pocket": "NONE",
+        "dc50_nM": 100000.0,
+        "dmax_pct": 0.0,
+        "peak_dose_nM": 0.32,
+        "hook_onset_nM": 100000.0,
+        "mc500_survival_probability": 0.0,
+        "doses_nM": [
+          0.3162,
+          0.4642,
+          0.6813,
+          1.0,
+          1.4678,
+          2.1544,
+          3.1623,
+          4.6416,
+          6.8129,
+          10.0,
+          14.678,
+          21.5443,
+          31.6228,
+          46.4159,
+          68.1292,
+          100.0,
+          146.7799,
+          215.4435,
+          316.2278,
+          464.1589,
+          681.2921,
+          1000.0,
+          1467.7993,
+          2154.4347,
+          3162.2777,
+          4641.5888,
+          6812.9207,
+          10000.0,
+          14677.9927,
+          21544.3469,
+          31622.7766,
+          46415.8883,
+          68129.2069,
+          100000.0
+        ],
+        "degradation_curve_pct": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "gate4_passed": false,
+        "gate4_failures": [
+          "DC50_Too_High(100000.00>50nM)",
+          "Dmax_Below_85pct(0.00<85%)",
+          "MC500_Survival_Too_Low(0.000<0.25)"
+        ]
+      }
+    },
+    {
+      "candidate_id": "CTRL-STATTIC",
+      "name": "Stattic",
+      "scaffold_class": "Reactive Covalent SH2 Warhead Control",
+      "signature_hash": "4e1cbe6ce798530a",
+      "gate1": {
+        "mw": 211.198,
+        "heavy_atoms": 14,
+        "clogp": 1.3528,
+        "tpsa": 77.28,
+        "hbd": 0,
+        "hba": 4,
+        "rotatable_bonds": 1,
+        "esol_logS": -2.2528,
+        "sa_score": 2.912,
+        "pains_alerts": [],
+        "brenk_alerts": [
+          "nitro_group",
+          "Oxygen-nitrogen_single_bond"
+        ],
+        "reactive_warheads": [
+          "vinyl_sulfone",
+          "nitro_aromatic"
+        ],
+        "linker_heavy_atoms": 0,
+        "linker_rot_bonds": 0,
+        "linker_tractable": false,
+        "gate1_passed": false,
+        "gate1_failures": [
+          "Linker_Intractable(heavy=0,rb=0,MW=211.198)",
+          "Reactive_Or_Alert(reactive=['vinyl_sulfone', 'nitro_aromatic'],pains=[],brenk=['nitro_group', 'Oxygen-nitrogen_single_bond'])"
+        ]
+      },
+      "gate2": {
+        "candidate_id": "CTRL-STATTIC",
+        "name": "Stattic",
+        "is_control": true,
+        "e3_pocket": "NONE",
+        "n_heavy": 14,
+        "span_mean_A": 7.089,
+        "d_inter_A": 6.0,
+        "span_std_A": 0.0,
+        "conformer_strain_kcal_mol": 0.25,
+        "dg_stat3_kcal_mol": -5.0425,
+        "kd_stat3_uM": 200.479562,
+        "le_stat3_kcal_per_ha": 0.3602,
+        "kd_stat1_uM": 17.944027,
+        "le_stat1_kcal_per_ha": 0.4623,
+        "kd_stat5_uM": 355.537081,
+        "le_stat5_kcal_per_ha": 0.3359,
+        "stat1_selectivity_fold": 0.09,
+        "stat5_selectivity_fold": 1.77,
+        "dg_e3_kcal_mol": -0.5,
+        "kd_e3_uM": 429900.0,
+        "le_e3_kcal_per_ha": 0.0357,
+        "dg_coop_kcal_mol": 4.0,
+        "ternary_alpha": 0.001,
+        "gspt1_ikzf1_risk": 0.01,
+        "gate2_passed": false,
+        "gate2_failures": [
+          "Low_Cooperativity(alpha=0.001<1.5)",
+          "STAT1_OffTarget_Risk(sel=0.1x<50x)",
+          "STAT5_OffTarget_Risk(sel=1.8x<50x)",
+          "Weak_STAT3_SH2_Kd(200.480>5.0uM)"
+        ]
+      },
+      "gate3": {
+        "candidate_id": "CTRL-STATTIC",
+        "name": "Stattic",
+        "is_control": true,
+        "dg_bclxl_kcal_mol": -0.9526,
+        "kd_bclxl_uM": 200168.12133,
+        "le_bclxl_kcal_per_ha": 0.068,
+        "platelet_bclxl_occupancy": 1e-05,
+        "max_gtex_vital_occupancy": 0.0,
+        "max_vital_organ": "Heart_Left_Ventricle",
+        "vital_organ_occupancies": {
+          "Heart_Left_Ventricle": 0.0,
+          "Brain_Cortex": 0.0,
+          "Liver": 0.0,
+          "Kidney_Cortex": 0.0,
+          "Lung": 0.0,
+          "Whole_Blood": 0.0
+        },
+        "gate3_passed": true,
+        "gate3_failures": []
+      },
+      "gate4": {
+        "candidate_id": "CTRL-STATTIC",
+        "name": "Stattic",
+        "is_control": true,
+        "e3_pocket": "NONE",
+        "dc50_nM": 100000.0,
+        "dmax_pct": 0.0,
+        "peak_dose_nM": 0.32,
+        "hook_onset_nM": 100000.0,
+        "mc500_survival_probability": 0.0,
+        "doses_nM": [
+          0.3162,
+          0.4642,
+          0.6813,
+          1.0,
+          1.4678,
+          2.1544,
+          3.1623,
+          4.6416,
+          6.8129,
+          10.0,
+          14.678,
+          21.5443,
+          31.6228,
+          46.4159,
+          68.1292,
+          100.0,
+          146.7799,
+          215.4435,
+          316.2278,
+          464.1589,
+          681.2921,
+          1000.0,
+          1467.7993,
+          2154.4347,
+          3162.2777,
+          4641.5888,
+          6812.9207,
+          10000.0,
+          14677.9927,
+          21544.3469,
+          31622.7766,
+          46415.8883,
+          68129.2069,
+          100000.0
+        ],
+        "degradation_curve_pct": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "gate4_passed": false,
+        "gate4_failures": [
+          "DC50_Too_High(100000.00>50nM)",
+          "Dmax_Below_85pct(0.00<85%)",
+          "MC500_Survival_Too_Low(0.000<0.25)"
+        ]
+      }
+    }
+  ]
+}
